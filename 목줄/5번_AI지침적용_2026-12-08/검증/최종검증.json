@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "canonical_body_equal": true,
+  "html_body_and_images_equal": true,
+  "pdf_body_and_images_equal": true,
+  "pdf_sha256": "d3b13c434ebcae9a49edd479069c360f81dbf735910f7398508a0a75f191b54b",
+  "pdf_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "photos": 16,
+  "unique_photos": 16,
+  "source_files_preserved": 26,
+  "photo_review_scope": "25개 연락판 + 선택16개 개별확대",
+  "relative_references_exist": true,
+  "actual_new_chat_test": false,
+  "posted_to_naver": false,
+  "search_or_ai_filter_test": false
+}

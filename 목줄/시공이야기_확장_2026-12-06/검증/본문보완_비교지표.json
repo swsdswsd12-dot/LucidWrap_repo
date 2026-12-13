@@ -1,0 +1,20 @@
+{
+  "5": {
+    "before_characters": 497,
+    "after_characters": 1339,
+    "ratio": 2.69,
+    "count_basis": "제목·사진 자리표시·문의 링크·공백 제외 본문",
+    "photo_count": 12,
+    "unique_photo_count": 12,
+    "photo_order_unchanged": true
+  },
+  "6": {
+    "before_characters": 858,
+    "after_characters": 1985,
+    "ratio": 2.31,
+    "count_basis": "제목·사진 자리표시·문의 링크·공백 제외 본문",
+    "photo_count": 25,
+    "unique_photo_count": 24,
+    "photo_order_unchanged": true
+  }
+}

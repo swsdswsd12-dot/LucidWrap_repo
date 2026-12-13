@@ -1,0 +1,69 @@
+{
+  "case": 5,
+  "pages": 4,
+  "photo_count": 12,
+  "unique_photo_count": 12,
+  "rendered_photo_order": [
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-31_025.jpeg",
+      "page": 1
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-09_004.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-09_005.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-31_006.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-41_008.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-50_010.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-51_011.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-10_018.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-24_023.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-15_020.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-17_021.jpeg",
+      "page": 4
+    }
+  ],
+  "body_text_equal_after_layout_normalization": true,
+  "links_preserved": true,
+  "images_match_source_bytes": true,
+  "pdf_file": "5_벤츠S580_PPF재시공_공정흐름보완.pdf",
+  "pdf_sha256": "2e76f30fe208f8f0292ba8dff2542b57ded1389816b5f245b4216242344bc467",
+  "visual_review": "passed: final rendered pages actually opened; Korean text, image groups, captions, sequence, margins and links checked",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "review_date": "2026-12-06"
+}

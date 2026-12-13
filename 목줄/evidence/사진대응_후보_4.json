@@ -1,0 +1,1922 @@
+[
+  {
+    "blog_index": 1,
+    "blog_block": 1,
+    "blog_filename": "KakaoTalk_20260705_233805484.jpg",
+    "blog_local": "blog_images_4/001.jpg",
+    "candidates": [
+      {
+        "index": 143,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-00_001.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 1,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-25_001.jpeg",
+        "mse": 489.18
+      },
+      {
+        "index": 146,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-03_004.jpeg",
+        "mse": 522.03
+      }
+    ],
+    "verified": "대표 비교 이미지에서 동일 구도·내용 육안 확인 완료"
+  },
+  {
+    "blog_index": 2,
+    "blog_block": 3,
+    "blog_filename": "KakaoTalk_20260705_233441384_04.jpg",
+    "blog_local": "blog_images_4/002.jpg",
+    "candidates": [
+      {
+        "index": 5,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-28_005.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 3,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-26_003.jpeg",
+        "mse": 1489.86
+      },
+      {
+        "index": 149,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-06_007.jpeg",
+        "mse": 1792.63
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 3,
+    "blog_block": 4,
+    "blog_filename": "KakaoTalk_20260705_233441384_03.jpg",
+    "blog_local": "blog_images_4/003.jpg",
+    "candidates": [
+      {
+        "index": 4,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-27_004.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 148,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-05_006.jpeg",
+        "mse": 2135.35
+      },
+      {
+        "index": 37,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-54_030.jpeg",
+        "mse": 2312.79
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 4,
+    "blog_block": 6,
+    "blog_filename": "KakaoTalk_20260705_233441384_05.jpg",
+    "blog_local": "blog_images_4/004.jpg",
+    "candidates": [
+      {
+        "index": 6,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-29_006.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 151,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-07_009.jpeg",
+        "mse": 1073.25
+      },
+      {
+        "index": 175,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-19_003.jpeg",
+        "mse": 1199.27
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 5,
+    "blog_block": 7,
+    "blog_filename": "KakaoTalk_20260705_233441384_06.jpg",
+    "blog_local": "blog_images_4/005.jpg",
+    "candidates": [
+      {
+        "index": 7,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-29_007.jpeg",
+        "mse": 0.2
+      },
+      {
+        "index": 162,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-16_020.jpeg",
+        "mse": 1488.73
+      },
+      {
+        "index": 165,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-18_023.jpeg",
+        "mse": 1931.81
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 6,
+    "blog_block": 9,
+    "blog_filename": "KakaoTalk_20260705_233441384_08.jpg",
+    "blog_local": "blog_images_4/006.jpg",
+    "candidates": [
+      {
+        "index": 9,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-30_009.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 49,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-06_019.jpeg",
+        "mse": 1921.58
+      },
+      {
+        "index": 161,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-15_019.jpeg",
+        "mse": 2263.72
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 7,
+    "blog_block": 11,
+    "blog_filename": "KakaoTalk_20260705_233441384_09.jpg",
+    "blog_local": "blog_images_4/007.jpg",
+    "candidates": [
+      {
+        "index": 10,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-31_010.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 3079.07
+      },
+      {
+        "index": 57,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-20_007.jpeg",
+        "mse": 3145.54
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 8,
+    "blog_block": 13,
+    "blog_filename": "KakaoTalk_20260705_233458014_08.jpg",
+    "blog_local": "blog_images_4/008.jpg",
+    "candidates": [
+      {
+        "index": 39,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-56_009.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 38,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-55_008.jpeg",
+        "mse": 2539.26
+      },
+      {
+        "index": 94,
+        "filename": "KakaoTalk_Image_2026-12-01-21-48-50_007.jpeg",
+        "mse": 2623.36
+      }
+    ],
+    "verified": "대표 비교 이미지에서 동일 구도·내용 육안 확인 완료"
+  },
+  {
+    "blog_index": 9,
+    "blog_block": 15,
+    "blog_filename": "KakaoTalk_20260705_233458014_07.jpg",
+    "blog_local": "blog_images_4/009.jpg",
+    "candidates": [
+      {
+        "index": 38,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-55_008.jpeg",
+        "mse": 0.2
+      },
+      {
+        "index": 39,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-56_009.jpeg",
+        "mse": 2539.58
+      },
+      {
+        "index": 94,
+        "filename": "KakaoTalk_Image_2026-12-01-21-48-50_007.jpeg",
+        "mse": 2804.6
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 10,
+    "blog_block": 16,
+    "blog_filename": "KakaoTalk_20260705_233606319_05.jpg",
+    "blog_local": "blog_images_4/010.jpg",
+    "candidates": [
+      {
+        "index": 93,
+        "filename": "KakaoTalk_Image_2026-12-01-21-48-49_006.jpeg",
+        "mse": 0.31
+      },
+      {
+        "index": 86,
+        "filename": "KakaoTalk_Image_2026-12-01-21-43-24_006.jpeg",
+        "mse": 0.31
+      },
+      {
+        "index": 155,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-10_013.jpeg",
+        "mse": 2450.27
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 11,
+    "blog_block": 16,
+    "blog_filename": "KakaoTalk_20260705_233606319_06.jpg",
+    "blog_local": "blog_images_4/011.jpg",
+    "candidates": [
+      {
+        "index": 94,
+        "filename": "KakaoTalk_Image_2026-12-01-21-48-50_007.jpeg",
+        "mse": 0.32
+      },
+      {
+        "index": 87,
+        "filename": "KakaoTalk_Image_2026-12-01-21-43-26_007.jpeg",
+        "mse": 0.32
+      },
+      {
+        "index": 29,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-49_002.jpeg",
+        "mse": 2535.57
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 12,
+    "blog_block": 18,
+    "blog_filename": "KakaoTalk_20260705_233441384_12.jpg",
+    "blog_local": "blog_images_4/012.jpg",
+    "candidates": [
+      {
+        "index": 13,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-33_013.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 18,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-39_018.jpeg",
+        "mse": 1975.05
+      },
+      {
+        "index": 9,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-30_009.jpeg",
+        "mse": 2674.83
+      }
+    ],
+    "verified": "대표 비교 이미지에서 동일 구도·내용 육안 확인 완료"
+  },
+  {
+    "blog_index": 13,
+    "blog_block": 19,
+    "blog_filename": "KakaoTalk_20260705_233441384_13.jpg",
+    "blog_local": "blog_images_4/013.jpg",
+    "candidates": [
+      {
+        "index": 14,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-36_014.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 57,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-20_007.jpeg",
+        "mse": 3166.61
+      },
+      {
+        "index": 50,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-07_020.jpeg",
+        "mse": 3275.63
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 14,
+    "blog_block": 20,
+    "blog_filename": "KakaoTalk_20260705_233441384_16.jpg",
+    "blog_local": "blog_images_4/014.jpg",
+    "candidates": [
+      {
+        "index": 17,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-38_017.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 57,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-20_007.jpeg",
+        "mse": 2574.29
+      },
+      {
+        "index": 50,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-07_020.jpeg",
+        "mse": 2750.16
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 15,
+    "blog_block": 21,
+    "blog_filename": "KakaoTalk_20260705_233602934_23.jpg",
+    "blog_local": "blog_images_4/015.jpg",
+    "candidates": [
+      {
+        "index": 74,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-38_024.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 155,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-10_013.jpeg",
+        "mse": 2228.44
+      },
+      {
+        "index": 161,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-15_019.jpeg",
+        "mse": 2248.58
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 16,
+    "blog_block": 23,
+    "blog_filename": "KakaoTalk_20260705_233602934_19.jpg",
+    "blog_local": "blog_images_4/016.jpg",
+    "candidates": [
+      {
+        "index": 70,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-32_020.jpeg",
+        "mse": 0.2
+      },
+      {
+        "index": 71,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-33_021.jpeg",
+        "mse": 1934.17
+      },
+      {
+        "index": 72,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-34_022.jpeg",
+        "mse": 2882.93
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 17,
+    "blog_block": 24,
+    "blog_filename": "KakaoTalk_20260705_233602934_26.jpg",
+    "blog_local": "blog_images_4/017.jpg",
+    "candidates": [
+      {
+        "index": 77,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-40_027.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 78,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-41_028.jpeg",
+        "mse": 1946.12
+      },
+      {
+        "index": 132,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-47_008.jpeg",
+        "mse": 3113.98
+      }
+    ],
+    "verified": "대표 비교 이미지에서 동일 구도·내용 육안 확인 완료"
+  },
+  {
+    "blog_index": 18,
+    "blog_block": 25,
+    "blog_filename": "KakaoTalk_20260705_233441384_14.jpg",
+    "blog_local": "blog_images_4/018.jpg",
+    "candidates": [
+      {
+        "index": 15,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-37_015.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 153,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-09_011.jpeg",
+        "mse": 2793.34
+      },
+      {
+        "index": 64,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-28_014.jpeg",
+        "mse": 3050.12
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 19,
+    "blog_block": 27,
+    "blog_filename": "KakaoTalk_20260705_233441384_23.jpg",
+    "blog_local": "blog_images_4/019.jpg",
+    "candidates": [
+      {
+        "index": 24,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-43_024.jpeg",
+        "mse": 0.2
+      },
+      {
+        "index": 155,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-10_013.jpeg",
+        "mse": 3223.26
+      },
+      {
+        "index": 32,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-51_028.jpeg",
+        "mse": 3275.17
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 20,
+    "blog_block": 28,
+    "blog_filename": "KakaoTalk_20260705_233441384_18.jpg",
+    "blog_local": "blog_images_4/020.jpg",
+    "candidates": [
+      {
+        "index": 19,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-40_019.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 54,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-17_004.jpeg",
+        "mse": 2730.13
+      },
+      {
+        "index": 61,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-23_011.jpeg",
+        "mse": 2824.8
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 21,
+    "blog_block": 29,
+    "blog_filename": "KakaoTalk_20260705_233441384_19.jpg",
+    "blog_local": "blog_images_4/021.jpg",
+    "candidates": [
+      {
+        "index": 20,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-40_020.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 73,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-37_023.jpeg",
+        "mse": 2755.64
+      },
+      {
+        "index": 41,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-58_011.jpeg",
+        "mse": 2983.56
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 22,
+    "blog_block": 30,
+    "blog_filename": "KakaoTalk_20260705_233441384_20.jpg",
+    "blog_local": "blog_images_4/022.jpg",
+    "candidates": [
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 22,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-42_022.jpeg",
+        "mse": 1928.7
+      },
+      {
+        "index": 73,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-37_023.jpeg",
+        "mse": 2251.41
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 23,
+    "blog_block": 32,
+    "blog_filename": "KakaoTalk_20260705_233441384_24.jpg",
+    "blog_local": "blog_images_4/023.jpg",
+    "candidates": [
+      {
+        "index": 25,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-44_025.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 26,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-45_026.jpeg",
+        "mse": 2369.96
+      },
+      {
+        "index": 57,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-20_007.jpeg",
+        "mse": 2778.1
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 24,
+    "blog_block": 34,
+    "blog_filename": "KakaoTalk_20260705_233602934_12.jpg",
+    "blog_local": "blog_images_4/024.jpg",
+    "candidates": [
+      {
+        "index": 63,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-28_013.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 64,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-28_014.jpeg",
+        "mse": 549.1
+      },
+      {
+        "index": 49,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-06_019.jpeg",
+        "mse": 2076.32
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 25,
+    "blog_block": 35,
+    "blog_filename": "KakaoTalk_20260705_233441384_28.jpg",
+    "blog_local": "blog_images_4/025.jpg",
+    "candidates": [
+      {
+        "index": 35,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-53_029.jpeg",
+        "mse": 0.2
+      },
+      {
+        "index": 28,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-48_027.jpeg",
+        "mse": 3243.48
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 3250.95
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 26,
+    "blog_block": 37,
+    "blog_filename": "KakaoTalk_20260705_233441384_29.jpg",
+    "blog_local": "blog_images_4/026.jpg",
+    "candidates": [
+      {
+        "index": 37,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-54_030.jpeg",
+        "mse": 0.29
+      },
+      {
+        "index": 4,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-27_004.jpeg",
+        "mse": 2313.26
+      },
+      {
+        "index": 148,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-05_006.jpeg",
+        "mse": 2499.9
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 27,
+    "blog_block": 37,
+    "blog_filename": "KakaoTalk_20260705_233458014_01.jpg",
+    "blog_local": "blog_images_4/027.jpg",
+    "candidates": [
+      {
+        "index": 29,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-49_002.jpeg",
+        "mse": 0.31
+      },
+      {
+        "index": 87,
+        "filename": "KakaoTalk_Image_2026-12-01-21-43-26_007.jpeg",
+        "mse": 2535.91
+      },
+      {
+        "index": 94,
+        "filename": "KakaoTalk_Image_2026-12-01-21-48-50_007.jpeg",
+        "mse": 2535.91
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 28,
+    "blog_block": 37,
+    "blog_filename": "KakaoTalk_20260705_233458014_02.jpg",
+    "blog_local": "blog_images_4/028.jpg",
+    "candidates": [
+      {
+        "index": 30,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-50_003.jpeg",
+        "mse": 0.29
+      },
+      {
+        "index": 49,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-06_019.jpeg",
+        "mse": 2799.57
+      },
+      {
+        "index": 50,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-07_020.jpeg",
+        "mse": 2926.93
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 29,
+    "blog_block": 38,
+    "blog_filename": "KakaoTalk_20260705_233458014_05.jpg",
+    "blog_local": "blog_images_4/029.jpg",
+    "candidates": [
+      {
+        "index": 34,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-53_006.jpeg",
+        "mse": 0.35
+      },
+      {
+        "index": 36,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-54_007.jpeg",
+        "mse": 2353.69
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 2788.1
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 30,
+    "blog_block": 38,
+    "blog_filename": "KakaoTalk_20260705_233458014_04.jpg",
+    "blog_local": "blog_images_4/030.jpg",
+    "candidates": [
+      {
+        "index": 33,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-52_005.jpeg",
+        "mse": 0.33
+      },
+      {
+        "index": 60,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-22_010.jpeg",
+        "mse": 2922.6
+      },
+      {
+        "index": 19,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-40_019.jpeg",
+        "mse": 2955.69
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 31,
+    "blog_block": 39,
+    "blog_filename": "KakaoTalk_20260705_233602934_28.jpg",
+    "blog_local": "blog_images_4/031.jpg",
+    "candidates": [
+      {
+        "index": 79,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-42_029.jpeg",
+        "mse": 0.31
+      },
+      {
+        "index": 23,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-42_023.jpeg",
+        "mse": 2875.95
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 2896.66
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 32,
+    "blog_block": 39,
+    "blog_filename": "KakaoTalk_20260705_233606319_01.jpg",
+    "blog_local": "blog_images_4/032.jpg",
+    "candidates": [
+      {
+        "index": 89,
+        "filename": "KakaoTalk_Image_2026-12-01-21-48-46_002.jpeg",
+        "mse": 0.34
+      },
+      {
+        "index": 82,
+        "filename": "KakaoTalk_Image_2026-12-01-21-43-20_002.jpeg",
+        "mse": 0.34
+      },
+      {
+        "index": 22,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-42_022.jpeg",
+        "mse": 2504.55
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 33,
+    "blog_block": 41,
+    "blog_filename": "KakaoTalk_20260705_233602934_07.jpg",
+    "blog_local": "blog_images_4/033.jpg",
+    "candidates": [
+      {
+        "index": 58,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-21_008.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 89,
+        "filename": "KakaoTalk_Image_2026-12-01-21-48-46_002.jpeg",
+        "mse": 2647.03
+      },
+      {
+        "index": 82,
+        "filename": "KakaoTalk_Image_2026-12-01-21-43-20_002.jpeg",
+        "mse": 2647.03
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 34,
+    "blog_block": 42,
+    "blog_filename": "KakaoTalk_20260705_233458014_11.jpg",
+    "blog_local": "blog_images_4/034.jpg",
+    "candidates": [
+      {
+        "index": 42,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-58_012.jpeg",
+        "mse": 0.2
+      },
+      {
+        "index": 80,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-43_030.jpeg",
+        "mse": 2777.42
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 2826.03
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 35,
+    "blog_block": 43,
+    "blog_filename": "KakaoTalk_20260705_233458014_17.jpg",
+    "blog_local": "blog_images_4/035.jpg",
+    "candidates": [
+      {
+        "index": 48,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-05_018.jpeg",
+        "mse": 0.2
+      },
+      {
+        "index": 46,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-03_016.jpeg",
+        "mse": 1852.31
+      },
+      {
+        "index": 45,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-01_015.jpeg",
+        "mse": 2195.8
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 36,
+    "blog_block": 44,
+    "blog_filename": "KakaoTalk_20260705_233602934_02.jpg",
+    "blog_local": "blog_images_4/036.jpg",
+    "candidates": [
+      {
+        "index": 53,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-16_003.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 57,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-20_007.jpeg",
+        "mse": 3392.88
+      },
+      {
+        "index": 22,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-42_022.jpeg",
+        "mse": 3442.71
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 37,
+    "blog_block": 46,
+    "blog_filename": "KakaoTalk_20260705_233717953_02.jpg",
+    "blog_local": "blog_images_4/037.jpg",
+    "candidates": [
+      {
+        "index": 97,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-16_003.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 50,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-07_020.jpeg",
+        "mse": 3507.47
+      },
+      {
+        "index": 54,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-17_004.jpeg",
+        "mse": 4117.48
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 38,
+    "blog_block": 48,
+    "blog_filename": "KakaoTalk_20260705_233717953_04.jpg",
+    "blog_local": "blog_images_4/038.jpg",
+    "candidates": [
+      {
+        "index": 99,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-17_005.jpeg",
+        "mse": 0.22
+      },
+      {
+        "index": 161,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-15_019.jpeg",
+        "mse": 4211.0
+      },
+      {
+        "index": 132,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-47_008.jpeg",
+        "mse": 4280.45
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 39,
+    "blog_block": 49,
+    "blog_filename": "KakaoTalk_20260705_233717953_01.jpg",
+    "blog_local": "blog_images_4/039.jpg",
+    "candidates": [
+      {
+        "index": 96,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-15_002.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 136,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-49_012.jpeg",
+        "mse": 3878.93
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 3968.42
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 40,
+    "blog_block": 51,
+    "blog_filename": "KakaoTalk_20260705_233717953_09.jpg",
+    "blog_local": "blog_images_4/040.jpg",
+    "candidates": [
+      {
+        "index": 104,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-20_010.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 103,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-19_009.jpeg",
+        "mse": 2901.5
+      },
+      {
+        "index": 166,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-19_024.jpeg",
+        "mse": 3637.21
+      }
+    ],
+    "verified": "대표 비교 이미지에서 동일 구도·내용 육안 확인 완료"
+  },
+  {
+    "blog_index": 41,
+    "blog_block": 52,
+    "blog_filename": "KakaoTalk_20260705_233717953_06.jpg",
+    "blog_local": "blog_images_4/041.jpg",
+    "candidates": [
+      {
+        "index": 101,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-18_007.jpeg",
+        "mse": 0.22
+      },
+      {
+        "index": 111,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-27_017.jpeg",
+        "mse": 3792.88
+      },
+      {
+        "index": 54,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-17_004.jpeg",
+        "mse": 3858.78
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 42,
+    "blog_block": 53,
+    "blog_filename": "KakaoTalk_20260705_233717953_10.jpg",
+    "blog_local": "blog_images_4/042.jpg",
+    "candidates": [
+      {
+        "index": 105,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-21_011.jpeg",
+        "mse": 0.17
+      },
+      {
+        "index": 106,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-21_012.jpeg",
+        "mse": 3351.53
+      },
+      {
+        "index": 164,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-17_022.jpeg",
+        "mse": 3734.0
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 43,
+    "blog_block": 55,
+    "blog_filename": "KakaoTalk_20260705_233717953_26.jpg",
+    "blog_local": "blog_images_4/043.jpg",
+    "candidates": [
+      {
+        "index": 121,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-38_027.jpeg",
+        "mse": 0.21
+      },
+      {
+        "index": 120,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-37_026.jpeg",
+        "mse": 3088.4
+      },
+      {
+        "index": 117,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-34_023.jpeg",
+        "mse": 3488.58
+      }
+    ],
+    "verified": "대표 비교 이미지에서 동일 구도·내용 육안 확인 완료"
+  },
+  {
+    "blog_index": 44,
+    "blog_block": 56,
+    "blog_filename": "KakaoTalk_20260705_233717953_18.jpg",
+    "blog_local": "blog_images_4/044.jpg",
+    "candidates": [
+      {
+        "index": 113,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-29_019.jpeg",
+        "mse": 0.17
+      },
+      {
+        "index": 114,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-30_020.jpeg",
+        "mse": 4459.5
+      },
+      {
+        "index": 135,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-48_011.jpeg",
+        "mse": 5026.85
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 45,
+    "blog_block": 57,
+    "blog_filename": "KakaoTalk_20260705_233717953_22.jpg",
+    "blog_local": "blog_images_4/045.jpg",
+    "candidates": [
+      {
+        "index": 117,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-34_023.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 120,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-37_026.jpeg",
+        "mse": 3320.43
+      },
+      {
+        "index": 121,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-38_027.jpeg",
+        "mse": 3489.36
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 46,
+    "blog_block": 59,
+    "blog_filename": "KakaoTalk_20260705_233727323.jpg",
+    "blog_local": "blog_images_4/046.jpg",
+    "candidates": [
+      {
+        "index": 125,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-41_001.jpeg",
+        "mse": 0.17
+      },
+      {
+        "index": 126,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-42_002.jpeg",
+        "mse": 2977.21
+      },
+      {
+        "index": 124,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-41_030.jpeg",
+        "mse": 3026.55
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 47,
+    "blog_block": 60,
+    "blog_filename": "KakaoTalk_20260705_233717953_27.jpg",
+    "blog_local": "blog_images_4/047.jpg",
+    "candidates": [
+      {
+        "index": 122,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-39_028.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 123,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-40_029.jpeg",
+        "mse": 1113.9
+      },
+      {
+        "index": 57,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-20_007.jpeg",
+        "mse": 3118.13
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 48,
+    "blog_block": 61,
+    "blog_filename": "KakaoTalk_20260705_233727323_03.jpg",
+    "blog_local": "blog_images_4/048.jpg",
+    "candidates": [
+      {
+        "index": 128,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-44_004.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 129,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-45_005.jpeg",
+        "mse": 2826.5
+      },
+      {
+        "index": 102,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-19_008.jpeg",
+        "mse": 3579.72
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 49,
+    "blog_block": 63,
+    "blog_filename": "KakaoTalk_20260705_233727323_15.jpg",
+    "blog_local": "blog_images_4/049.jpg",
+    "candidates": [
+      {
+        "index": 140,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-51_016.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 141,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-52_017.jpeg",
+        "mse": 3495.33
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 3599.79
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 50,
+    "blog_block": 64,
+    "blog_filename": "KakaoTalk_20260705_233727323_11.jpg",
+    "blog_local": "blog_images_4/050.jpg",
+    "candidates": [
+      {
+        "index": 136,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-49_012.jpeg",
+        "mse": 0.27
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 3384.15
+      },
+      {
+        "index": 94,
+        "filename": "KakaoTalk_Image_2026-12-01-21-48-50_007.jpeg",
+        "mse": 3657.1
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 51,
+    "blog_block": 64,
+    "blog_filename": "KakaoTalk_20260705_233727323_12.jpg",
+    "blog_local": "blog_images_4/051.jpg",
+    "candidates": [
+      {
+        "index": 137,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-49_013.jpeg",
+        "mse": 0.28
+      },
+      {
+        "index": 118,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-35_024.jpeg",
+        "mse": 4421.31
+      },
+      {
+        "index": 26,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-45_026.jpeg",
+        "mse": 4422.87
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 52,
+    "blog_block": 65,
+    "blog_filename": "KakaoTalk_20260705_233727323_08.jpg",
+    "blog_local": "blog_images_4/052.jpg",
+    "candidates": [
+      {
+        "index": 133,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-47_009.jpeg",
+        "mse": 0.17
+      },
+      {
+        "index": 80,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-43_030.jpeg",
+        "mse": 3116.32
+      },
+      {
+        "index": 9,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-30_009.jpeg",
+        "mse": 3227.1
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 53,
+    "blog_block": 66,
+    "blog_filename": "KakaoTalk_20260705_233727323_05.jpg",
+    "blog_local": "blog_images_4/053.jpg",
+    "candidates": [
+      {
+        "index": 130,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-45_006.jpeg",
+        "mse": 0.31
+      },
+      {
+        "index": 174,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-18_002.jpeg",
+        "mse": 3104.63
+      },
+      {
+        "index": 175,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-19_003.jpeg",
+        "mse": 3258.9
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 54,
+    "blog_block": 66,
+    "blog_filename": "KakaoTalk_20260705_233727323_07.jpg",
+    "blog_local": "blog_images_4/054.jpg",
+    "candidates": [
+      {
+        "index": 132,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-47_008.jpeg",
+        "mse": 0.3
+      },
+      {
+        "index": 135,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-48_011.jpeg",
+        "mse": 2384.59
+      },
+      {
+        "index": 22,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-42_022.jpeg",
+        "mse": 2647.64
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 55,
+    "blog_block": 68,
+    "blog_filename": "KakaoTalk_20260705_233805484_02.jpg",
+    "blog_local": "blog_images_4/055.jpg",
+    "candidates": [
+      {
+        "index": 145,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-02_003.jpeg",
+        "mse": 0.33
+      },
+      {
+        "index": 144,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-01_002.jpeg",
+        "mse": 997.58
+      },
+      {
+        "index": 147,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-04_005.jpeg",
+        "mse": 1355.81
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 56,
+    "blog_block": 68,
+    "blog_filename": "KakaoTalk_20260705_233805484_07.jpg",
+    "blog_local": "blog_images_4/056.jpg",
+    "candidates": [
+      {
+        "index": 150,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-07_008.jpeg",
+        "mse": 0.34
+      },
+      {
+        "index": 149,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-06_007.jpeg",
+        "mse": 1392.42
+      },
+      {
+        "index": 3,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-26_003.jpeg",
+        "mse": 1874.64
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 57,
+    "blog_block": 69,
+    "blog_filename": "KakaoTalk_20260705_233805484_17.jpg",
+    "blog_local": "blog_images_4/057.jpg",
+    "candidates": [
+      {
+        "index": 160,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-14_018.jpeg",
+        "mse": 0.31
+      },
+      {
+        "index": 41,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-58_011.jpeg",
+        "mse": 2643.22
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 2651.5
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 58,
+    "blog_block": 69,
+    "blog_filename": "KakaoTalk_20260705_233805484_05.jpg",
+    "blog_local": "blog_images_4/058.jpg",
+    "candidates": [
+      {
+        "index": 148,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-05_006.jpeg",
+        "mse": 0.33
+      },
+      {
+        "index": 4,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-27_004.jpeg",
+        "mse": 2129.88
+      },
+      {
+        "index": 37,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-54_030.jpeg",
+        "mse": 2495.45
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 59,
+    "blog_block": 70,
+    "blog_filename": "KakaoTalk_20260705_233805484_12.jpg",
+    "blog_local": "blog_images_4/059.jpg",
+    "candidates": [
+      {
+        "index": 155,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-10_013.jpeg",
+        "mse": 0.3
+      },
+      {
+        "index": 49,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-06_019.jpeg",
+        "mse": 1977.95
+      },
+      {
+        "index": 161,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-15_019.jpeg",
+        "mse": 2058.49
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 60,
+    "blog_block": 70,
+    "blog_filename": "KakaoTalk_20260705_233805484_11.jpg",
+    "blog_local": "blog_images_4/060.jpg",
+    "candidates": [
+      {
+        "index": 154,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-09_012.jpeg",
+        "mse": 0.3
+      },
+      {
+        "index": 157,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-12_015.jpeg",
+        "mse": 1959.52
+      },
+      {
+        "index": 143,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-00_001.jpeg",
+        "mse": 2180.21
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 61,
+    "blog_block": 72,
+    "blog_filename": "KakaoTalk_20260705_233813527_02.jpg",
+    "blog_local": "blog_images_4/061.jpg",
+    "candidates": [
+      {
+        "index": 175,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-19_003.jpeg",
+        "mse": 0.34
+      },
+      {
+        "index": 151,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-07_009.jpeg",
+        "mse": 1003.01
+      },
+      {
+        "index": 6,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-29_006.jpeg",
+        "mse": 1196.73
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 62,
+    "blog_block": 72,
+    "blog_filename": "KakaoTalk_20260705_233805484_18.jpg",
+    "blog_local": "blog_images_4/062.jpg",
+    "candidates": [
+      {
+        "index": 161,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-15_019.jpeg",
+        "mse": 0.32
+      },
+      {
+        "index": 155,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-10_013.jpeg",
+        "mse": 2058.78
+      },
+      {
+        "index": 49,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-06_019.jpeg",
+        "mse": 2145.25
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 63,
+    "blog_block": 73,
+    "blog_filename": "KakaoTalk_20260705_233805484_19.jpg",
+    "blog_local": "blog_images_4/063.jpg",
+    "candidates": [
+      {
+        "index": 162,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-16_020.jpeg",
+        "mse": 0.33
+      },
+      {
+        "index": 7,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-29_007.jpeg",
+        "mse": 1487.17
+      },
+      {
+        "index": 163,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-16_021.jpeg",
+        "mse": 1695.57
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 64,
+    "blog_block": 73,
+    "blog_filename": "KakaoTalk_20260705_233805484_23.jpg",
+    "blog_local": "blog_images_4/064.jpg",
+    "candidates": [
+      {
+        "index": 166,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-19_024.jpeg",
+        "mse": 0.34
+      },
+      {
+        "index": 164,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-17_022.jpeg",
+        "mse": 2525.76
+      },
+      {
+        "index": 3,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-26_003.jpeg",
+        "mse": 2744.03
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 65,
+    "blog_block": 74,
+    "blog_filename": "KakaoTalk_20260705_233805484_24.jpg",
+    "blog_local": "blog_images_4/065.jpg",
+    "candidates": [
+      {
+        "index": 167,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-21_025.jpeg",
+        "mse": 0.32
+      },
+      {
+        "index": 168,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-22_026.jpeg",
+        "mse": 1029.28
+      },
+      {
+        "index": 169,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-22_027.jpeg",
+        "mse": 1791.97
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 66,
+    "blog_block": 74,
+    "blog_filename": "KakaoTalk_20260705_233805484_28.jpg",
+    "blog_local": "blog_images_4/066.jpg",
+    "candidates": [
+      {
+        "index": 171,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-25_029.jpeg",
+        "mse": 0.33
+      },
+      {
+        "index": 172,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-27_030.jpeg",
+        "mse": 1639.64
+      },
+      {
+        "index": 173,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-16_001.jpeg",
+        "mse": 1992.94
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 67,
+    "blog_block": 76,
+    "blog_filename": "KakaoTalk_20260705_233813527_03.jpg",
+    "blog_local": "blog_images_4/067.jpg",
+    "candidates": [
+      {
+        "index": 176,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-21_004.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 178,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-24_006.jpeg",
+        "mse": 1420.65
+      },
+      {
+        "index": 177,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-22_005.jpeg",
+        "mse": 2112.03
+      }
+    ],
+    "verified": "대표 비교 이미지에서 동일 구도·내용 육안 확인 완료"
+  },
+  {
+    "blog_index": 68,
+    "blog_block": 77,
+    "blog_filename": "KakaoTalk_20260705_233813527_07.jpg",
+    "blog_local": "blog_images_4/068.jpg",
+    "candidates": [
+      {
+        "index": 180,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-28_008.jpeg",
+        "mse": 0.18
+      },
+      {
+        "index": 179,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-26_007.jpeg",
+        "mse": 1050.41
+      },
+      {
+        "index": 175,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-19_003.jpeg",
+        "mse": 3746.32
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 69,
+    "blog_block": 78,
+    "blog_filename": "KakaoTalk_20260705_233813527_10.jpg",
+    "blog_local": "blog_images_4/069.jpg",
+    "candidates": [
+      {
+        "index": 183,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-32_011.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 182,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-30_010.jpeg",
+        "mse": 3152.93
+      },
+      {
+        "index": 156,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-11_014.jpeg",
+        "mse": 3490.36
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 70,
+    "blog_block": 79,
+    "blog_filename": "KakaoTalk_20260705_233813527_11.jpg",
+    "blog_local": "blog_images_4/070.jpg",
+    "candidates": [
+      {
+        "index": 184,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-34_012.jpeg",
+        "mse": 0.19
+      },
+      {
+        "index": 185,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-35_013.jpeg",
+        "mse": 2069.78
+      },
+      {
+        "index": 165,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-18_023.jpeg",
+        "mse": 3728.45
+      }
+    ],
+    "verified": "계산상 매우 가까운 후보; 개별 원본-게시 사진 육안 대조 미수행"
+  },
+  {
+    "blog_index": 71,
+    "blog_block": 81,
+    "blog_filename": "KakaoTalk_20260705_233904414_01.jpg",
+    "blog_local": "blog_images_4/071.jpg",
+    "candidates": [
+      {
+        "index": 49,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-06_019.jpeg",
+        "mse": 3559.04
+      },
+      {
+        "index": 50,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-07_020.jpeg",
+        "mse": 3692.97
+      },
+      {
+        "index": 155,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-10_013.jpeg",
+        "mse": 3839.98
+      }
+    ],
+    "verified": "원본 동일사진 미발견; 게시 사진 육안 열람 완료; 후보는 불일치"
+  },
+  {
+    "blog_index": 72,
+    "blog_block": 81,
+    "blog_filename": "KakaoTalk_20260705_233904414_09.jpg",
+    "blog_local": "blog_images_4/072.jpg",
+    "candidates": [
+      {
+        "index": 132,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-47_008.jpeg",
+        "mse": 4562.29
+      },
+      {
+        "index": 167,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-21_025.jpeg",
+        "mse": 4710.37
+      },
+      {
+        "index": 125,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-41_001.jpeg",
+        "mse": 4710.81
+      }
+    ],
+    "verified": "원본 동일사진 미발견; 게시 사진 육안 열람 완료; 후보는 불일치"
+  },
+  {
+    "blog_index": 73,
+    "blog_block": 82,
+    "blog_filename": "KakaoTalk_20260705_233904414_02.jpg",
+    "blog_local": "blog_images_4/073.jpg",
+    "candidates": [
+      {
+        "index": 105,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-21_011.jpeg",
+        "mse": 4497.45
+      },
+      {
+        "index": 106,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-21_012.jpeg",
+        "mse": 4522.93
+      },
+      {
+        "index": 3,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-26_003.jpeg",
+        "mse": 4534.5
+      }
+    ],
+    "verified": "원본 동일사진 미발견; 게시 사진 육안 열람 완료; 후보는 불일치"
+  },
+  {
+    "blog_index": 74,
+    "blog_block": 82,
+    "blog_filename": "KakaoTalk_20260705_233904414_04.jpg",
+    "blog_local": "blog_images_4/074.jpg",
+    "candidates": [
+      {
+        "index": 135,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-48_011.jpeg",
+        "mse": 3400.36
+      },
+      {
+        "index": 108,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-23_014.jpeg",
+        "mse": 3669.31
+      },
+      {
+        "index": 41,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-58_011.jpeg",
+        "mse": 3734.28
+      }
+    ],
+    "verified": "원본 동일사진 미발견; 게시 사진 육안 열람 완료; 후보는 불일치"
+  },
+  {
+    "blog_index": 75,
+    "blog_block": 83,
+    "blog_filename": "KakaoTalk_20260705_233904414_10.jpg",
+    "blog_local": "blog_images_4/075.jpg",
+    "candidates": [
+      {
+        "index": 125,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-41_001.jpeg",
+        "mse": 3108.2
+      },
+      {
+        "index": 124,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-41_030.jpeg",
+        "mse": 3576.15
+      },
+      {
+        "index": 126,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-42_002.jpeg",
+        "mse": 3611.02
+      }
+    ],
+    "verified": "원본 동일사진 미발견; 게시 사진 육안 열람 완료; 후보는 불일치"
+  },
+  {
+    "blog_index": 76,
+    "blog_block": 83,
+    "blog_filename": "KakaoTalk_20260705_233904414.jpg",
+    "blog_local": "blog_images_4/076.jpg",
+    "candidates": [
+      {
+        "index": 98,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-16_004.jpeg",
+        "mse": 2742.19
+      },
+      {
+        "index": 166,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-19_024.jpeg",
+        "mse": 4038.49
+      },
+      {
+        "index": 156,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-11_014.jpeg",
+        "mse": 4523.65
+      }
+    ],
+    "verified": "원본 동일사진 미발견; 게시 사진 육안 열람 완료; 후보는 불일치"
+  },
+  {
+    "blog_index": 77,
+    "blog_block": 84,
+    "blog_filename": "KakaoTalk_20260705_233904414_18.jpg",
+    "blog_local": "blog_images_4/077.jpg",
+    "candidates": [
+      {
+        "index": 132,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-47_008.jpeg",
+        "mse": 1857.73
+      },
+      {
+        "index": 123,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-40_029.jpeg",
+        "mse": 2718.98
+      },
+      {
+        "index": 122,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-39_028.jpeg",
+        "mse": 2736.64
+      }
+    ],
+    "verified": "원본 동일사진 미발견; 게시 사진 육안 열람 완료; 후보는 불일치"
+  },
+  {
+    "blog_index": 78,
+    "blog_block": 84,
+    "blog_filename": "KakaoTalk_20260705_233904414_14.jpg",
+    "blog_local": "blog_images_4/078.jpg",
+    "candidates": [
+      {
+        "index": 96,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-15_002.jpeg",
+        "mse": 3559.4
+      },
+      {
+        "index": 136,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-49_012.jpeg",
+        "mse": 4117.17
+      },
+      {
+        "index": 21,
+        "filename": "KakaoTalk_Image_2026-12-01-21-40-41_021.jpeg",
+        "mse": 4338.72
+      }
+    ],
+    "verified": "원본 동일사진 미발견; 게시 사진 육안 열람 완료; 후보는 불일치"
+  },
+  {
+    "blog_index": 79,
+    "blog_block": 86,
+    "blog_filename": "KakaoTalk_20260705_233904414_23.jpg",
+    "blog_local": "blog_images_4/079.jpg",
+    "candidates": [
+      {
+        "index": 172,
+        "filename": "KakaoTalk_Image_2026-12-01-21-56-27_030.jpeg",
+        "mse": 3636.67
+      },
+      {
+        "index": 173,
+        "filename": "KakaoTalk_Image_2026-12-01-21-58-16_001.jpeg",
+        "mse": 3848.82
+      },
+      {
+        "index": 50,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-07_020.jpeg",
+        "mse": 3917.14
+      }
+    ],
+    "verified": "원본 동일사진 미발견; 게시 사진 육안 열람 완료; 후보는 불일치"
+  },
+  {
+    "blog_index": 80,
+    "blog_block": 89,
+    "blog_filename": "222.jpg",
+    "blog_local": "blog_images_4/080.jpg",
+    "candidates": [
+      {
+        "index": 102,
+        "filename": "KakaoTalk_Image_2026-12-01-21-51-19_008.jpeg",
+        "mse": 3330.62
+      },
+      {
+        "index": 57,
+        "filename": "KakaoTalk_Image_2026-12-01-21-41-20_007.jpeg",
+        "mse": 3617.84
+      },
+      {
+        "index": 127,
+        "filename": "KakaoTalk_Image_2026-12-01-21-53-43_003.jpeg",
+        "mse": 3656.68
+      }
+    ],
+    "verified": "원본 대응 미확인; 자동 후보를 일치로 사용 금지"
+  }
+]

@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-08",
+  "case": 5,
+  "source_description_read": true,
+  "reviewed_guides": [
+    "03_시공구분과_사실검증.md",
+    "09_사진선택과배치_가이드.md",
+    "14_AI초안작성과검수_지침.md"
+  ],
+  "contact_sheets_read": [
+    "원본연락판_01.jpg",
+    "원본연락판_02.jpg"
+  ],
+  "all_25_contact_thumbnails_actually_viewed": true,
+  "individually_enlarged_1400px": [
+    25,
+    2,
+    4,
+    3,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    18,
+    23,
+    20,
+    21,
+    24
+  ],
+  "originals_changed": false,
+  "suggested_order": [
+    25,
+    2,
+    4,
+    3,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    18,
+    23,
+    20,
+    21,
+    24
+  ],
+  "photo_rows": [
+    {
+      "index": 1,
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-04_001.jpeg",
+      "selected_candidate": false,
+      "review_scope": "원본 연락판 실제 확인만",
+      "role": "수리 후·재시공 전 전경 후보",
+      "visible_facts": "흰색 S580 앞사선, 번호판 부착, 유리·차체 물기",
+      "limits": "연락판만 확인; 이번 선택 후보에는 쓰지 않음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 13:52:55",
+      "stage_basis": "선택 전 원본 확대 재검토 필요"
+    },
+    {
+      "index": 2,
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "수리 후·재시공 전 앞사선",
+      "visible_facts": "차량 전경과 앞범퍼·운전석 램프 위치, 번호판 부착",
+      "limits": "사고 손상 상태 사진이 아님. 물기만으로 세정 완료를 뜻하지 않음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 13:52:58",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 3,
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-07_003.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "수리 후·재시공 전 정면",
+      "visible_facts": "정면에서 범퍼 양쪽·그릴·램프 배치, 번호판 부착",
+      "limits": "필름 부착 전이라는 기존 장면·게시 문맥 교차 근거 사용. 광택만으로 판정하지 않음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 13:53:07",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 4,
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-09_004.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "수리 후·재시공 전 반대 사선",
+      "visible_facts": "범퍼 반대편을 포함한 전체 앞모습",
+      "limits": "사고 흠집을 제거했다는 전후 비교로 사용 금지",
+      "DateTimeOriginal_as_recorded": "2026:08:20 13:53:12",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 5,
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-09_005.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "엠블럼 분리 장면",
+      "visible_facts": "장갑 낀 손에 원형 엠블럼, 원래 자리와 고정 구멍이 보임",
+      "limits": "분리 사실은 확인 가능. 탈거 이유·전용 공구·전파츠 탈거·복원 절차는 미확인",
+      "DateTimeOriginal_as_recorded": "2026:08:20 14:06:28",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 6,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-31_006.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "준비 구간 전경",
+      "visible_facts": "보닛이 열렸고 앞범퍼의 원형 엠블럼·번호판이 없는 전경",
+      "limits": "표면 정밀 세정·약제·탈지·검수의 근거가 아님. 준비 구간의 차량 모습 정도로 사용",
+      "DateTimeOriginal_as_recorded": "2026:08:20 14:09:52",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 7,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-36_007.jpeg",
+      "selected_candidate": false,
+      "review_scope": "원본 연락판 실제 확인만",
+      "role": "준비 구간 전경 후보",
+      "visible_facts": "6과 유사한 보닛 열린 전경",
+      "limits": "연락판만 확인; 동일 역할 중복 후보",
+      "DateTimeOriginal_as_recorded": "2026:08:20 14:09:54",
+      "stage_basis": "선택 전 원본 확대 재검토 필요"
+    },
+    {
+      "index": 8,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-41_008.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "범퍼에 필름을 넓게 올린 단계",
+      "visible_facts": "전면 전체에 투명 시트, 굴곡 위 주름·모서리 들림, 휠 앞과 하단으로 남은 여유분, 액체·거품",
+      "limits": "단순 세정 장면으로 분류하면 부정확. 약제 종류·스퀴징 수행·장력·온도·한 장 최종시공은 알 수 없음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 14:16:10",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 9,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-45_009.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "범퍼 필름 적용 중 다른 각도",
+      "visible_facts": "전면에 놓인 투명 필름과 운전석 쪽 측면·하단 여유분, 넓은 면의 외관",
+      "limits": "유리처럼 완성됐다는 마감 주장이나 세부 재단 방법 근거가 아님",
+      "DateTimeOriginal_as_recorded": "2026:08:20 14:21:51",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 10,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-50_010.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "범퍼 반대편 적용 진행",
+      "visible_facts": "반대 사선에서 흰 도장면·검은 흡기구·크롬, 그릴 앞·범퍼 하단에 남은 투명 필름",
+      "limits": "하단 여유분이 남은 진행 모습. 최종 안쪽 말기·경계0mm·무탈거 완료 등 금지",
+      "DateTimeOriginal_as_recorded": "2026:08:20 15:27:10",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 11,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-51_011.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "운전석 헤드라이트 필름 적용 중 근접",
+      "visible_facts": "램프 위 투명 필름, 기포·물기, 램프 주변으로 넓게 남은 필름",
+      "limits": "미완성 적용 장면. 렌즈 기능 검사·빛투과율·적합 제품·끝단 완성의 증거 아님",
+      "DateTimeOriginal_as_recorded": "2026:08:20 17:13:04",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 12,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-52_012.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "운전석 헤드라이트 필름 적용 중 넓은 각도",
+      "visible_facts": "11과 같은 램프 적용 상태에서 범퍼·휠과 연결 위치가 더 보임",
+      "limits": "11과 같은 단계·비슷한 순간. 별개의 공정 단계로 명명하지 않음. 다른 구도 역할로 사용",
+      "DateTimeOriginal_as_recorded": "2026:08:20 17:13:06",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 13,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-54_013.jpeg",
+      "selected_candidate": false,
+      "review_scope": "원본 연락판 실제 확인만",
+      "role": "단계 미확인 전경 후보",
+      "visible_facts": "보닛 열린 앞사선",
+      "limits": "연락판만 확인; 세부 공정·완성 단계 새 판정 없음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:03:14",
+      "stage_basis": "선택 전 원본 확대 재검토 필요"
+    },
+    {
+      "index": 14,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-56_014.jpeg",
+      "selected_candidate": false,
+      "review_scope": "원본 연락판 실제 확인만",
+      "role": "단계 미확인 전경 후보",
+      "visible_facts": "보닛 열린 정면",
+      "limits": "연락판만 확인; 세부 공정·완성 단계 새 판정 없음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:03:20",
+      "stage_basis": "선택 전 원본 확대 재검토 필요"
+    },
+    {
+      "index": 15,
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-58_015.jpeg",
+      "selected_candidate": false,
+      "review_scope": "원본 연락판 실제 확인만",
+      "role": "외관 전경 후보",
+      "visible_facts": "보닛 열린 앞사선",
+      "limits": "연락판만 확인; 이번 본문 선택에 쓰지 않음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:19:14",
+      "stage_basis": "선택 전 원본 확대 재검토 필요"
+    },
+    {
+      "index": 16,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-05_016.jpeg",
+      "selected_candidate": false,
+      "review_scope": "원본 연락판 실제 확인만",
+      "role": "외관 전경 후보",
+      "visible_facts": "15와 유사한 보닛 열린 전경",
+      "limits": "연락판만 확인; 이번 본문 선택에 쓰지 않음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:19:16",
+      "stage_basis": "선택 전 원본 확대 재검토 필요"
+    },
+    {
+      "index": 17,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-09_017.jpeg",
+      "selected_candidate": false,
+      "review_scope": "원본 연락판 실제 확인만",
+      "role": "램프·범퍼 결과 후보",
+      "visible_facts": "램프와 범퍼가 함께 보이는 사선",
+      "limits": "연락판만 확인; 이번 본문 선택에 쓰지 않음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:19:19",
+      "stage_basis": "선택 전 원본 확대 재검토 필요"
+    },
+    {
+      "index": 18,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-10_018.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "램프 결과 근접",
+      "visible_facts": "운전석 램프의 윤곽·내부 디테일이 보이고 작업 중 늘어진 원단이 보이지 않음",
+      "limits": "U 시공범위+실제 사진+기존 대응·완료 문맥으로 결과 분류. 무기포·미세경계·광학 검사완료 보장 금지",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:19:23",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 19,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-13_019.jpeg",
+      "selected_candidate": false,
+      "review_scope": "원본 연락판 실제 확인만",
+      "role": "완성 정면 후보",
+      "visible_facts": "보닛 열린 정면 외관",
+      "limits": "연락판만 확인; 이번 본문 선택에 쓰지 않음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:19:33",
+      "stage_basis": "선택 전 원본 확대 재검토 필요"
+    },
+    {
+      "index": 20,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-15_020.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "완성 반대 사선 전경",
+      "visible_facts": "보닛 닫힌 앞사선, 앞범퍼의 전체 모양",
+      "limits": "조명·물기·번호판 차이를 필름 효과로 설명하지 않음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:19:46",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 21,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-17_021.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "완성 정면 전경",
+      "visible_facts": "보닛 닫힌 정면, 범퍼 양쪽과 그릴·램프 배치",
+      "limits": "외관 결과를 볼 수 있지만 도장 수리 품질·보호 성능 시험은 아님",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:19:56",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 22,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-22_022.jpeg",
+      "selected_candidate": false,
+      "review_scope": "원본 연락판 실제 확인만",
+      "role": "완성 정면 후보",
+      "visible_facts": "21과 유사한 정면 외관",
+      "limits": "연락판만 확인; 이번 본문 선택에 쓰지 않음",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:20:29",
+      "stage_basis": "선택 전 원본 확대 재검토 필요"
+    },
+    {
+      "index": 23,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-24_023.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "완성 범퍼 하단 근접",
+      "visible_facts": "흰 도장면·검은 흡기구·크롬 몰딩이 만나는 모양, 램프 일부",
+      "limits": "크롬 자체에 PPF를 시공했다는 별도 범위까지 확대하지 않음. 안쪽 전체·필름단면·무결점 증거 아님",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:20:37",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 24,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-29_024.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "완성 운전석 앞부분 근접",
+      "visible_facts": "그릴·운전석 램프·범퍼 하단·휠의 연결 외관",
+      "limits": "18과23보다 넓은 연결 구도 역할. 사고흠집제거나 성능비교 증거 아님",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:20:40",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    },
+    {
+      "index": 25,
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-31_025.jpeg",
+      "selected_candidate": true,
+      "review_scope": "원본 연락판 실제 확인 + 원본에서 만든 긴변1400px 확대본 개별 확인",
+      "role": "완성 대표 전경",
+      "visible_facts": "보닛 닫힌 운전석 앞사선, 두 시공 부위가 한눈에 보임",
+      "limits": "입고 시점 사진으로 소개하지 않음; 대표 사진은 결과 선공개임을 구분",
+      "DateTimeOriginal_as_recorded": "2026:08:20 19:20:47",
+      "stage_basis": "실제 사진 장면과 사용자 작업범위; 전·후는 기존 동일사례 교차 확인 기록의 게시 문맥·원본 대응을 보조 근거로 사용. EXIF 단독 판정 아님"
+    }
+  ],
+  "known_user_facts": [
+    "벤츠 S580",
+    "주차 중 상대 차량이 손상",
+    "앞범퍼 수리 후 루시드랩 입고",
+    "앞범퍼·운전석 헤드라이트 PPF 재시공"
+  ],
+  "unprovided": [
+    "사용 제품·성능·보증",
+    "세부 탈거 이유·공법·약제·장력·열처리·검수",
+    "작업자의 의도·감정·난도·판단 이유",
+    "고객 반응·만족도",
+    "실제 보험 접수·처리 결과"
+  ],
+  "important_constraints": [
+    "원본의 포괄적 보험 보상·자차 불가 문장은 해당 사고의 확인된 처리 결과가 아니며 자동 채택하지 않음",
+    "투명 PPF 마지막 전후 비교 제외",
+    "2·3·4는 범퍼 수리 후·PPF 재시공 전이지 사고 수리 전이 아님",
+    "8은 실제 투명 필름 펼침 장면이며 단순 거품 세정 사진으로 명명하지 않음",
+    "11과12는 같은 적용 단계의 다른 구도이지 별도 공정의 증거가 아님",
+    "사진 속 번호판은 공개 전 확인 항목. 원본 편집 없음"
+  ],
+  "selection_advice": "16장 유지 가능하나 장수 목표는 아님.2·3·4의 시공 전 전경은 각 문단의 역할이 있을 때만 모두 사용.11·12는 근접과 넓은 구도의 역할을 주고 새 공정처럼 설명하지 않음.",
+  "historical_stage_reference": "동일사례 사진흐름_수정메모.md의 2026-12-05 교차 확인 기록을 이번에 읽음. 오늘 원 게시물이나 이전 수집 이미지를 새로 전수 분석한 것은 아님.",
+  "draft_review": {
+    "file": "/private/tmp/case5_ai_body.txt",
+    "checked_on": "2026-12-08",
+    "overall": "핵심 사실과 사진 단계는 부합. 고객 감정, 숨은 세정·열처리·검수, 제품별 성능·보증 주장은 없음. 아래 표현 정리 권장.",
+    "confirmed": [
+      "005 엠블럼 분리는 사진에서 직접 확인되며 탈거 목적·공법을 더하지 않은 현 표현은 사용 가능.",
+      "008 → 009 → 010은 넓게 놓인 투명 필름·여유분과 범퍼 적용 상태를 보여준다. 필름 펼침→형태를 따라 적용이라는 큰 흐름은 설명 가능하나 별도 장력·열성형·재단 공법은 확인되지 않음.",
+      "011/012는 운전석 헤드라이트 필름 적용 상태를 다른 거리에서 보여줌. 원고는 별도 공정처럼 분리하지 않아 적합.",
+      "018/023을 완성 결과로 배치한 것은 같은 사례의 원 게시 맥락을 확인한 이전 기록과 이번 확대사진에 부합. 미세 결함 부재나 측정 성능은 입증하지 않음.",
+      "002/003/004는 사고 수리 후 PPF 재시공 전 차량으로 표현한 것이 적합.",
+      "마지막 투명 PPF 전후 비교표가 없으며, 색상 랩핑의 효과·키워드를 혼입하지 않음."
+    ],
+    "proposed_changes": [
+      {
+        "risk": "시공 범위의 해석이 넓어질 수 있음",
+        "from": "이런 경계도 범퍼 작업에 함께 포함되죠.",
+        "to": "검은 흡기구와 크롬 사이로 이어지는 도장면도 가까이 보실 수 있습니다.",
+        "why": "흡기구·크롬 자체까지 PPF를 시공했다는 뜻으로 확장되지 않도록 도장면을 명시. 원본 범위는 앞범퍼지만 소재별 실제 부착 범위는 불명확."
+      },
+      {
+        "risk": "촬영자의 의도 창작 가능성",
+        "from": "한눈에 보실 수 있도록 조금 더 넓게 담았습니다.",
+        "to": "조금 더 넓은 구도에서는 램프 전체와 주변 범퍼까지 함께 보이네요.",
+        "why": "촬영 당시 목적은 제공되지 않음. 현재 글에서 사진을 선택·배치하는 의도는 써도 되지만 과거 촬영 목적을 사실로 붙이지 않음."
+      },
+      {
+        "risk": "촬영자의 의도 창작 가능성 및 사진 설명 반복",
+        "from": "범퍼 전경만으로는 작게 보이던 부분이라 이렇게 가까운 사진도 함께 남겼어요.",
+        "to": "범퍼 하단을 가까이 보면 완성된 도장면과 크롬 라인이 함께 이어집니다.",
+        "why": "접사 촬영 이유는 제공되지 않음. \"이어지는 도장면\" 등 실제 사진 결과를 중심으로 문장 선택 가능."
+      },
+      {
+        "risk": "기록 당시 의도보다 편집 안내로 쓰면 명확",
+        "from": "완성된 하단도 가까이 담아두었습니다.",
+        "to": "완성된 하단은 뒤에서 조금 더 가까이 보여드릴게요.",
+        "why": "현재 초안의 사진 배치 의도로 표현하면 창작된 과거 촬영 의도가 되지 않음."
+      },
+      {
+        "risk": "반복되는 편집 해설이 시공자 글의 자연스러움을 낮춤",
+        "from": "모습입니다 / 보여드릴게요 / 보실 수 있어요 / 담았습니다가 반복됨",
+        "to": "몇 개는 지우거나 실제 범위·단계·완성 관찰을 짧게 연결",
+        "why": "사실 위반은 아니지만 사용자가 지적한 사진 설명문 느낌과 관련. 새로운 공정·감정·판단 이유를 만들어 채우는 방식은 피함."
+      }
+    ],
+    "limits": "사진과 제공 설명의 사실 일치 검토이며 제품 기술 검증, 법률 검증, 실제 게시·검색 결과 또는 AI 필터 판정을 수행한 것은 아님."
+  }
+}

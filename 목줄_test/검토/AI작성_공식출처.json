@@ -1,0 +1,70 @@
+{
+  "sources": [
+    {
+      "name": "블로그 검색 제한 기준",
+      "url": "https://help.naver.com/service/5626/bookmark/22928?lang=ko&osType=COMMONOS-1",
+      "scope": "네이버 블로그 검색",
+      "method": "검색 도구에서는 메뉴만 반환; 브라우저에서 펼쳐진 본문 확인",
+      "status": "본문 확인",
+      "checked_date": "2026-12-08",
+      "timezone": "Asia/Seoul",
+      "publisher": "NAVER",
+      "revision_date_inferred": false
+    },
+    {
+      "name": "콘텐츠 작성 권장 사항",
+      "url": "https://searchadvisor.naver.com/guide/content-basic",
+      "scope": "웹사이트용 참고; 블로그 전용 규정으로 전용하지 않음",
+      "method": "웹 도구 본문",
+      "status": "본문 확인",
+      "checked_date": "2026-12-08",
+      "timezone": "Asia/Seoul",
+      "publisher": "NAVER",
+      "revision_date_inferred": false
+    },
+    {
+      "name": "웹 콘텐츠 스팸사례",
+      "url": "https://searchadvisor.naver.com/guide/content-abusing",
+      "scope": "웹 콘텐츠·사이트용 참고",
+      "method": "웹 도구 본문",
+      "status": "본문 확인",
+      "checked_date": "2026-12-08",
+      "timezone": "Asia/Seoul",
+      "publisher": "NAVER",
+      "revision_date_inferred": false
+    },
+    {
+      "name": "C-RANK 소개",
+      "url": "https://help.naver.com/service/5626/contents/22927?osType=COMMONOS",
+      "scope": "블로그 랭킹 개요",
+      "method": "검색 도구에서는 메뉴만 반환; 브라우저 본문",
+      "status": "본문 확인",
+      "checked_date": "2026-12-08",
+      "timezone": "Asia/Seoul",
+      "publisher": "NAVER",
+      "revision_date_inferred": false
+    },
+    {
+      "name": "D.I.A. 소개",
+      "url": "https://help.naver.com/service/5626/contents/22926?osType=COMMONOS",
+      "scope": "D.I.A. 소개. D.I.A.+ 세부 구현 확인 아님",
+      "method": "검색 도구에서는 메뉴만 반환; 브라우저 본문",
+      "status": "본문 확인",
+      "checked_date": "2026-12-08",
+      "timezone": "Asia/Seoul",
+      "publisher": "NAVER",
+      "revision_date_inferred": false
+    }
+  ],
+  "not_tested": [
+    "네이버 게시",
+    "검색 노출 효과",
+    "필터 효과",
+    "실제 새 채팅 실행"
+  ],
+  "unchanged_information": [
+    "현재 매장 정보 재확인 없음",
+    "제품 기술자료 재조사 없음",
+    "과거 전체 블로그 재분석 없음"
+  ]
+}

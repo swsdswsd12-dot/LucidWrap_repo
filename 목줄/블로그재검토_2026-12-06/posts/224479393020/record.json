@@ -1,0 +1,94 @@
+{
+  "inventory_index": 3,
+  "logNo": "224479393020",
+  "title": "루시드랩 스튜디오 시공 안내 | 전체랩핑 · PPF · 부분랩핑 · 윈드쉴드 PPF",
+  "url": "https://blog.naver.com/lucidwrap/224479393020",
+  "publication_date": "2026. 11. 16.",
+  "categoryNo": "15",
+  "category_name": "차량관리",
+  "original_case": null,
+  "status": "본문·사진 준비 완료",
+  "published_exact": "2026. 11. 16. 17:45",
+  "retrieved_date": "2026-12-06",
+  "parser": "smarteditor",
+  "blocks": [
+    {
+      "order": 1,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "안녕하세요, 위례 루시드랩 스튜디오 대표 이교준입니다.",
+        "",
+        "\"랩핑 한번 해 볼까?\" 하다가도 막 알아보면 뭐가 뭔지 헷갈리시죠.",
+        "상담 전에 미리 보시면 좋은 내용을 한 번에 정리해 봤습니다.",
+        "",
+        "왜 랩핑을 할까요?"
+      ],
+      "images": [],
+      "bold_count": 0
+    },
+    {
+      "order": 2,
+      "kind": "se-component se-video se-l-default",
+      "lines": [],
+      "images": [],
+      "bold_count": 0
+    },
+    {
+      "order": 3,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "루시드랩에서 하는 시공",
+        "",
+        "✔ 전체랩핑",
+        "차 전체 색을 바꾸고 싶을 때 하는 시공이에요. 도장을 하지 않고도 원하는 색과 질감으로 바꿀 수 있고, 필름 아래 원래 도장은 그대로 보호됩니다.",
+        "",
+        "✔ PPF 시공",
+        "투명한 보호 필름으로 돌빵, 스크래치, 오염에서 차를 지켜 줍니다. 새 차 상태를 오래 유지하고 싶은 분들께 추천드려요.",
+        "",
+        "✔ 부분랩핑",
+        "루프, 사이드미러, 크롬 부분처럼 원하는 곳만 포인트를 줄 수 있어요. 적은 부담으로 분위기를 확 바꾸고 싶을 때 좋습니다.",
+        "",
+        "✔ 윈드쉴드 PPF",
+        "앞유리 전용 보호 필름이에요. 고속 주행 중 튀는 돌로 생기는 유리 손상을 줄여 줍니다.",
+        "",
+        "시공은 이렇게 진행돼요",
+        "",
+        "1. 상담 – 원하시는 스타일과 차량 상태를 먼저 들어요",
+        "2. 차량 확인 – 직접 보고 시공 범위와 필름을 정해요",
+        "3. 시공 – 꼼꼼한 세척과 준비 작업 후 시공합니다",
+        "4. 출고 점검 – 마감 상태를 함께 확인해요",
+        "5. 사후관리 – 출고 후에도 궁금한 점은 언제든 물어보세요",
+        "",
+        "10년 넘게 이 일을 하면서 지켜 온 원칙은 하나예요.",
+        "상담부터 시공, 사후관리까지 제가 직접 책임집니다.",
+        "",
+        "상담 문의",
+        "📞 010-8382-7057",
+        "",
+        "💬 카카오톡 오픈채팅 open.kakao.com/o/suC0pOre",
+        "",
+        "📍 경기도 성남시 수정구 위례순환로4길 17, 1층",
+        "",
+        "🕙 월~토 10:00~22:00 (일요일 휴무)"
+      ],
+      "images": [],
+      "bold_count": 0
+    }
+  ],
+  "images": [],
+  "video_components": [
+    {
+      "block": 2,
+      "text": ""
+    }
+  ],
+  "live_body_retrieved": true,
+  "body_sha256": "87d0f252096688a9eaff4ef06e77a7f48431a5b279c0dae43bd4998936f01d26",
+  "review_status": "pending",
+  "body_and_image_sequence_equal_to_previous": true,
+  "sheets": [],
+  "saved_images_reused": 0,
+  "failed_images": [],
+  "image_scope": "본문은 당일 재수집. 공개 URL이 일치하는 이미지는 기존 저장본으로 연락판 재생성, 새 URL은 당일 다운로드."
+}

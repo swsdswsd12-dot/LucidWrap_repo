@@ -1,0 +1,52 @@
+{
+  "case": 5,
+  "pages": 4,
+  "photo_count": 8,
+  "unique_photo_count": 7,
+  "rendered_photo_order": [
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+      "page": 1
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-09_004.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-50_010.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-51_011.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-24_023.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-10_018.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-31_025.jpeg",
+      "page": 4
+    }
+  ],
+  "body_text_equal_after_layout_normalization": true,
+  "links_preserved": true,
+  "images_match_source_bytes": true,
+  "pdf_file": "5_벤츠S580_PPF재시공_사진흐름보완.pdf",
+  "pdf_sha256": "b4a00232b48ca347203599caefe7e93712c36f9cfe5d96474c39e2bd1b821476",
+  "visual_review": "passed: 최종 1~4쪽 렌더 전체를 실제 열어 한글·사진·전후 좌우와 캡션·문단 연결·잘림 확인",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "result": "passed",
+  "scope": "두 본문 정독 및 사진 배치표와 실제 파일명 순서 대조",
+  "case5": {
+    "photos": 11,
+    "installer_judgment_at_original_indices": [
+      8,
+      10,
+      11
+    ]
+  },
+  "case6": {
+    "photos": 27,
+    "installer_judgment_at_original_indices": [
+      53,
+      55,
+      56,
+      58,
+      62,
+      74,
+      77,
+      91,
+      98,
+      104,
+      105,
+      120
+    ]
+  },
+  "other_sections": "차량 도입·고객 사연·색감과 질감·외관 결과·상담의 기존 방향 유지",
+  "preserved": "시공 구분, 사실 근거, 일반 관리 멘트 제외, 사진 분산 및 실제 파일명",
+  "actual_new_chat_test": false
+}

@@ -1,0 +1,81 @@
+{
+  "inventory_index": 4,
+  "logNo": "224479392032",
+  "title": "루시드랩 스튜디오 오시는 길 (위례 이전)",
+  "url": "https://blog.naver.com/lucidwrap/224479392032",
+  "publication_date": "2026. 11. 16.",
+  "categoryNo": "16",
+  "category_name": "오시는 길",
+  "original_case": null,
+  "status": "본문·사진 준비 완료",
+  "published_exact": "2026. 11. 16. 17:44",
+  "retrieved_date": "2026-12-06",
+  "parser": "smarteditor",
+  "blocks": [
+    {
+      "order": 1,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "📍 주소: 경기도 성남시 수정구 위례순환로4길 17, 1층 루시드랩 스튜디오",
+        "📞 전화: 010-8382-7057",
+        "✉️ 이메일: rwns1126@naver.com",
+        "💬 카카오톡 오픈채팅: open.kakao.com/o/suC0pOre",
+        ""
+      ],
+      "images": [],
+      "bold_count": 2
+    },
+    {
+      "order": 2,
+      "kind": "se-component se-placesMap se-l-default",
+      "lines": [],
+      "images": [
+        1
+      ],
+      "bold_count": 1
+    },
+    {
+      "order": 3,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "🕙 영업시간",
+        "월 ~ 토 10:00 ~ 22:00",
+        "일요일 휴무",
+        "",
+        "🚗 주차 안내",
+        "매장 앞에 차를 세워 주시면 됩니다.",
+        "도착하시면 대표가 직접 나가서 응대하고 주차까지 도와드려요.",
+        "",
+        "안녕하세요, 루시드랩 스튜디오입니다.",
+        "루시드랩 스튜디오가 위례로 자리를 옮겼어요.",
+        "새 공간에서 더 꼼꼼하게 시공해 드리겠습니다.",
+        "",
+        "방문 전에 미리 연락 주시면 기다리지 않게 준비해 두겠습니다."
+      ],
+      "images": [],
+      "bold_count": 0
+    }
+  ],
+  "images": [
+    {
+      "index": 1,
+      "url": "https://simg.pstatic.net/static.map/v2/map/staticmap.bin?caller=smarteditor&markers=type%3Ad%7Ccolor%3A0x11cc73%7Csize%3Amid%7Cpos%3A127.1491813%2037.4693011%7CviewSizeRatio%3A0.7&w=700&h=315&scale=2&dataversion=179.82",
+      "local": "images/001.jpg",
+      "alt": "",
+      "retrieval": "matching_url_saved_image",
+      "width": 1400,
+      "height": 630
+    }
+  ],
+  "video_components": [],
+  "live_body_retrieved": true,
+  "body_sha256": "eea183f7fcde50e2a0d30b2fa0e87f7db5de7322b8ca56fd0645a612f077f061",
+  "review_status": "pending",
+  "body_and_image_sequence_equal_to_previous": true,
+  "sheets": [
+    "sheet_01.jpg"
+  ],
+  "saved_images_reused": 1,
+  "failed_images": [],
+  "image_scope": "본문은 당일 재수집. 공개 URL이 일치하는 이미지는 기존 저장본으로 연락판 재생성, 새 URL은 당일 다운로드."
+}

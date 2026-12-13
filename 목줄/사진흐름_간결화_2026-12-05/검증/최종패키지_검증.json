@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-05",
+  "zip_file": "목줄_test.zip",
+  "archive_bytes": 348504029,
+  "archive_sha256": "5fb77d4c8f79f7d9da92c19357780d6e2a694979aefff5641d72ee018a12eed9",
+  "zip_crc": "passed",
+  "zip_files_equal_to_folder": true,
+  "isolated_zip_validation": {
+    "ok": true,
+    "counts": {
+      "references_checked": 11177,
+      "files": 1402,
+      "bytes": 365925195,
+      "text_files": 679,
+      "published_images": 297,
+      "historical_photo_records": 779,
+      "included_originals": 34,
+      "additional_posts": 196,
+      "additional_image_elements": 7846,
+      "additional_sheets": 323,
+      "improved_examples": 2,
+      "improved_example_photos": 22,
+      "improved_unique_example_photos": 19,
+      "technical_source_urls": 49,
+      "primary_source_urls": 47
+    },
+    "errors": []
+  },
+  "guides_synchronized": 13,
+  "prior_archive_preserved": true,
+  "prior_archive_sha256": "0558705009a7f84e7e0949a9847b80c71b2e115b677773266609767f26de23b2",
+  "original_files_unchanged": 983,
+  "actual_new_chat_test": false,
+  "reviewed_pdf_pages": 10,
+  "pdf_records": [
+    {
+      "case": 5,
+      "pages": 4,
+      "photo_count": 8,
+      "unique_photo_count": 7,
+      "rendered_photo_order": [
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+          "page": 1
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-20-09_004.jpeg",
+          "page": 2
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-25-50_010.jpeg",
+          "page": 2
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-25-51_011.jpeg",
+          "page": 3
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-26-24_023.jpeg",
+          "page": 3
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-26-10_018.jpeg",
+          "page": 3
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+          "page": 4
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-26-31_025.jpeg",
+          "page": 4
+        }
+      ],
+      "body_text_equal_after_layout_normalization": true,
+      "links_preserved": true,
+      "images_match_source_bytes": true,
+      "pdf_file": "5_벤츠S580_PPF재시공_사진흐름보완.pdf",
+      "pdf_sha256": "b4a00232b48ca347203599caefe7e93712c36f9cfe5d96474c39e2bd1b821476",
+      "visual_review": "passed: 최종 1~4쪽 렌더 전체를 실제 열어 한글·사진·전후 좌우와 캡션·문단 연결·잘림 확인",
+      "visual_review_pages": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 6,
+      "pages": 6,
+      "photo_count": 14,
+      "unique_photo_count": 12,
+      "rendered_photo_order": [
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-33-33_007.jpeg",
+          "page": 1
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-33-34_008.jpeg",
+          "page": 2
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-00_004.jpeg",
+          "page": 2
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-04_007.jpeg",
+          "page": 2
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-25_028.jpeg",
+          "page": 3
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-38-38_012.jpeg",
+          "page": 3
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-35_006.jpeg",
+          "page": 4
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-46_022.jpeg",
+          "page": 4
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-40-51_008.jpeg",
+          "page": 4
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-41_015.jpeg",
+          "page": 5
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-33-33_007.jpeg",
+          "page": 5
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-36_008.jpeg",
+          "page": 5
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-33-34_008.jpeg",
+          "page": 6
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-38_010.jpeg",
+          "page": 6
+        }
+      ],
+      "body_text_equal_after_layout_normalization": true,
+      "links_preserved": true,
+      "images_match_source_bytes": true,
+      "pdf_file": "6_BYD씨라이언7_무광PPF_사진흐름보완.pdf",
+      "pdf_sha256": "9622cd647ea62da3466bcfb5f324b2653faf02f83f5d207eec5fb103d55245c7",
+      "visual_review": "passed: 최종 1~6쪽 렌더 전체를 실제 열어 한글·사진·전후 좌우와 캡션·문단 연결·잘림 확인",
+      "visual_review_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

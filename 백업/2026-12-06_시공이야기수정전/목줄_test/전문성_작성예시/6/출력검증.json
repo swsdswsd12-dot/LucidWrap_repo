@@ -1,0 +1,125 @@
+{
+  "case": 6,
+  "pages": 8,
+  "photo_count": 25,
+  "unique_photo_count": 24,
+  "rendered_photo_order": [
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-35_006.jpeg",
+      "page": 1
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-33-33_007.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-33-34_008.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-31-57_001.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-32-02_005.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-00_004.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-03_006.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-04_007.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-08_009.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-11_013.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-13_016.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-22_025.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-25_028.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-20_012.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-26_019.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-31_025.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-32_026.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-38-38_012.jpeg",
+      "page": 6
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-46_022.jpeg",
+      "page": 7
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-51_030.jpeg",
+      "page": 7
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-40-51_008.jpeg",
+      "page": 7
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-41_015.jpeg",
+      "page": 7
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-38_010.jpeg",
+      "page": 7
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-33-33_007.jpeg",
+      "page": 8
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-36_008.jpeg",
+      "page": 8
+    }
+  ],
+  "body_text_equal_after_layout_normalization": true,
+  "links_preserved": true,
+  "images_match_source_bytes": true,
+  "pdf_file": "6_BYD씨라이언7_무광PPF_공정흐름보완.pdf",
+  "pdf_sha256": "15a6322d8ed8286d1ae178a029ecefa76140298f0e3f9725f4162599c4d9db67",
+  "visual_review": "passed: final rendered pages actually opened; Korean text, image groups, captions, sequence, margins and links checked",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "review_date": "2026-12-06"
+}

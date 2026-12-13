@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "archive": "목줄_test.zip",
+  "archive_bytes": 384095205,
+  "archive_sha256": "931c203c9829f3344d1f1bf4b42a38c0bfd9e4af36f14839a49891dc5f75bf98",
+  "archive_crc": "passed",
+  "archive_files_equal_to_folder": true,
+  "archive_path_safety": "passed",
+  "extracted_archive_validator": {
+    "ok": true,
+    "counts": {
+      "references_checked": 11083,
+      "files": 1392,
+      "bytes": 403847239,
+      "text_files": 661,
+      "published_images": 297,
+      "historical_photo_records": 779,
+      "included_originals": 34,
+      "additional_posts": 196,
+      "additional_image_elements": 7846,
+      "additional_sheets": 323,
+      "improved_examples": 2,
+      "improved_example_photos": 31
+    },
+    "errors": []
+  },
+  "guides_synchronized": [
+    "00_시작안내.md",
+    "10_가이드변경_결정표.md",
+    "06_초안출력_형식.md",
+    "11_본문작성과파일출력_기준.md",
+    "START_HERE.md",
+    "07_최종검토_체크리스트.md",
+    "09_사진선택과배치_가이드.md",
+    "01_문체와구성_가이드.md",
+    "03_시공구분과_사실검증.md",
+    "PACKAGE_CONTENTS.md",
+    "AGENTS.md",
+    "FIRST_MESSAGE.txt"
+  ],
+  "previous_archive_preserved": true,
+  "previous_archive_sha256": "ed3ce8a9639eb46adb725779d697e196b069fd92feba77fa6ad856098db1abca",
+  "actual_new_chat_test": false,
+  "reviewed_pdfs": [
+    {
+      "case": 5,
+      "pages": 5,
+      "photo_count": 8,
+      "body_text_equal_after_layout_normalization": true,
+      "links_preserved": true,
+      "images_match_source_bytes": true,
+      "pdf_file": "5_벤츠S580_PPF재시공_개선본.pdf",
+      "pdf_sha256": "b7458c10dadffcaac1780aaec9037c989644c7ceb5b6ee716fa92404deab888b",
+      "visual_review": "passed: 최종 렌더 전 페이지 실제 열람",
+      "visual_review_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "visual_review_date": "2026-12-04",
+      "layout_notes": "한글·사진·설명·문단·쪽번호·문의 표시 검토 완료. 본문을 축약하지 않고 배치 수정."
+    },
+    {
+      "case": 6,
+      "pages": 11,
+      "photo_count": 23,
+      "body_text_equal_after_layout_normalization": true,
+      "links_preserved": true,
+      "images_match_source_bytes": true,
+      "pdf_file": "6_BYD씨라이언7_무광PPF_개선본.pdf",
+      "pdf_sha256": "2ec52384c78eaa3598a7885803af72b355643694aca474779bc0570096b3b0f8",
+      "visual_review": "passed: 최종 렌더 전 페이지 실제 열람",
+      "visual_review_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "visual_review_date": "2026-12-04",
+      "layout_notes": "한글·사진·설명·문단·쪽번호·문의 표시 검토 완료. 본문을 축약하지 않고 배치 수정."
+    }
+  ]
+}

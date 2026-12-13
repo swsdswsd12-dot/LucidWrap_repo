@@ -1,0 +1,73 @@
+{
+  "inventory_index": 2,
+  "logNo": "224479393708",
+  "title": "랩핑 장점 10가지 | 위례 루시드랩 스튜디오가 알려드려요",
+  "url": "https://blog.naver.com/lucidwrap/224479393708",
+  "publication_date": "2026. 11. 16.",
+  "categoryNo": "15",
+  "category_name": "차량관리",
+  "original_case": null,
+  "status": "본문·사진 준비 완료",
+  "published_exact": "2026. 11. 16. 17:46",
+  "retrieved_date": "2026-12-06",
+  "parser": "smarteditor",
+  "blocks": [
+    {
+      "order": 1,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "안녕하세요, 위례 루시드랩 스튜디오입니다.",
+        "",
+        "상담하다 보면 제일 많이 듣는 질문이 있어요.",
+        "\"랩핑, 그거 하면 뭐가 좋아요?\"",
+        "",
+        "그래서 랩핑을 하면 좋은 점 10가지를 영상으로 정리해 봤습니다.",
+        "1분이면 다 보실 수 있어요.",
+        ""
+      ],
+      "images": [],
+      "bold_count": 0
+    },
+    {
+      "order": 2,
+      "kind": "se-component se-video se-l-default",
+      "lines": [],
+      "images": [],
+      "bold_count": 0
+    },
+    {
+      "order": 3,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "색을 바꾸는 것도 좋지만, 사실 랩핑의 진짜 장점은",
+        "원래 도장을 지키면서 차를 오래 새것처럼 탈 수 있다는 거예요.",
+        "",
+        "내 차에는 어떤 시공이 맞을지 궁금하시면 편하게 물어보세요.",
+        "차량 상태 보고 꼭 필요한 것만 말씀드릴게요.",
+        "",
+        "📞 010-8382-7057",
+        "💬 카카오톡 오픈채팅 open.kakao.com/o/suC0pOre",
+        "📍 경기도 성남시 수정구 위례순환로4길 17, 1층",
+        "🕙 월~토 10:00~22:00 (일요일 휴무)"
+      ],
+      "images": [],
+      "bold_count": 0
+    }
+  ],
+  "images": [],
+  "video_components": [
+    {
+      "block": 2,
+      "text": ""
+    }
+  ],
+  "live_body_retrieved": true,
+  "body_sha256": "980ad6d828a55cdbf7774492ab651db985b3e8a820c5cbd1719df5f6e0ba9684",
+  "review_status": "pending",
+  "body_and_image_sequence_equal_to_previous": true,
+  "sheets": [],
+  "saved_images_reused": 0,
+  "failed_images": [],
+  "image_scope": "본문은 당일 재수집. 공개 URL이 일치하는 이미지는 기존 저장본으로 연락판 재생성, 새 URL은 당일 다운로드."
+}

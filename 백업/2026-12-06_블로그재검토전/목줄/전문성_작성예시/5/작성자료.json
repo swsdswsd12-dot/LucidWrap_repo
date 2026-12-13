@@ -1,0 +1,113 @@
+{
+  "case": 5,
+  "kind": "과거 작업의 개선 예시. 새 작업 자료가 아님.",
+  "body_source": "초안전체.md의 ③ 게시용 본문",
+  "blocks": [
+    {
+      "type": "title",
+      "text": "벤츠 S580 앞범퍼·운전석 헤드라이트 PPF 재시공 이야기"
+    },
+    {
+      "type": "image",
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg"
+    },
+    {
+      "type": "paragraph",
+      "text": "안녕하세요. 루시드랩 스튜디오입니다. :)"
+    },
+    {
+      "type": "paragraph",
+      "text": "메르세데스-벤츠의 품격을 담은 플래그십 세단,\nS580이 입고됐습니다.\n흰 차체에 반듯한 크롬 라인이 참 잘 어울리죠."
+    },
+    {
+      "type": "paragraph",
+      "text": "이번 차량은 주차 중 다른 차량의 접촉으로\n앞범퍼 수리를 마친 뒤 찾아주셨습니다.\n루시드랩에서는 앞범퍼와 운전석 헤드라이트의\nPPF 재시공을 맡았습니다."
+    },
+    {
+      "type": "image",
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-09_004.jpeg"
+    },
+    {
+      "type": "paragraph",
+      "text": "다른 각도에서 본 재시공 전 모습입니다.\n이때는 범퍼 수리를 마치고 PPF를 다시 시공하기 전이에요."
+    },
+    {
+      "type": "image",
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-50_010.jpeg"
+    },
+    {
+      "type": "paragraph",
+      "text": "흡기구와 크롬 몰딩 옆은 가까이서도 눈에 들어오는 자리죠.\n넓은 면을 붙일 때부터 이쪽 끝선까지 함께 보며\n작업을 이어갑니다."
+    },
+    {
+      "type": "image",
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-51_011.jpeg"
+    },
+    {
+      "type": "paragraph",
+      "text": "운전석 헤드라이트에도 PPF를 다시 시공했습니다.\n바깥쪽으로 가늘게 빠진 램프라\n끝부분의 마무리에도 눈이 갑니다."
+    },
+    {
+      "type": "image",
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-24_023.jpeg"
+    },
+    {
+      "type": "image",
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-10_018.jpeg"
+    },
+    {
+      "type": "paragraph",
+      "text": "범퍼 하단과 운전석 램프를 가까이 담았습니다.\n크롬 주변의 선과 램프의 날렵한 윤곽이 잘 보이네요."
+    },
+    {
+      "type": "paragraph",
+      "text": "PPF 재시공 전과 후의 앞모습도\n비슷한 사선 구도로 나란히 보여드릴게요."
+    },
+    {
+      "type": "image",
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg"
+    },
+    {
+      "type": "image",
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-31_025.jpeg"
+    },
+    {
+      "type": "paragraph",
+      "text": "왼쪽: PPF 재시공 전(범퍼 수리 후) / 오른쪽: 재시공 후"
+    },
+    {
+      "type": "paragraph",
+      "text": "앞범퍼와 운전석 헤드라이트,\n이번 S580의 PPF 재시공 이야기였습니다. :)"
+    },
+    {
+      "type": "paragraph",
+      "text": "차량 수리 후 PPF를 다시 시공해야 한다면\n수리한 부위와 현재 차량 사진을 함께 보내주세요.\n기존 필름 정보도 알려주시면 상담에 도움이 됩니다."
+    },
+    {
+      "type": "link",
+      "text": "루시드랩 스튜디오 네이버 플레이스",
+      "url": "https://pcmap.place.naver.com/place/1204268740/home"
+    }
+  ],
+  "photo_order": [
+    "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+    "KakaoTalk_Image_2026-12-04-12-20-09_004.jpeg",
+    "KakaoTalk_Image_2026-12-04-12-25-50_010.jpeg",
+    "KakaoTalk_Image_2026-12-04-12-25-51_011.jpeg",
+    "KakaoTalk_Image_2026-12-04-12-26-24_023.jpeg",
+    "KakaoTalk_Image_2026-12-04-12-26-10_018.jpeg",
+    "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+    "KakaoTalk_Image_2026-12-04-12-26-31_025.jpeg"
+  ],
+  "photo_reuse": [
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+      "positions": [
+        1,
+        7
+      ],
+      "reason": "시공 전 소개와 마지막 동일 차량 전후 비교에 의도적으로 재사용"
+    }
+  ],
+  "original_photo_bytes_preserved": true
+}

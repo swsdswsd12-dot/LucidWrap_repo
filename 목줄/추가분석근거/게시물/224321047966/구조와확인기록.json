@@ -1,0 +1,270 @@
+{
+  "logNo": "224321047966",
+  "url": "https://blog.naver.com/lucidwrap/224321047966",
+  "retrieved_at_kst": "2026-12-04T12:17:41.975697+09:00",
+  "blocks": [
+    {
+      "order": 1,
+      "kind": "se-component se-image se-l-default",
+      "lines": [
+        "출처 : 뉴욕맘모스"
+      ],
+      "images": [
+        1
+      ],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 2,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "2027 스포티지 풀체인지 벌써? 출시일 시기 언제일까",
+        "",
+        "국내 준중형 SUV 시장을 논할 때 절대 빼놓을 수 없는 절대 강자이자, 글로벌 무대에서도 기아의 든든한 효자 노릇을 톡톡히 하고 있는 차량이 있죠. 바로 압도적인 판매량과 매력적인 상품성으로 도로 위를 장악하고 있는 스포티지입니다. 현행 5세대 페이스리프트 모델이 여전히 신차급의 뜨거운 인기를 구가하며 치열한 선두 경쟁을 벌이고 있는 이 시점에, 벌써부터 다음 세대에 대한 호기심을 품으시는 분들이 상당히 많습니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 1
+    },
+    {
+      "order": 3,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        2
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 4,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "자동차 업계의 시계는 우리가 생각하는 것보다 훨씬 빠르게 돌아가기 때문에, 수많은 매니아들과 예비 오너들의 시선은 이미 완전히 새로운 뼈대와 디자인으로 무장할 6세대 모델을 향해 움직이고 있는데요. 그래서 오늘은 차세대 글로벌 베스트셀러로 거듭날 2027 스포티지 풀체인지 차량에 대한 다채로운 기대 포인트와 전반적인 정보들을 원고형으로 아주 편안하고 상세하게 풀어보려고 합니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 5,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        3
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 6,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "차세대 6세대 모델, 일명 프로젝트명 NQ6로 알려진 이 차량이 주목받는 가장 큰 이유는 기아의 최신 디자인 철학과 차세대 전동화 기술이 완벽한 조화를 이룰 완성형 모델이 될 것이라는 기대감 때문입니다. 현재 기아의 패밀리룩으로 굳건히 자리 잡은 '오퍼짓 유나이티드' 디자인 철학과 밤거리에서 확실한 존재감을 뿜어내는 '스타맵 시그니처 라이팅' 주간주행등은 다음 세대에서 한층 더 과감하고 미래지향적인 형태로 진화할 전망입니다. 단순히 램프의 형태만 바뀌는 것을 넘어, 차체의 전체적인 실루엣이 기존의 도심형의 날렵함에서 벗어나 쏘렌토나 텔루라이드처럼 조금 더 각지고 웅장한 정통 SUV의 묵직한 근육질 바디라인을 채택할 가능성도 업계 전문가들 사이에서 꾸준히 제기되고 있죠."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 7,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        4
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 8,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "여기에 더해 실내 공간은 물리적인 버튼을 극단적으로 줄이고, 파노라믹 커브드 디스플레이를 넘어선 차세대 인포테인먼트 시스템과 SDV(소프트웨어 중심의 자동차) 기술이 전면적으로 도입되어, 차량 스스로 무선 업데이트를 통해 늘 최신 상태를 유지하는 진정한 스마트 모빌리티의 진면목을 보여줄 것으로 예상됩니다. 파워트레인 역시 디젤의 흔적을 완전히 지우고, 고효율 하이브리드(HEV) 시스템을 주력으로 내세움과 동시에 글로벌 친환경 규제에 대응하기 위해 주행거리 연장형 전기차(EREV) 같은 다양한 친환경 선택지를 제공할 것입니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 9,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        5
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 10,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "그렇다면 이렇게 엄청난 기술력과 파격적인 디자인 변신을 예고하고 있는 이 매력적인 신차를 과연 언제쯤 도로 위에서 만나볼 수 있을지가 가장 핵심적인 궁금증일 텐데요. 역대 기아 SUV 라인업의 세대교체 주기와 부품사들의 개발 스케줄을 종합적으로 고려하여 대략적인 스포티지 풀체인지 시기를 가늠해 볼 수 있습니다. 통상적으로 국산차의 완전변경 주기는 5년에서 6년 사이로 이루어지는데, 현행 5세대 NQ5 모델이 2021년 여름에 세상에 처음 등장했다는 점을 계산해 보면 어느 정도 윤곽이 잡힙니다. 상품성을 강화한 페이스리프트 모델이 현재 시장의 수요를 단단히 방어하고 있으므로, 완전변경 모델의 등장은 자연스럽게 2026년 하반기 이후로 넘어가게 됩니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 11,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        6
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 12,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "이러한 흐름 속에서 조금 더 구체적인 스포티지 풀체인지 출시일 예상 일정을 조심스럽게 점쳐보자면, 2026년 말에 디자인과 티저 이미지를 통해 대중들의 기대감을 최고조로 끌어올린 뒤, 2027년 상반기 중에 국내 시장을 시작으로 공식적인 론칭 행사를 가질 확률이 현재로서는 가장 높아 보입니다. 물론 글로벌 전기차 캐즘 현상이나 경쟁 모델들의 출시 일정 등 다양한 대내외적인 변수들에 의해 스케줄이 몇 달 정도 앞당겨지거나 미뤄질 수 있는 여지는 충분히 남아있습니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 13,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        7
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 14,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "하지만 분명한 것은 기아가 글로벌 시장에서 가장 많이 팔리는 핵심 볼륨 모델인 만큼, 그 어느 때보다 철저한 품질 검증과 완벽한 상품성을 갖추기 위해 뼈를 깎는 담금질을 거쳐 우리 앞에 나타날 것이라는 사실입니다. 앞으로 도로 위에서 두꺼운 위장막을 두른 6세대 테스트카의 스파이샷이 포착되거나 새로운 공식 제원 정보가 유출된다면, 제가 그 누구보다 발 빠르게 최신 팩트만을 모아 다시 한번 알차고 흥미진진하게 전달해 드리도록 하겠습니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    }
+  ],
+  "images": [
+    {
+      "index": 1,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjA2MTJfOTMg/MDAxNzgxMjU1ODQxNjA0.MWp1b4OmgmeLpZcBT6A_R3uNGTil98753jIxNWE9rbEg.GBBq5TYccReTczy6qRBSd1ERu5NrgSoikrnBeiZB_RYg.JPEG/20260612_181715.jpg?type=w966",
+      "width": 966,
+      "height": 543,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 2,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjA2MTJfNjcg/MDAxNzgxMjU1ODYwNzM3.2YevuIF5XihMteT4-eV2R9KgDy2xjun3B00WEoOHgJ4g.WrwWMhsprpPrrQVGbkbJu1u7xwVr8K3eNLWI87wERYog.JPEG/20260612_181615.jpg?type=w966",
+      "width": 966,
+      "height": 543,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 3,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjA2MTJfMjM2/MDAxNzgxMjU1ODY0NjE1.AEN6BRnbmgPCr_SFBDEf_0oAcGnUcLMZv4GZA9WV_iIg.lxljUe5s5cvKQGHMJUeqso5mMv4zjZQNS-WvjWelq8Mg.JPEG/20260612_181627.jpg?type=w966",
+      "width": 966,
+      "height": 543,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 4,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjA2MTJfMTg2/MDAxNzgxMjU1ODY4MzQ5.eIGwJUo_SNsC3Y-biSxO_eN8EPpKvEb1dtDqAPdD_Isg.rkD9mXQ3Xbg1-15btFxZ8TEV5hwOHa1w_TDsr1v2f-wg.JPEG/20260612_181634.jpg?type=w966",
+      "width": 966,
+      "height": 543,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 5,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjA2MTJfMTYy/MDAxNzgxMjU1ODcxNzk2.Keai8-SB0m51krsy65NcCVs5lDKlEsSYfrcgAfgLzNUg.iRqbsKqm0t0A5tXD87Kgg99ac4qht_stDMX_OW16Dz0g.JPEG/20260612_181643.jpg?type=w966",
+      "width": 966,
+      "height": 543,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 6,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjA2MTJfMTgw/MDAxNzgxMjU1ODc1NjEw.GFVADC-0JrWw2P6f-GzIjfbe5QGdPhzR9XrBFGhx_MAg.4-HJdJQjJf5iZcnVzWactD9Fqlq-WfjUC3I55IRmRkog.JPEG/20260612_181707.jpg?type=w966",
+      "width": 966,
+      "height": 543,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 7,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjA2MTJfMjc3/MDAxNzgxMjU1ODc4ODg3.EOoeLxZ7R6TCNP89tRA8DsdiH6GZ9oFlep0chtfV4C8g.qvBJ6ITQhBomoAYxqH0_v8kyOzgbiKlDbqz7s6Go_lAg.JPEG/20260612_181650.jpg?type=w966",
+      "width": 966,
+      "height": 543,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    }
+  ],
+  "video_components": [],
+  "video_playback_review": false,
+  "text_read": true,
+  "sheets_read": [
+    "sheet_01.jpg"
+  ],
+  "status": "완료",
+  "reason": "본문 전체와 게시 이미지 전체 연락판을 실제 열람. 원본 후보 사진의 선택·탈락 이유는 알 수 없음."
+}

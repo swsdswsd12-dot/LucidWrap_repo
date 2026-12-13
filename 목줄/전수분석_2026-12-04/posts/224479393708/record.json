@@ -1,0 +1,157 @@
+{
+  "inventory_index": 2,
+  "logNo": "224479393708",
+  "title": "랩핑 장점 10가지 | 위례 루시드랩 스튜디오가 알려드려요",
+  "url": "https://blog.naver.com/lucidwrap/224479393708",
+  "publication_date": "2026. 11. 16.",
+  "categoryNo": "15",
+  "status": "완료",
+  "excluded_case": null,
+  "construction_type": "관리정보",
+  "published_exact": "2026. 11. 16. 17:46",
+  "retrieved_at_kst": "2026-12-04T12:17:40.751429+09:00",
+  "parser": "smarteditor",
+  "blocks": [
+    {
+      "order": 1,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "안녕하세요, 위례 루시드랩 스튜디오입니다.",
+        "",
+        "상담하다 보면 제일 많이 듣는 질문이 있어요.",
+        "\"랩핑, 그거 하면 뭐가 좋아요?\"",
+        "",
+        "그래서 랩핑을 하면 좋은 점 10가지를 영상으로 정리해 봤습니다.",
+        "1분이면 다 보실 수 있어요.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 2,
+      "kind": "se-component se-video se-l-default",
+      "lines": [],
+      "images": [],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 3,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "색을 바꾸는 것도 좋지만, 사실 랩핑의 진짜 장점은",
+        "원래 도장을 지키면서 차를 오래 새것처럼 탈 수 있다는 거예요.",
+        "",
+        "내 차에는 어떤 시공이 맞을지 궁금하시면 편하게 물어보세요.",
+        "차량 상태 보고 꼭 필요한 것만 말씀드릴게요.",
+        "",
+        "📞 010-8382-7057",
+        "💬 카카오톡 오픈채팅 open.kakao.com/o/suC0pOre",
+        "📍 경기도 성남시 수정구 위례순환로4길 17, 1층",
+        "🕙 월~토 10:00~22:00 (일요일 휴무)"
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    }
+  ],
+  "images": [],
+  "video_components": [
+    {
+      "block": 2,
+      "text": ""
+    }
+  ],
+  "text_chars": 346,
+  "nonempty_lines": 13,
+  "line_median": 26,
+  "download_status": "body_retrieved",
+  "human_review_status": "완료",
+  "sheets": [],
+  "downloaded_images": 0,
+  "failed_images": 0,
+  "text_read": true,
+  "sheets_read": [],
+  "review_scope": "전체 본문 및 게시 정지 이미지 연락판. 영상 재생·미세 마감 전수 확대·성능 검증 제외."
+}

@@ -1,0 +1,120 @@
+{
+  "case": 6,
+  "pages": 11,
+  "photo_count": 23,
+  "rendered_photo_order": [
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-36_008.jpeg",
+      "page": 1
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-31-57_001.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-32-02_005.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-00_004.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-03_006.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-04_007.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-08_009.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-51_030.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-11_013.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-40-51_008.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-22_025.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-25_028.jpeg",
+      "page": 6
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-44_019.jpeg",
+      "page": 6
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-20_012.jpeg",
+      "page": 6
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-26_019.jpeg",
+      "page": 6
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-40-46_002.jpeg",
+      "page": 7
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-31_025.jpeg",
+      "page": 8
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-40-50_006.jpeg",
+      "page": 8
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-32_026.jpeg",
+      "page": 8
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-47_024.jpeg",
+      "page": 8
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-38-38_012.jpeg",
+      "page": 9
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-45_020.jpeg",
+      "page": 10
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-40-46_001.jpeg",
+      "page": 11
+    }
+  ],
+  "body_text_equal_after_layout_normalization": true,
+  "links_preserved": true,
+  "images_match_source_bytes": true,
+  "pdf_file": "6_BYD씨라이언7_무광PPF_개선본.pdf",
+  "pdf_sha256": "2ec52384c78eaa3598a7885803af72b355643694aca474779bc0570096b3b0f8",
+  "visual_review": "passed: 최종 렌더 전 페이지 실제 열람",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "visual_review_date": "2026-12-04",
+  "layout_notes": "한글·사진·설명·문단·쪽번호·문의 표시 검토 완료. 본문을 축약하지 않고 배치 수정."
+}

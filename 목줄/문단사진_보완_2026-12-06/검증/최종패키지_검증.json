@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-06",
+  "revision": "문단 사이 사진 보완",
+  "zip_file": "목줄_test.zip",
+  "archive_bytes": 582509313,
+  "archive_sha256": "545a1971c1b9db18024db3a2f087e26b3b6f7f5ade08b6f71ac5f74d0950f48d",
+  "zip_crc": "passed",
+  "zip_files_equal_to_folder": true,
+  "isolated_zip_validation": {
+    "ok": true,
+    "counts": {
+      "references_checked": 20717,
+      "files": 2380,
+      "bytes": 615057539,
+      "text_files": 1294,
+      "published_images": 297,
+      "historical_photo_records": 779,
+      "included_originals": 34,
+      "additional_posts": 196,
+      "additional_image_elements": 7846,
+      "additional_sheets": 323,
+      "rereview_posts": 200,
+      "rereview_image_elements": 8147,
+      "rereview_sheets": 333,
+      "rereview_unplayed_video_posts": 49,
+      "improved_examples": 2,
+      "improved_example_photos": 50,
+      "improved_unique_example_photos": 49,
+      "technical_source_urls": 49,
+      "primary_source_urls": 47
+    },
+    "errors": []
+  },
+  "guides_synchronized": 9,
+  "prior_archive_preserved": true,
+  "prior_archive_sha256": "2c26d8ca8b3cdefa18803f11c6f0440a0bd5e81e68dad42e2c796b57621c5682",
+  "original_files_unchanged": 983,
+  "actual_new_chat_test": false,
+  "reviewed_pdf_pages": 27,
+  "pdf_records": [
+    {
+      "case": 5,
+      "pages": 10,
+      "photo_count": 16,
+      "unique_photo_count": 16,
+      "rendered_photo_order": [
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-26-31_025.jpeg",
+          "page": 1
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-20-06_002.jpeg",
+          "page": 2
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-20-09_004.jpeg",
+          "page": 2
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-20-07_003.jpeg",
+          "page": 3
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-20-09_005.jpeg",
+          "page": 3
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-25-31_006.jpeg",
+          "page": 4
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-25-41_008.jpeg",
+          "page": 5
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-25-45_009.jpeg",
+          "page": 6
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-25-50_010.jpeg",
+          "page": 6
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-25-51_011.jpeg",
+          "page": 7
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-25-52_012.jpeg",
+          "page": 7
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-26-10_018.jpeg",
+          "page": 8
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-26-24_023.jpeg",
+          "page": 8
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-26-15_020.jpeg",
+          "page": 9
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-26-17_021.jpeg",
+          "page": 9
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-26-29_024.jpeg",
+          "page": 10
+        }
+      ],
+      "body_text_equal_after_layout_normalization": true,
+      "links_preserved": true,
+      "images_match_source_bytes": true,
+      "pdf_file": "5_벤츠S580_PPF재시공_문단사진보완.pdf",
+      "pdf_sha256": "ae1128127a7ac5738c246f1445afec910cd837a285a253d67c736d88ef913542",
+      "visual_review": "passed: 최종 PDF 전10쪽을1400px 렌더로 개별 확인. 한글·사진 비율·설명 대응·순서·여백·문의 링크 표시 정상. 투명 PPF 마지막 전후 비교 없음.",
+      "visual_review_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "visual_review_date": "2026-12-06"
+    },
+    {
+      "case": 6,
+      "pages": 17,
+      "photo_count": 34,
+      "unique_photo_count": 33,
+      "rendered_photo_order": [
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-35_006.jpeg",
+          "page": 1
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-32_002.jpeg",
+          "page": 2
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-33-33_007.jpeg",
+          "page": 2
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-33-34_008.jpeg",
+          "page": 3
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-33-32_006.jpeg",
+          "page": 3
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-31-57_001.jpeg",
+          "page": 4
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-32-02_005.jpeg",
+          "page": 4
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-00_004.jpeg",
+          "page": 5
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-03_006.jpeg",
+          "page": 5
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-04_007.jpeg",
+          "page": 6
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-08_009.jpeg",
+          "page": 6
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-10_011.jpeg",
+          "page": 7
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-11_013.jpeg",
+          "page": 7
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-13_016.jpeg",
+          "page": 8
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-37-11_003.jpeg",
+          "page": 8
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-19_022.jpeg",
+          "page": 9
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-22_025.jpeg",
+          "page": 9
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-36-25_028.jpeg",
+          "page": 10
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-37-20_012.jpeg",
+          "page": 10
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-37-26_019.jpeg",
+          "page": 11
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-37-31_025.jpeg",
+          "page": 11
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-37-32_026.jpeg",
+          "page": 12
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-38-35_011.jpeg",
+          "page": 12
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-38-38_012.jpeg",
+          "page": 13
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-46_022.jpeg",
+          "page": 13
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-51_030.jpeg",
+          "page": 13
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-40-51_008.jpeg",
+          "page": 14
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-41_015.jpeg",
+          "page": 14
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-38_010.jpeg",
+          "page": 15
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-33-33_007.jpeg",
+          "page": 15
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-36_008.jpeg",
+          "page": 15
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-44_019.jpeg",
+          "page": 16
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-40_013.jpeg",
+          "page": 16
+        },
+        {
+          "filename": "KakaoTalk_Image_2026-12-04-12-39-33_004.jpeg",
+          "page": 17
+        }
+      ],
+      "body_text_equal_after_layout_normalization": true,
+      "links_preserved": true,
+      "images_match_source_bytes": true,
+      "pdf_file": "6_BYD씨라이언7_무광PPF_문단사진보완.pdf",
+      "pdf_sha256": "0f4f989859b23f0844d33662e2cc64372b287ad7a73cf4efb2eaae31789b3b97",
+      "visual_review": "passed: 최종 PDF 전17쪽을1400px 렌더로 개별 확인. 한글·사진 비율·문단 대응·순서·배치 정상. 15쪽 전후 사진쌍과 캡션 함께 유지.",
+      "visual_review_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "visual_review_date": "2026-12-06"
+    }
+  ],
+  "revision_metrics": {
+    "5": {
+      "before": {
+        "body_characters_without_spaces_title_photo_markers_link": 1339,
+        "photo_placements": 12,
+        "unique_photos": 12,
+        "max_text_run_between_photos_without_spaces": 357,
+        "text_runs": 7
+      },
+      "after": {
+        "body_characters_without_spaces_title_photo_markers_link": 1339,
+        "photo_placements": 16,
+        "unique_photos": 16,
+        "max_text_run_between_photos_without_spaces": 163,
+        "text_runs": 16
+      },
+      "prose_unchanged": true,
+      "all_prior_photo_placements_retained": true,
+      "added_original_indices": [
+        3,
+        9,
+        12,
+        24
+      ],
+      "measurement_note": "이 편집의 변화 측정용이며 향후 글의 사진 수·간격·분량 목표나 검색 노출 공식이 아니다."
+    },
+    "6": {
+      "before": {
+        "body_characters_without_spaces_title_photo_markers_link": 1985,
+        "photo_placements": 25,
+        "unique_photos": 24,
+        "max_text_run_between_photos_without_spaces": 313,
+        "text_runs": 13
+      },
+      "after": {
+        "body_characters_without_spaces_title_photo_markers_link": 1985,
+        "photo_placements": 34,
+        "unique_photos": 33,
+        "max_text_run_between_photos_without_spaces": 148,
+        "text_runs": 32
+      },
+      "prose_unchanged": true,
+      "all_prior_photo_placements_retained": true,
+      "added_original_indices": [
+        127,
+        18,
+        60,
+        82,
+        71,
+        119,
+        144,
+        138,
+        129
+      ],
+      "measurement_note": "이 편집의 변화 측정용이며 향후 글의 사진 수·간격·분량 목표나 검색 노출 공식이 아니다."
+    }
+  }
+}

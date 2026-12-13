@@ -1,0 +1,16 @@
+[
+  {
+    "case": 5,
+    "pdf_source": "/Users/melonjul/Desktop/목줄_test 2/output/pdf/5_벤츠S580_PPF재시공_블로그.pdf",
+    "pages": 3,
+    "original_photos": 25,
+    "pdf_sha256": "b09c4c628e52d216ac24166ddd8a9dc995dde7fd991e543bfe575a58bf27a189"
+  },
+  {
+    "case": 6,
+    "pdf_source": "/Users/melonjul/Desktop/목줄_test 2/output/pdf/6_BYD씨라이언7_무광PPF_블로그.pdf",
+    "pages": 5,
+    "original_photos": 169,
+    "pdf_sha256": "d394339a238ceb72c1f1eec3cd1e4571df676084be212f197463c2d1f802768b"
+  }
+]

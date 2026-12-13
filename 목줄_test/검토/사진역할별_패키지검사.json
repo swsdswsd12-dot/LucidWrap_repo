@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "counts": {
+    "references_checked": 11184,
+    "files": 1413,
+    "bytes": 429986751,
+    "text_files": 675,
+    "published_images": 297,
+    "historical_photo_records": 779,
+    "included_originals": 34,
+    "additional_posts": 196,
+    "additional_image_elements": 7846,
+    "additional_sheets": 323,
+    "improved_examples": 2,
+    "improved_example_photos": 38,
+    "technical_source_urls": 49,
+    "primary_source_urls": 47,
+    "manifest_pending": 1
+  },
+  "errors": [],
+  "date": "2026-12-04",
+  "actual_new_chat_test": false,
+  "scope": "사진 역할별 문체 개정 후 내부 경로·본문·사진·링크·검수 PDF 해시 검사"
+}

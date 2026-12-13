@@ -1,0 +1,1322 @@
+[
+  {
+    "blog_file": "001.jpg",
+    "blog_index": 1,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-33_004.jpeg",
+        "index": 156,
+        "rmse": 0.3635401725769043
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-34_005.jpeg",
+        "index": 157,
+        "rmse": 38.517948150634766
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-19_005.jpeg",
+        "index": 136,
+        "rmse": 57.888755798339844
+      }
+    ],
+    "status": "visually confirmed same photograph against first candidate; original and blog resized side by side"
+  },
+  {
+    "blog_file": "002.jpg",
+    "blog_index": 2,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-51_021.jpeg",
+        "index": 21,
+        "rmse": 0.38485318422317505
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-53_023.jpeg",
+        "index": 23,
+        "rmse": 16.10700225830078
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-51_023.jpeg",
+        "index": 190,
+        "rmse": 33.365234375
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "003.jpg",
+    "blog_index": 3,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-53_024.jpeg",
+        "index": 24,
+        "rmse": 0.36799004673957825
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-25_002.jpeg",
+        "index": 32,
+        "rmse": 37.44544982910156
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-55_027.jpeg",
+        "index": 27,
+        "rmse": 45.36046600341797
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "004.jpg",
+    "blog_index": 4,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-58_030.jpeg",
+        "index": 30,
+        "rmse": 0.3823072910308838
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-04_002.jpeg",
+        "index": 122,
+        "rmse": 36.19012451171875
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-35_024.jpeg",
+        "index": 160,
+        "rmse": 36.392494201660156
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "005.jpg",
+    "blog_index": 5,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-25_001.jpeg",
+        "index": 31,
+        "rmse": 0.37369564175605774
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-55_027.jpeg",
+        "index": 27,
+        "rmse": 46.07754898071289
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-40_003.jpeg",
+        "index": 3,
+        "rmse": 50.51118469238281
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "006.jpg",
+    "blog_index": 6,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-45_011.jpeg",
+        "index": 11,
+        "rmse": 0.3788861036300659
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-42_006.jpeg",
+        "index": 6,
+        "rmse": 56.66520309448242
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-46_006.jpeg",
+        "index": 99,
+        "rmse": 56.81208801269531
+      }
+    ],
+    "status": "visually confirmed same photograph against first candidate; original and blog resized side by side"
+  },
+  {
+    "blog_file": "007.jpg",
+    "blog_index": 7,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-41_004.jpeg",
+        "index": 4,
+        "rmse": 0.34375
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-42_005.jpeg",
+        "index": 5,
+        "rmse": 44.8890495300293
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-56_028.jpeg",
+        "index": 28,
+        "rmse": 45.07882308959961
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "008.jpg",
+    "blog_index": 8,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-43_007.jpeg",
+        "index": 7,
+        "rmse": 0.36039257049560547
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-44_008.jpeg",
+        "index": 8,
+        "rmse": 52.265960693359375
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-58_030.jpeg",
+        "index": 30,
+        "rmse": 54.557010650634766
+      }
+    ],
+    "status": "visually confirmed same photograph against first candidate; original and blog resized side by side"
+  },
+  {
+    "blog_file": "009.jpg",
+    "blog_index": 9,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-44_009.jpeg",
+        "index": 9,
+        "rmse": 2.8883860111236572
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-53_026.jpeg",
+        "index": 193,
+        "rmse": 56.39271926879883
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-07_003.jpeg",
+        "index": 63,
+        "rmse": 57.345123291015625
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "010.jpg",
+    "blog_index": 10,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-25_002.jpeg",
+        "index": 32,
+        "rmse": 0.3775951862335205
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-53_024.jpeg",
+        "index": 24,
+        "rmse": 37.42353820800781
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-44_010.jpeg",
+        "index": 177,
+        "rmse": 47.11478042602539
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "011.jpg",
+    "blog_index": 11,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-56_028.jpeg",
+        "index": 28,
+        "rmse": 0.36039257049560547
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-41_004.jpeg",
+        "index": 4,
+        "rmse": 45.09548568725586
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-51_021.jpeg",
+        "index": 21,
+        "rmse": 45.65901565551758
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "012.jpg",
+    "blog_index": 12,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-38_021.jpeg",
+        "index": 51,
+        "rmse": 0.3581273555755615
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-37_020.jpeg",
+        "index": 50,
+        "rmse": 24.258676528930664
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-52_024.jpeg",
+        "index": 191,
+        "rmse": 34.466312408447266
+      }
+    ],
+    "status": "visually confirmed same photograph against first candidate; original and blog resized side by side"
+  },
+  {
+    "blog_file": "013.jpg",
+    "blog_index": 13,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-27_004.jpeg",
+        "index": 34,
+        "rmse": 0.3666607439517975
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-27_005.jpeg",
+        "index": 35,
+        "rmse": 34.19980239868164
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-31_009.jpeg",
+        "index": 39,
+        "rmse": 42.16257858276367
+      }
+    ],
+    "status": "visually confirmed same photograph against first candidate; original and blog resized side by side"
+  },
+  {
+    "blog_file": "014.jpg",
+    "blog_index": 14,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-28_006.jpeg",
+        "index": 36,
+        "rmse": 0.3657718598842621
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-28_007.jpeg",
+        "index": 37,
+        "rmse": 36.273040771484375
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-27_005.jpeg",
+        "index": 35,
+        "rmse": 42.572540283203125
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "015.jpg",
+    "blog_index": 15,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-31_009.jpeg",
+        "index": 39,
+        "rmse": 0.36398762464523315
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-28_007.jpeg",
+        "index": 37,
+        "rmse": 33.820457458496094
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-27_005.jpeg",
+        "index": 35,
+        "rmse": 37.74177932739258
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "016.jpg",
+    "blog_index": 16,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-32_012.jpeg",
+        "index": 42,
+        "rmse": 0.3140586018562317
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-32_011.jpeg",
+        "index": 41,
+        "rmse": 38.29446029663086
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-50_019.jpeg",
+        "index": 19,
+        "rmse": 53.912689208984375
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "017.jpg",
+    "blog_index": 17,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-33_013.jpeg",
+        "index": 43,
+        "rmse": 0.34516751766204834
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-25_001.jpeg",
+        "index": 31,
+        "rmse": 57.8813362121582
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-47_013.jpeg",
+        "index": 13,
+        "rmse": 58.197322845458984
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "018.jpg",
+    "blog_index": 18,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-35_017.jpeg",
+        "index": 47,
+        "rmse": 0.3617449104785919
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-42_006.jpeg",
+        "index": 6,
+        "rmse": 55.84774398803711
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-42_005.jpeg",
+        "index": 5,
+        "rmse": 58.173500061035156
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "019.jpg",
+    "blog_index": 19,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-36_019.jpeg",
+        "index": 49,
+        "rmse": 0.46491485834121704
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-36_018.jpeg",
+        "index": 48,
+        "rmse": 34.674659729003906
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-51_021.jpeg",
+        "index": 21,
+        "rmse": 41.18111038208008
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "020.jpg",
+    "blog_index": 20,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-39_022.jpeg",
+        "index": 52,
+        "rmse": 0.4137921631336212
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-39_023.jpeg",
+        "index": 53,
+        "rmse": 36.76529312133789
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-37_020.jpeg",
+        "index": 50,
+        "rmse": 40.06620407104492
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "021.jpg",
+    "blog_index": 21,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-40_024.jpeg",
+        "index": 54,
+        "rmse": 0.41221579909324646
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-42_028.jpeg",
+        "index": 58,
+        "rmse": 64.54296875
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-42_005.jpeg",
+        "index": 5,
+        "rmse": 64.73540496826172
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "022.jpg",
+    "blog_index": 22,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-41_027.jpeg",
+        "index": 57,
+        "rmse": 0.4532147943973541
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-41_026.jpeg",
+        "index": 56,
+        "rmse": 46.19361877441406
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-06_001.jpeg",
+        "index": 61,
+        "rmse": 51.58738708496094
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "023.jpg",
+    "blog_index": 23,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-07_003.jpeg",
+        "index": 63,
+        "rmse": 0.48378661274909973
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-58_030.jpeg",
+        "index": 30,
+        "rmse": 52.58604049682617
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-26_003.jpeg",
+        "index": 33,
+        "rmse": 53.87907028198242
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "024.jpg",
+    "blog_index": 24,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-08_004.jpeg",
+        "index": 64,
+        "rmse": 0.42733731865882874
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-42_029.jpeg",
+        "index": 59,
+        "rmse": 50.10067367553711
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-45_012.jpeg",
+        "index": 179,
+        "rmse": 50.32544708251953
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "025.jpg",
+    "blog_index": 25,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-06_002.jpeg",
+        "index": 62,
+        "rmse": 0.3865411579608917
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-43_030.jpeg",
+        "index": 60,
+        "rmse": 51.27015686035156
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-47_015.jpeg",
+        "index": 182,
+        "rmse": 51.94818115234375
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "026.jpg",
+    "blog_index": 26,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-56_030.jpeg",
+        "index": 197,
+        "rmse": 0.45464903116226196
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-29_001.jpeg",
+        "index": 76,
+        "rmse": 28.337650299072266
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-30_003.jpeg",
+        "index": 78,
+        "rmse": 38.59423065185547
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "027.jpg",
+    "blog_index": 27,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-30_003.jpeg",
+        "index": 78,
+        "rmse": 0.44633927941322327
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-31_004.jpeg",
+        "index": 79,
+        "rmse": 33.858428955078125
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-29_001.jpeg",
+        "index": 76,
+        "rmse": 34.86333084106445
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "028.jpg",
+    "blog_index": 28,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-33_007.jpeg",
+        "index": 82,
+        "rmse": 0.45429086685180664
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-32_006.jpeg",
+        "index": 81,
+        "rmse": 44.52458953857422
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-25_001.jpeg",
+        "index": 31,
+        "rmse": 55.245262145996094
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "029.jpg",
+    "blog_index": 29,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-35_009.jpeg",
+        "index": 84,
+        "rmse": 0.42042574286460876
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-35_008.jpeg",
+        "index": 83,
+        "rmse": 26.355493545532227
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-03_001.jpeg",
+        "index": 121,
+        "rmse": 33.48177719116211
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "030.jpg",
+    "blog_index": 30,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-54_028.jpeg",
+        "index": 116,
+        "rmse": 0.6510208249092102
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-54_027.jpeg",
+        "index": 115,
+        "rmse": 59.46464157104492
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-32_012.jpeg",
+        "index": 42,
+        "rmse": 61.04542541503906
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "031.jpg",
+    "blog_index": 31,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-44_004.jpeg",
+        "index": 96,
+        "rmse": 0.455006867647171
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-55_029.jpeg",
+        "index": 118,
+        "rmse": 55.06565856933594
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-52_024.jpeg",
+        "index": 191,
+        "rmse": 56.574642181396484
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "032.jpg",
+    "blog_index": 32,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-38_013.jpeg",
+        "index": 88,
+        "rmse": 0.38527587056159973
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-37_012.jpeg",
+        "index": 87,
+        "rmse": 36.11103057861328
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-53_026.jpeg",
+        "index": 114,
+        "rmse": 43.69130325317383
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "033.jpg",
+    "blog_index": 33,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-44_018.jpeg",
+        "index": 97,
+        "rmse": 0.4337638020515442
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-48_020.jpeg",
+        "index": 104,
+        "rmse": 31.290977478027344
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-39_014.jpeg",
+        "index": 89,
+        "rmse": 31.941499710083008
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "034.jpg",
+    "blog_index": 34,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-49_021.jpeg",
+        "index": 106,
+        "rmse": 0.41809651255607605
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-53_026.jpeg",
+        "index": 114,
+        "rmse": 39.17316436767578
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-37_012.jpeg",
+        "index": 87,
+        "rmse": 42.012901306152344
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "035.jpg",
+    "blog_index": 35,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-49_022.jpeg",
+        "index": 107,
+        "rmse": 0.4599875509738922
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-51_023.jpeg",
+        "index": 109,
+        "rmse": 38.86387634277344
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-52_012.jpeg",
+        "index": 110,
+        "rmse": 60.13227462768555
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "036.jpg",
+    "blog_index": 36,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-53_026.jpeg",
+        "index": 114,
+        "rmse": 0.3873823881149292
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-37_012.jpeg",
+        "index": 87,
+        "rmse": 35.968509674072266
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-49_021.jpeg",
+        "index": 106,
+        "rmse": 39.17226791381836
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "037.jpg",
+    "blog_index": 37,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-49_010.jpeg",
+        "index": 105,
+        "rmse": 0.3657718598842621
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-57_015.jpeg",
+        "index": 119,
+        "rmse": 50.47211837768555
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-58_016.jpeg",
+        "index": 120,
+        "rmse": 73.98038482666016
+      }
+    ],
+    "status": "visually confirmed same photograph against first candidate; original and blog resized side by side"
+  },
+  {
+    "blog_file": "038.jpg",
+    "blog_index": 38,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-58_016.jpeg",
+        "index": 120,
+        "rmse": 0.37325987219810486
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-55_014.jpeg",
+        "index": 117,
+        "rmse": 57.777748107910156
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-49_022.jpeg",
+        "index": 107,
+        "rmse": 60.61540603637695
+      }
+    ],
+    "status": "visually confirmed same photograph against first candidate; original and blog resized side by side"
+  },
+  {
+    "blog_file": "039.jpg",
+    "blog_index": 39,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-46_014.jpeg",
+        "index": 181,
+        "rmse": 0.44888460636138916
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-47_015.jpeg",
+        "index": 182,
+        "rmse": 36.1215705871582
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-17_001.jpeg",
+        "index": 70,
+        "rmse": 43.61869812011719
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "040.jpg",
+    "blog_index": 40,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-47_015.jpeg",
+        "index": 182,
+        "rmse": 0.4330126941204071
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-46_014.jpeg",
+        "index": 181,
+        "rmse": 36.11341857910156
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-46_013.jpeg",
+        "index": 180,
+        "rmse": 44.887630462646484
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "041.jpg",
+    "blog_index": 41,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-48_017.jpeg",
+        "index": 184,
+        "rmse": 0.4448782801628113
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-49_018.jpeg",
+        "index": 185,
+        "rmse": 23.883798599243164
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-50_020.jpeg",
+        "index": 187,
+        "rmse": 42.317813873291016
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "042.jpg",
+    "blog_index": 42,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-49_019.jpeg",
+        "index": 186,
+        "rmse": 0.4169270098209381
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-50_020.jpeg",
+        "index": 187,
+        "rmse": 31.508209228515625
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-49_018.jpeg",
+        "index": 185,
+        "rmse": 44.8813362121582
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "043.jpg",
+    "blog_index": 43,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-51_022.jpeg",
+        "index": 189,
+        "rmse": 0.3475172221660614
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-50_021.jpeg",
+        "index": 188,
+        "rmse": 30.74379539489746
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-45_011.jpeg",
+        "index": 178,
+        "rmse": 34.454341888427734
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "044.jpg",
+    "blog_index": 44,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-36_025.jpeg",
+        "index": 162,
+        "rmse": 0.43226027488708496
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-47_015.jpeg",
+        "index": 182,
+        "rmse": 50.60355758666992
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-46_014.jpeg",
+        "index": 181,
+        "rmse": 54.98591613769531
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "045.jpg",
+    "blog_index": 45,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-19_006.jpeg",
+        "index": 137,
+        "rmse": 0.43037351965904236
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-22_009.jpeg",
+        "index": 140,
+        "rmse": 15.721007347106934
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-17_003.jpeg",
+        "index": 134,
+        "rmse": 23.84894371032715
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "046.jpg",
+    "blog_index": 46,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-26_015.jpeg",
+        "index": 146,
+        "rmse": 0.4296164810657501
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-25_014.jpeg",
+        "index": 145,
+        "rmse": 47.250492095947266
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-25_013.jpeg",
+        "index": 144,
+        "rmse": 47.80427932739258
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "047.jpg",
+    "blog_index": 47,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-24_011.jpeg",
+        "index": 142,
+        "rmse": 0.43112921714782715
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-24_012.jpeg",
+        "index": 143,
+        "rmse": 36.027252197265625
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-53_024.jpeg",
+        "index": 24,
+        "rmse": 47.9471549987793
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "048.jpg",
+    "blog_index": 48,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-30_019.jpeg",
+        "index": 151,
+        "rmse": 0.4261931777000427
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-31_020.jpeg",
+        "index": 153,
+        "rmse": 52.78004455566406
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-31-47_015.jpeg",
+        "index": 182,
+        "rmse": 53.48613739013672
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "049.jpg",
+    "blog_index": 49,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-32_021.jpeg",
+        "index": 155,
+        "rmse": 0.44633927941322327
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-04_002.jpeg",
+        "index": 122,
+        "rmse": 26.70494842529297
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-35_024.jpeg",
+        "index": 160,
+        "rmse": 29.681747436523438
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "050.jpg",
+    "blog_index": 50,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-40_028.jpeg",
+        "index": 169,
+        "rmse": 0.4485218822956085
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-27_016.jpeg",
+        "index": 147,
+        "rmse": 54.731624603271484
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-25_001.jpeg",
+        "index": 31,
+        "rmse": 57.44485855102539
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "051.jpg",
+    "blog_index": 51,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-07_007.jpeg",
+        "index": 127,
+        "rmse": 0.46140071749687195
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-35_023.jpeg",
+        "index": 159,
+        "rmse": 57.95214080810547
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-32_021.jpeg",
+        "index": 155,
+        "rmse": 58.207000732421875
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "052.jpg",
+    "blog_index": 52,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-42_030.jpeg",
+        "index": 172,
+        "rmse": 0.41221579909324646
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-41_029.jpeg",
+        "index": 171,
+        "rmse": 28.779090881347656
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-04_002.jpeg",
+        "index": 122,
+        "rmse": 50.323524475097656
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "053.jpg",
+    "blog_index": 53,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-04_003.jpeg",
+        "index": 123,
+        "rmse": 0.42389562726020813
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-47_008.jpeg",
+        "index": 101,
+        "rmse": 53.11453628540039
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-29-43_003.jpeg",
+        "index": 94,
+        "rmse": 54.032527923583984
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "054.jpg",
+    "blog_index": 54,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-05_004.jpeg",
+        "index": 124,
+        "rmse": 0.43226027488708496
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-40_003.jpeg",
+        "index": 3,
+        "rmse": 55.262115478515625
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-42_030.jpeg",
+        "index": 172,
+        "rmse": 57.447303771972656
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "055.jpg",
+    "blog_index": 55,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-06_005.jpeg",
+        "index": 125,
+        "rmse": 0.43112921714782715
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-07_006.jpeg",
+        "index": 126,
+        "rmse": 24.309165954589844
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-53_023.jpeg",
+        "index": 23,
+        "rmse": 51.409637451171875
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "056.jpg",
+    "blog_index": 56,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-36_006.jpeg",
+        "index": 161,
+        "rmse": 0.35948818922042847
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-34_005.jpeg",
+        "index": 157,
+        "rmse": 62.93141555786133
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-33_004.jpeg",
+        "index": 156,
+        "rmse": 65.79228210449219
+      }
+    ],
+    "status": "visually confirmed same photograph against first candidate; original and blog resized side by side"
+  },
+  {
+    "blog_file": "057.jpg",
+    "blog_index": 57,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-37_007.jpeg",
+        "index": 163,
+        "rmse": 0.3572172522544861
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-38_008.jpeg",
+        "index": 164,
+        "rmse": 45.9344482421875
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-39_002.jpeg",
+        "index": 2,
+        "rmse": 54.18649673461914
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "058.jpg",
+    "blog_index": 58,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-31_002.jpeg",
+        "index": 152,
+        "rmse": 0.3331705331802368
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-32_003.jpeg",
+        "index": 154,
+        "rmse": 24.828527450561523
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-40_010.jpeg",
+        "index": 168,
+        "rmse": 50.46832275390625
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "059.jpg",
+    "blog_index": 59,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-11_011.jpeg",
+        "index": 131,
+        "rmse": 0.33170172572135925
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-30_018.jpeg",
+        "index": 150,
+        "rmse": 25.788528442382812
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-30-29_017.jpeg",
+        "index": 149,
+        "rmse": 36.448246002197266
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  },
+  {
+    "blog_file": "060.jpg",
+    "blog_index": 60,
+    "candidates": [
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-32_011.jpeg",
+        "index": 41,
+        "rmse": 66.8770751953125
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-26-47_014.jpeg",
+        "index": 14,
+        "rmse": 68.19379425048828
+      },
+      {
+        "source": "KakaoTalk_Image_2026-12-01-21-28-25_001.jpeg",
+        "index": 31,
+        "rmse": 68.88892364501953
+      }
+    ],
+    "status": "algorithmic candidate; verify visually"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "scope": "차량 특징→시공자 판단→확인된 작업 흐름, 일반 관리 문단 제외, 사진 분산",
+  "cases": {
+    "5": {
+      "photos_before": 8,
+      "photos_now": 11,
+      "added_indices": [
+        20,
+        6,
+        17
+      ]
+    },
+    "6": {
+      "photos_before": 23,
+      "photos_now": 27,
+      "added_indices": [
+        142,
+        140,
+        147,
+        116
+      ]
+    }
+  },
+  "body_and_photo_table_order_match": true,
+  "originals_modified": false,
+  "installer_voice_evidence_audit": "두 본문에서 미확인 탈거·후열·압력·검수·제품 성능 주장 없음. 일반 관점과 실제 수행 구분. 반복 두 곳 정리.",
+  "guide_review": "12 및 FIRST_MESSAGE 전문 검토, 관리 제외·사진 분산·매장 관점과 사실 구분 충돌 없음",
+  "actual_new_chat_test": false
+}

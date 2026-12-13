@@ -1,0 +1,2250 @@
+{
+  "inventory_index": 22,
+  "logNo": "224311722838",
+  "title": "G60 BMW 5시리즈 실내 PPF, 하이그로시 너무 많죠",
+  "url": "https://blog.naver.com/lucidwrap/224311722838",
+  "publication_date": "2026. 6. 10.",
+  "categoryNo": "21",
+  "status": "완료",
+  "excluded_case": null,
+  "construction_type": "PPF(실내)",
+  "published_exact": "2026. 6. 10. 14:22",
+  "retrieved_at_kst": "2026-12-04T12:17:42.274533+09:00",
+  "parser": "smarteditor",
+  "blocks": [
+    {
+      "order": 1,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        1
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 2,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "G60 BMW 5시리즈 실내 PPF, 하이그로시 너무 많죠",
+        "",
+        "안녕하세요,",
+        "완벽한 디테일과 정성으로 여러분의 차량을",
+        "지켜드리는 루시드랩의 교봉 인사드립니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 1
+    },
+    {
+      "order": 3,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "최근 저희 매장에 정말 반가운 손님들의",
+        "발길이 끊이지 않고 있는데요. ✨",
+        "",
+        "바로 풀체인지를 거치며 역대급 디자인과",
+        "상품성으로 돌아온 2026년형 BMW 5시리즈",
+        "G60 차량들입니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 4,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        2
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 5,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        3
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 6,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "미래지향적이고 스포티한",
+        "외관도 훌륭하지만,",
+        "",
+        "문을 열고 실내에 들어서는 순간",
+        "펼쳐지는 화려한 인테리어는",
+        "정말 감탄을 자아내죠. 😍",
+        "",
+        "하지만 이 아름다운 실내를 마주한",
+        "차주분들의 얼굴에는 기쁨과 동시에 깊은",
+        "근심이 서려 있는 경우가 많습니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 7,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        4,
+        5
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 8,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        6,
+        7
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 9,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "그 이유는 바로 실내 곳곳을 광활하게",
+        "덮고 있는 하이그로시 소재 때문인데요.",
+        "",
+        "전시장에서 볼 때는 그 어떤 소재보다",
+        "고급스럽고 반짝이지만, 출고 직후 손끝만",
+        "스쳐도 지문이 남기 십상입니다. ❌",
+        "",
+        "더불어 먼지를 닦으려고",
+        "타월을 대는 순간 거미줄 같은 스크래치가",
+        "자글자글하게 생겨버리는 아주 예민한",
+        "녀석이기 때문이죠.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 2
+    },
+    {
+      "order": 10,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        8
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 11,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        9
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 12,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "이런 스트레스와 데미지 걱정에서",
+        "완벽하게 해방되기 위해,",
+        "",
+        "요즘 들어 저희 매장에",
+        "해당 차량의 보호 필름 시공 문의와",
+        "입고 비중이 체감될 정도로 엄청나게",
+        "늘어나고 있답니다. 🔥",
+        "",
+        "오늘 입고된 새하얀 G60 차량 역시",
+        "출고의 기쁨을 누리기도 전에",
+        "",
+        "실내 하이그로시의 압박감을 견디지 못하시고",
+        "전체 보호 필름 시공을 의뢰해 주셨습니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 13,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        10
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 14,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "작업 부위를 꼼꼼히 체크해 보면",
+        "파노라마 디스플레이부터",
+        "",
+        "엠비언트 라이트 패널,",
+        "센터 콘솔의 기어 패널과",
+        "각종 버튼류까지 광범위한데요. 🔍",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 15,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        11
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 16,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        12,
+        13
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 17,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "여기에 대쉬보드와 컵홀더 하이그로시,",
+        "그리고 도어 쪽의 윈도우 몰딩과 전조등 패널,",
+        "2열 공조기 패널까지",
+        "",
+        "정말 손이 닿는 거의 모든 곳이",
+        "흠집에 취약한 하이그로시로 덮여있다고 해도",
+        "과언이 아닙니다. 📉",
+        "",
+        "BMW 실내 PPF 작업의 핵심은",
+        "차량 내부의 민감한 전자 장비에",
+        "전혀 데미지를 주지 않으면서,",
+        "",
+        "굴곡진 파츠와 미세한 버튼들에 필름을",
+        "오차 없이 완벽하게 안착시키는 것입니다. 😎",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 3
+    },
+    {
+      "order": 18,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        14
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 19,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "저희는 차량의 실내 구조를 완벽하게",
+        "스캔하여 정밀하게 출력된 컴퓨터 재단",
+        "필름만을 사용하여,",
+        "",
+        "차량 실내에 직접 칼을 대지 않는",
+        "가장 안전한 방식으로 시공을",
+        "진행하고 있습니다. 📐",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 20,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        15
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 21,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        16
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 22,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "",
+        "가장 먼저 시선의 중심이 되는",
+        "파노라마 디스플레이와",
+        "대쉬보드 하이그로시 부위부터",
+        "조심스럽게 작업을 시작했습니다. 🛠️",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 23,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        17
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 24,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "화면이 크고 길기 때문에",
+        "먼지가 유입되지 않도록 실내 공기를",
+        "가라앉힌 뒤,",
+        "",
+        "전용 인스톨 겔을 최소한으로",
+        "사용하여 부드럽게 스퀴징하며",
+        "필름을 밀착시켜 줍니다. 🧼",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 25,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        18,
+        19
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 26,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        20
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 27,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        21
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 28,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "특히 신형 모델의 상징과도 같은",
+        "영롱한 엠비언트 라이트 패널인",
+        "인터랙션바 역시 굴곡을 따라",
+        "매끄럽게 필름을 입혀주어,",
+        "",
+        "고유의 화려한 불빛이 왜곡 없이",
+        "투명하게 투과될 수 있도록",
+        "정성껏 마감했죠. ✨",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 29,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        22
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 30,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        23
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 31,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "이어서 이번 작업에서 가장 고도의",
+        "집중력과 섬세함이 요구되는",
+        "센터 콘솔 기어 패널로 넘어왔는데요. 📐",
+        "",
+        "첨부해 드린 작업 사진들을",
+        "유심히 보시면 아시겠지만,",
+        "",
+        "크리스탈 기어 노브 주변으로",
+        "수많은 조작 버튼들이 하이그로시와",
+        "일체형으로 배치되어 있습니다. 🔍",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 32,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        24,
+        25
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 33,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        26,
+        27
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 34,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "이곳은 운전하면서 가장 손이 많이 가는 곳이라",
+        "스크래치에 매우 취약한 부위입니다. ❌",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 35,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        28
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 36,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "핀셋을 사용하여 작은 버튼 하나하나의",
+        "크기에 딱 맞게 재단된 조각 필름들을",
+        "제자리에 정확하게 올려놓고,",
+        "",
+        "아주 미세한 텐션을 주며 기포를 빼내는",
+        "고난도 수작업이 끝없이 이어졌습니다. 🛠️",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 37,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        29
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 38,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        30
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 39,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        31
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 40,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "면적을 넓게 차지하는",
+        "기어 패널 테두리와 컵홀더 덮개 부위 역시",
+        "이질감 없이 매끄럽게 덮어주었죠. 😎",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 41,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        32,
+        33
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 42,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        34,
+        35
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 43,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        36
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 44,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "운전석 좌측의 전조등 제어 패널과",
+        "탑승자들이 문을 열고 닫을 때마다",
+        "손톱이나 반지 등에 의해 무조건 기스가",
+        "날 수밖에 없는 4개의 도어 윈도우 스위치 몰딩, 📉",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 45,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        37
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 46,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "그리고 뒷좌석 동승자를 위한",
+        "2열 공조기 제어 패널까지 빼놓지 않고",
+        "꼼꼼하게 필름을 부착했습니다. 📐",
+        "",
+        "특히 이런 전자 스위치 류는",
+        "틈새로 시공 용액이 흘러 들어가면",
+        "자칫 오작동이나 버튼 불량을 일으킬 수 있기",
+        "때문에 각별한 주의가 필요한데요.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 47,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        38
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 48,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        39,
+        40
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 49,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        41
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 50,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "용액의 양을 철저하게 조절하고",
+        "극세사 타월로 즉각적으로 수분을 흡수해가며,",
+        "아주 예민하고 안전하게 작업을",
+        "진행해야만 합니다. 🛡️",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 51,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        42
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 52,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        43
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 53,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "스티어링휠 버튼 패널 역시나",
+        "블랙 하이그로시 소재가 적용되어있죠.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 54,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        44
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 55,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "모든 부착 과정과 꼼꼼한 건조가 끝난 후의",
+        "모습을 보면 원래 하이그로시가 가지고 있던",
+        "맑고 깊은 광택감은 고스란히 유지되면서도,",
+        "",
+        "한층 더 도톰하고 든든한 코팅막이",
+        "형성된 것을 확인하실 수 있습니다.",
+        "",
+        "이제는 물티슈나 마른걸레로",
+        "쓱쓱 먼지를 닦아내셔도 스크래치 걱정이",
+        "전혀 없고 지문이 묻어도 쉽게",
+        "지워지기 때문에,",
+        "",
+        "실내 관리가 전과는 비교할 수 없을",
+        "정도로 편안해지실 겁니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 56,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        45
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 57,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "차량을 찾으러 오신 고객님께서도",
+        "구석구석 작업 부위를 매의 눈으로",
+        "살펴보시고는 대단히 흡족해하셨는데요. 👀",
+        "",
+        "필름을 붙인 티가 전혀 나지 않을",
+        "정도로 순정의 모습 그대로이면서도",
+        "이제 마음 놓고 버튼을 누를 수 있겠다며,",
+        "",
+        "앓던 이를 뺀 것처럼 너무나",
+        "속 시원해하셨습니다. 😊",
+        "",
+        "최근 5시리즈 실내 PPF 시공은",
+        "이제 단순한 선택이 아닌,",
+        "출고 직후 반드시 거쳐야 할 필수 코스로",
+        "확고하게 자리 잡고 있습니다. 🏆",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 3
+    },
+    {
+      "order": 58,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        46
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 59,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "매번 차에 탈 때마다 뽀얗게 쌓인 먼지와",
+        "거미줄 같은 기스를 보며",
+        "스트레스받지 마시고,",
+        "",
+        "가장 완벽한 신차 컨디션일 때",
+        "미리미리 투명한 방패를 씌워주시는 것이",
+        "정신 건강과 차량의 가치 보존을 위한",
+        "가장 현명한 투자랍니다. 💰",
+        "",
+        "복잡하고 까다로운 실내 파츠에도",
+        "타협 없는 완벽한 피팅과 이질감 없는",
+        "마감 퀄리티를 약속드리는 저 교봉에게",
+        "언제든 편안하게 문의해 주시길 바랍니다. 🥇",
+        "",
+        "언제나 정직한 땀방울과 최고의 결과물로",
+        "고객님의 굳건한 믿음에 보답하겠습니다.",
+        "",
+        "감사합니다 :)"
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 4
+    },
+    {
+      "order": 60,
+      "kind": "se-component se-talktalk se-l-custom",
+      "lines": [],
+      "images": [
+        47
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 61,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        48
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 62,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    }
+  ],
+  "images": [
+    {
+      "index": 1,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNiAg/MDAxNzgwOTg3MjEwNTkx.cBu074vDj7wXDRB4Y0O3fzY3k4kKRFajEziYvpUllFEg.cX5r8OUq2vcGPjTE2evpAObGulcD6gCECjBQrLgqTgEg.JPEG/KakaoTalk_20260607_234607521.jpg?type=w966",
+      "local": "images/001.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 2,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfOTUg/MDAxNzgwOTg3MjE3OTQx.NTx_kNSVtmySZfMI9mn5r82VZtfxf3DWQZ1qGUww_yog.yqYe0KfNyfj1OyCg-q9s5l5f65Ioj5ItkrhBDF5Fn3Qg.JPEG/KakaoTalk_20260607_234607521_01.jpg?type=w966",
+      "local": "images/002.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 3,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMjYx/MDAxNzgwOTg3MjE3OTYw.r6BLpWHMx_57rqn2zqbF2ua1gLy38tjbjYjg3bTXNBMg.luwvQlfVEOXA3RLqse38bzMuPMmudORiudJwwFpkkpog.JPEG/KakaoTalk_20260607_234607521_02.jpg?type=w966",
+      "local": "images/003.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 4,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTU4/MDAxNzgwOTg3MjM3NDc3.PSKhXhcrBnchOH7xzkVOV5O771CDj_lbsjygl-uLDnsg.qcFptBL4RXjFXYFZUQxRCTxV5xwjQnGB4s675L8nOH8g.JPEG/KakaoTalk_20260607_234607521_09.jpg?type=w466",
+      "local": "images/004.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 5,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTA1/MDAxNzgwOTg3MjM3NDc5.ruSkmcZWh5BbYd2bxHGFv078HSNTAigihQ9eilb2cXAg.1uukS25Ti3ywsbnwl34U-cyLnvLrFLy1HTVleXPwczUg.JPEG/KakaoTalk_20260607_234607521_10.jpg?type=w466",
+      "local": "images/005.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 6,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTY5/MDAxNzgwOTg3MjM3NTM0.HyKe4KIKb3H2qHxbRCIf1524bJunTnAw-QQRWb838KEg.n68RH5dWzFuBB2QICVG8558ef35uIGIJbDxDHjN5a3Eg.JPEG/KakaoTalk_20260607_234607521_04.jpg?type=w466",
+      "local": "images/006.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 7,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTc0/MDAxNzgwOTg3MjM3NTc1.xIrBKC15BIx9r_1rJr4R_UnqtJi0udwlv06t89udzWog.GCIpJUF4OY0eoosDNrsruqtPMhDtraX6g9yXth3FI6Yg.JPEG/KakaoTalk_20260607_234607521_08.jpg?type=w466",
+      "local": "images/007.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 8,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTUz/MDAxNzgwOTg3MjM3NTU0.1769a_CURnLXEYyso8py86xqlDR2IcQnYC2zRchkctsg.7LI7bl5jqP6w5AxLzCgbHCEiL_3JbgjOlDpvFf6sSW4g.JPEG/KakaoTalk_20260607_234607521_06.jpg?type=w966",
+      "local": "images/008.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 9,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMzgg/MDAxNzgwOTg3MjM3NTE5.J9TSTMEXdY5Og3uQknL9nX5-nBk0TdGjVfdW_VND9zMg.EMe7FUV3QeKtaJNGTEYk5Pu7xFMVyjNSAojShC4L4pgg.JPEG/KakaoTalk_20260607_234607521_05.jpg?type=w966",
+      "local": "images/009.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 10,
+      "url": "https://blogfiles.pstatic.net/MjAyNjA2MDlfNjgg/MDAxNzgwOTg1OTE4NjUz.uTD3OZ2ZTgA1drz1IP3QW6cmmrs97-f0j1jS1eroyHog.-M5V1oVlhVcjsER5SWYPdfE7IEJ_-fnemUWHE12WCvog.PNG/KakaoTalk_20260607_235122779.png?type=w1",
+      "local": "images/010.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 840,
+      "height": 649
+    },
+    {
+      "index": 11,
+      "url": "https://blogfiles.pstatic.net/MjAyNjA2MDlfMTA5/MDAxNzgwOTg1OTE4NjUz.ZzUspIodxQdERpfhFZ1Qtrtla_ZQfRw3IIsiJpdRhU0g.Wrib-WBVSFFY3fMFYdyVvsLKEkeidyfVJlwEw_QjG3cg.PNG/KakaoTalk_20260607_235122779_01.png?type=w1",
+      "local": "images/011.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 837,
+      "height": 533
+    },
+    {
+      "index": 12,
+      "url": "https://blogfiles.pstatic.net/MjAyNjA2MDlfMTUg/MDAxNzgwOTg1OTE4NjU0.urEYK2UlE9rB8icZr9pNeXSSDNmmSucGgS6fANeC7X8g.4UeYxcWiEK0lzJW28H_ERp8OlyWe7hkVArwiK-q1sZgg.PNG/KakaoTalk_20260607_235122779_04.png?type=w1",
+      "local": "images/012.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 848,
+      "height": 568
+    },
+    {
+      "index": 13,
+      "url": "https://blogfiles.pstatic.net/MjAyNjA2MDlfMjQg/MDAxNzgwOTg1OTE4NjQ1.GKjGzLWoSc2HAFV0WAPjCDpm8EQpW-lVK0ckBKb79QQg.cu19ax-QGL7g_B_ICMXtuh7uDSblXkQWqx9EMn8Rgcsg.PNG/KakaoTalk_20260607_235122779_03.png?type=w1",
+      "local": "images/013.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 839,
+      "height": 559
+    },
+    {
+      "index": 14,
+      "url": "https://blogfiles.pstatic.net/MjAyNjA2MDlfMjQg/MDAxNzgwOTg1OTE4NjY5.hGMyUMVSQIODyegDfjFbRjdawkd72PDnWyg1woGnMxcg.lmhvLXZei90TmxQFgbOzOuEqhxyb-eFXo-gZn13pw7wg.PNG/KakaoTalk_20260607_235122779_02.png?type=w1",
+      "local": "images/014.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 839,
+      "height": 557
+    },
+    {
+      "index": 15,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNTcg/MDAxNzgwOTg3MzE0MDI2._w7B_8W81TpCVbnD2wAxnzJaqq6LEGxA8UXx5BwwLW8g.QxmABkO9xQWrhFAsGqltiQXJ9sNCtFLd-LYA4jWgrjMg.JPEG/KakaoTalk_20260607_234607521_11.jpg?type=w966",
+      "local": "images/015.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 16,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNDgg/MDAxNzgwOTg3NTI2NjQ5.jnmXt8a1HXEiDW2DQyhHNvIvbIW2mcUsXXSLkVL-LTcg.AovSo6aJ_7DSKsEpQA36jmtFtI002VsDwlKE6XbMnYcg.JPEG/KakaoTalk_20260607_234607521_12.jpg?type=w966",
+      "local": "images/016.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 17,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNDAg/MDAxNzgwOTg3NTYzNzM2.URG9J4NV-C39yleqd12Co23OYJlez95Z8aXxVNeqO54g.2DfYZ_W1KudWE-oEKY7EIyA0VMYOCGNpTpmwzpU0jN0g.JPEG/KakaoTalk_20260607_234626145_12.jpg?type=w966",
+      "local": "images/017.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 18,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMjc5/MDAxNzgwOTg3NTc4NjA2.CeSrrUwCGYlHwRXTOlLykY-Vgnv5JZ4ZIdmyTp3SIdgg.oUceFhVSUrtKcYSf4Xu-jT7Ml2gvZu6gwpuERX4sI7wg.JPEG/KakaoTalk_20260607_234607521_26.jpg?type=w466",
+      "local": "images/018.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 19,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTgg/MDAxNzgwOTg3NTc4NjEz.-FZM9NJ2lVEmhpb_-bLEN88nNxF01nkJxhLGaTJ-u0Qg.RiFLXgSu6GM7ziI4ndoErPGkn7bzhH9-kI-Uyj5WPn4g.JPEG/KakaoTalk_20260607_234626145_11.jpg?type=w466",
+      "local": "images/019.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 20,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTIz/MDAxNzgwOTg3NTkwMDI1._KXVk3uwGaydB3aPWUd4E6aLeKCn1ql9i4nJmflwMP4g.mIt9YBjnVstSbUbuppZvSY5mZKfSB54CeJLhdPFJO00g.JPEG/KakaoTalk_20260607_234655880_01.jpg?type=w966",
+      "local": "images/020.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 21,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNyAg/MDAxNzgwOTg3NTkwMDIw.Uo20Rx_vsMNlcwvvVdPNfeuPPWdzEC8Gd_ByVot9Ca8g.iG4cpHH3Pb6WHmDBRjMPBnjPkRnDs-LmryaukNarQ48g.JPEG/KakaoTalk_20260607_234655880_07.jpg?type=w966",
+      "local": "images/021.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 22,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTg0/MDAxNzgwOTg3NjA4NDYx.GwCv_wtlrlu_ELGgmq2MrUJ5HtiLHZfkef84aEedYTMg.sTBhf-TueyslSzNvTY1eU7cO5ytJoJGaAlZhdR6JtN0g.JPEG/KakaoTalk_20260607_234607521_14.jpg?type=w966",
+      "local": "images/022.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 23,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMjg5/MDAxNzgwOTg3NjA4NDY3.4hGCvhvmDZQvVwudJ51DN-KCciyBdHSNY9QCmZNydJMg.WPSHbsuR2l6lGkm86WZ4wJJ-mAuWwi6GP-Ro8LXLgNQg.JPEG/KakaoTalk_20260607_234607521_15.jpg?type=w966",
+      "local": "images/023.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 24,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMjIz/MDAxNzgwOTg3NjQxMTY5.mw4kGBwdBLiEP3PUg7BixwnfvaIyo58Z0KxKadDgy4Ig.K8lJumFypxSsRlawjrzuyZ9F_6YdYStpYC7gRoGQCw0g.JPEG/KakaoTalk_20260607_234607521_17.jpg?type=w466",
+      "local": "images/024.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 25,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTQ0/MDAxNzgwOTg3NjQxMTg4.QaWs3ltAvzvjm4seL-ih13fU13WLvhpdxRCaT5R8a4Yg.AxN51csJPmhcX0A5UFzSLFDZQprzKy9-4mQU5G_MaTkg.JPEG/KakaoTalk_20260607_234607521_18.jpg?type=w466",
+      "local": "images/025.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 26,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNTcg/MDAxNzgwOTg3NjQxMjMw.uyWeurAvDVGdPloVhbsiofV75Aw0AF6Pcu_8zhwmypIg.v1KhMutUcV4W0J4nATC0micqI-nDrJXQ2mKLpMPCtsQg.JPEG/KakaoTalk_20260607_234607521_19.jpg?type=w466",
+      "local": "images/026.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 27,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTMx/MDAxNzgwOTg3NjQxMjU0.5bU7tgnm9BvFfFXYnL9dqpWsGqqxK4OIkeSIV6NZiAEg.jwpjQ-9XTm3-J1-wkcQCKk3xTZQTlQPD_P6JC5OMhUQg.JPEG/KakaoTalk_20260607_234607521_21.jpg?type=w466",
+      "local": "images/027.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 28,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTI0/MDAxNzgwOTg3NjU1NDk1.WOgjIE1y_sDinGfJaifOJJztpZe-dD3GxbLROtPBAoYg.yw8Td8G_9umJT2t5D6dSVNa9vmGaTT_0kxrGN0-RmOAg.JPEG/KakaoTalk_20260607_234607521_22.jpg?type=w966",
+      "local": "images/028.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 29,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNTQg/MDAxNzgwOTg3NjY3MTAx.fMj-fcQTkutOSS0eDCSwASiaP41P-9mS-YnfVVXhT0Qg._YOZMQYd9GyNjPscwbsfVimCe5NRtDCkKluKJmFW0zkg.JPEG/KakaoTalk_20260607_234655880_05.jpg?type=w966",
+      "local": "images/029.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 30,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNDYg/MDAxNzgwOTg3NjY3MTAx.OW3SynNA1R0ytnW15Ib0HJk6KIsNodBUPzZH28U7eaUg.9DmWDDlYWY46qKBgTrRiv3BQjxk1Z2dwbU7fNG4hEhUg.JPEG/KakaoTalk_20260607_234655880_06.jpg?type=w966",
+      "local": "images/030.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 31,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMjcz/MDAxNzgwOTg3NjY3MTAx.kV5JWEnP6LUebrME8ATK3FqItLoM0POxyBM8j0kUcUMg.Mx4YZ4oX0L4AuvNvWvlhuePPK044yC9HEPXkRLy9IPcg.JPEG/KakaoTalk_20260607_234655880_15.jpg?type=w966",
+      "local": "images/031.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 32,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNjIg/MDAxNzgwOTg3NzkyMDA0.5sopIDEkT0armJMi4J33NQ4RPUpnuf1ectOlYfoHFR0g.JcUmrhY7upozWxLyJoASLwh_lUaGe5UWu6wHSorqI-og.JPEG/KakaoTalk_20260607_234607521_26.jpg?type=w466",
+      "local": "images/032.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 33,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNiAg/MDAxNzgwOTg3NzkyMDg4.FDx1TrZz0PIXZRnuSkLIy0JZGOlMJ2OeKEV_Q-fYcXsg.I0YzKSQXVzTSCQBEMiRP1_GZYDP95bwzaMfFYZ_0_6Eg.JPEG/KakaoTalk_20260607_234607521_28.jpg?type=w466",
+      "local": "images/033.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 34,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTUx/MDAxNzgwOTg3NzkyMDE3.7ccAoQW_-Xr9_VQymNqMwko1_Tq7ddxaNpOXHcy--yEg.5pEw0eVFiaOzFBUeJyCZmZbmqNyxgwGTllJ7_7xtYykg.JPEG/KakaoTalk_20260607_234607521_29.jpg?type=w466",
+      "local": "images/034.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 35,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTc2/MDAxNzgwOTg3NzkyMDMx.OOdaSataCuVoqEN1oiXtKWT_DlTxoMcoqdzYDoO6P_8g.-E532qgE8ZQJ34nV-x3UkihDZ_N6zkkmrpSV2lgwoOgg.JPEG/KakaoTalk_20260607_234626145.jpg?type=w466",
+      "local": "images/035.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 36,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNTUg/MDAxNzgwOTg3ODI1MDky.65ynEb6nCVbN7m-0aSfXAqb6-bB9U2tlN_Ei2HgLLMkg.IxhQjQrZl0maFDMe2KBOLE6j3n0Pw7ZEVv4AwzPBraEg.JPEG/KakaoTalk_20260607_234626145_07.jpg?type=w966",
+      "local": "images/036.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 37,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMjQ3/MDAxNzgwOTg3ODEzNDg2.uHny3b2vQscddVyd6KLmwB-Qs52hdVm21LNqrjZFSR4g.HXyb-MC2TKW4tPS1HdYvVxjE_Ru0qY-sOCaJ9TTeuwcg.JPEG/KakaoTalk_20260607_234626145_10.jpg?type=w966",
+      "local": "images/037.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 38,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMjY2/MDAxNzgwOTg3ODczNzQy.Yl6zllO2eBTZKVsPSSo3qm7qPCi3p0mtgpva4yYbE2wg.UAt4YqUh3sTZTPVa7EpdLH5bFcP2ikECsNABmczS724g.JPEG/KakaoTalk_20260607_234607521_27.jpg?type=w966",
+      "local": "images/038.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 39,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMjM5/MDAxNzgwOTg3ODczNzk0.9viwAheuxM_cL6SxzdZ7c8HUjTnGDCQfnw1yOuQn_cQg.b1yi-Rl7rjHt7CeNvAs2U2uvoiW1SIIQFidhFASjewIg.JPEG/KakaoTalk_20260607_234655880_14.jpg?type=w466",
+      "local": "images/039.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 40,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMjgg/MDAxNzgwOTg3ODczNzkw.ksTn5fXT2Gevdtpq5sycesWcDGIL6kJLfKdV4Sx-A8Ig.G-1g8CEnE3LsgBpgxhQhIdii9BiVh3Gmp9A5wmaMBfog.JPEG/KakaoTalk_20260607_234655880_19.jpg?type=w466",
+      "local": "images/040.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 350
+    },
+    {
+      "index": 41,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNCAg/MDAxNzgwOTg3ODczODI4.0V2GQNUWifh-zEGlVQwjW5jq6c8KQxFFlCmGcMZOCssg.ND0V8Z6vCxGA2YKQ0h07ri6HHzvNmjANOBWB9VGSwQ4g.JPEG/KakaoTalk_20260607_234655880_21.jpg?type=w966",
+      "local": "images/041.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 42,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMiAg/MDAxNzgwOTg3OTAwODAy.1zM6_TaPonDOKW4Ix2uZPajoIKF_rxK0qfew8gNMPbEg.4Hef-UOa1hKcMLYOmvpDVTsfhKSDDFDd3BLO3d_v9sog.JPEG/KakaoTalk_20260607_234607521_23.jpg?type=w966",
+      "local": "images/042.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 43,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNjgg/MDAxNzgwOTg3OTAwNzkx.IjK-WX6y0OsEZETiBSvZsHCylKKt-De4UnTRgl_Bh4Ug.4y4p1E29cgz-yFY_lcvzjeeaXPW8gfnvNhU4oGzWdz8g.JPEG/KakaoTalk_20260607_234655880_09.jpg?type=w966",
+      "local": "images/043.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 44,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTQx/MDAxNzgwOTg3OTQwODM5.EhX8EnqwK8G0-eGtFP-Mb49NvibNjVNOxtD9Srw8o5Mg.OV_71NLl7VLuU9fi808ubs95wnjhAkQ_9ZYrSmxga0Ag.JPEG/KakaoTalk_20260607_234655880_22.jpg?type=w966",
+      "local": "images/044.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 45,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTAg/MDAxNzgwOTg3OTQwODI2.u7yjDFJhRHsS5l6bqVIaF6WJRz47ZzRcGgzr-vMjVjEg.8qoHc-JQKqK6fW-FdKafd-sebZzz28EPeMHUtb6xp7gg.JPEG/KakaoTalk_20260607_234655880_16.jpg?type=w966",
+      "local": "images/045.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 46,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfMTY0/MDAxNzgwOTg3OTYzMTYx.jS18bGbyk60PV_l2ZMlte6z4-ogs09GvA_jJu136KAMg.SGYq8cz8GAizeeUndE0_rq1dvqYpJVOXTJZg-OKRoPQg.JPEG/KakaoTalk_20260607_234655880.jpg?type=w966",
+      "local": "images/046.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 47,
+      "url": "https://postfiles.pstatic.net/MjAyNjA2MDlfNTcg/MDAxNzgwOTg3MTkxNjgw.jNucYfH8-4Cbhu64ysniW5PhWs-FfgKgm7v6FCUvZGgg.742lVnFbaRMMgun8vSgDtoMB9KfnOCnruhtpAPvm0M0g.JPEG/353535.jpg?type=w966",
+      "local": "images/047.jpg",
+      "alt": "",
+      "classes": "se-talktalk-custom-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 323
+    },
+    {
+      "index": 48,
+      "url": "https://blogfiles.pstatic.net/MjAyMzA4MjFfNjcg/MDAxNjkyNTk1MDQ3ODYx.xk0UcWMXsePnrhie1qUX5xDyEgM-oqWvG9aFEQ3ns0sg.lI1dnCPdSyQ9yzoAByWomodZOciLscFJcDTYecgto6Eg.JPEG.rywns1126/222.jpg?type=w1",
+      "local": "images/048.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 936,
+      "height": 313
+    }
+  ],
+  "video_components": [],
+  "text_chars": 2574,
+  "nonempty_lines": 147,
+  "line_median": 18,
+  "download_status": "body_retrieved",
+  "human_review_status": "완료",
+  "sheets": [
+    "sheet_01.jpg",
+    "sheet_02.jpg"
+  ],
+  "downloaded_images": 48,
+  "failed_images": 0,
+  "text_read": true,
+  "sheets_read": [
+    "sheet_01.jpg",
+    "sheet_02.jpg"
+  ],
+  "review_scope": "전체 본문 및 게시 정지 이미지 연락판. 영상 재생·미세 마감 전수 확대·성능 검증 제외."
+}

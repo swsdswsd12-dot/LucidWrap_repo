@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "images": [
+    {
+      "original_index": 52,
+      "file": "KakaoTalk_Image_2026-12-04-12-35-59_003.jpeg",
+      "sha256": "48d7429d601f7b5a6365199ffe16f4276bcb7d1f93d83769d4b96d9a02cffa88",
+      "purpose": "본문 미사용. 원본의 필름 적용 전·중 장면을 대조한 전후 분류 보조 근거"
+    },
+    {
+      "original_index": 55,
+      "file": "KakaoTalk_Image_2026-12-04-12-36-03_006.jpeg",
+      "sha256": "f039076d8b938ccce272c8c6a56342e24c22d22df2b2feb7bd68edfc372c4da6",
+      "purpose": "본문 미사용. 원본의 필름 적용 전·중 장면을 대조한 전후 분류 보조 근거"
+    },
+    {
+      "original_index": 64,
+      "file": "KakaoTalk_Image_2026-12-04-12-36-13_015.jpeg",
+      "sha256": "d675b1f263875463df0e815502d0656e02da04a2df207a2c78a8e7d759d26d56",
+      "purpose": "본문 미사용. 원본의 필름 적용 전·중 장면을 대조한 전후 분류 보조 근거"
+    },
+    {
+      "original_index": 65,
+      "file": "KakaoTalk_Image_2026-12-04-12-36-13_016.jpeg",
+      "sha256": "74c663f38fb633f54caf32a473900dfd1f49888046db98d282d913c4281a99c9",
+      "purpose": "본문 미사용. 원본의 필름 적용 전·중 장면을 대조한 전후 분류 보조 근거"
+    }
+  ]
+}

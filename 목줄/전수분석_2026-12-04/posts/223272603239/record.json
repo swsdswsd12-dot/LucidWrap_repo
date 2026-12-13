@@ -1,0 +1,1849 @@
+{
+  "inventory_index": 140,
+  "logNo": "223272603239",
+  "title": "자동차 꾸미기, 자동차 데칼 부분랩핑으로 앳지있게",
+  "url": "https://blog.naver.com/lucidwrap/223272603239",
+  "publication_date": "2023. 11. 23.",
+  "categoryNo": "19",
+  "status": "완료",
+  "excluded_case": null,
+  "construction_type": "부분랩핑",
+  "published_exact": "2023. 11. 23. 12:41",
+  "retrieved_at_kst": "2026-12-04T12:17:53.981089+09:00",
+  "parser": "smarteditor",
+  "blocks": [
+    {
+      "order": 1,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        1
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 2,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "자동차 꾸미기, 자동차 데칼 부분랩핑으로 앳지있게",
+        "",
+        "반갑습니다, 프리미엄 1인 랩핑 시공 전문",
+        "송파 루시드랩 교봉 인사드립니다 :)"
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 1
+    },
+    {
+      "order": 3,
+      "kind": "se-component se-placesMap se-l-default",
+      "lines": [],
+      "images": [
+        2
+      ],
+      "align": [],
+      "bold_count": 1
+    },
+    {
+      "order": 4,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        3
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 5,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "기존 단골 고객님께서",
+        "김포에서 송파까지 캐리어를 통하여",
+        "입고해주신 LF소나타 차량입니다.",
+        "",
+        "평소 익스테리어 튜닝 라이프를 누구보다",
+        "진심으로 즐겨주시는 오너분이신데요 😎",
+        "",
+        "이번엔 LF 소나타 차량의 포인트 데칼",
+        "작업을위하여 저 교봉을 찾아주셨어요.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 6,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        4
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 7,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "👇🏻"
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 8,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        5
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 9,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "<Before-After>"
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 1
+    },
+    {
+      "order": 10,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "시공 과정을 살펴보기전에",
+        "작업 전후 모습을 먼저",
+        "보여드리면 위와같습니다.",
+        "",
+        "트렁크를 비롯하여 2열 도어트림",
+        "중간부까지 블랙 유광 랩핑이 진행되었고",
+        "그 위에 디자인 데칼 작업이 이루어졌습니다 ✔",
+        "",
+        "후면부 사선 디자인 데칼이 최적의 위치에",
+        "자리잡아 라인을 형성줘야만 위와같이",
+        "먼진 연출이 가능한 인스톨입니다.",
+        "",
+        "보기엔 간단해보여도 수많은 경험과",
+        "노하우가 있어야만 빈틈없는 작업이 가능한",
+        "시공이라고 말씀드릴 수 있겠습니다 🙂",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 5
+    },
+    {
+      "order": 11,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        6
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 12,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        7
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 13,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        8
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 14,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "순정 도장은 레드 컬러가",
+        "적용되어있는 것을 알 수 있습니다.",
+        "",
+        "레드/블랙 컬러 배합으로 보다",
+        "역동적인 투톤 연출을 이룸과 동시에",
+        "",
+        "사선 포인트 디자인까지 적용하여",
+        "차주분만의 유니크한 감성을 엿볼 수 있는",
+        "익스테리어를 만들어드릴 예정입니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 2
+    },
+    {
+      "order": 15,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        9
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 16,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "전-후면부 대비를 이루는 디자인이",
+        "적용될 예정이기에 전면부는 일전 차주분께서",
+        "디자인해놓으신 부분들 그대로",
+        "살려놓을 예정입니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 17,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        10
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 18,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        11
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 19,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "'/' <- 우선 사선으로 전후면",
+        "컬러를 나눠줘야 합니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 20,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        12
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 21,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        13
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 22,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "본격적으로 주유구 커버, 테일램프,",
+        "엠블럼, 스포일러 파츠들을",
+        "안전하게 탈거하였습니다.",
+        "",
+        "파츠 탈거 후 최대한 도장면 안쪽으로",
+        "랩핑 필름을 마감해줘야하기때문이죠 👌🏻",
+        "",
+        "후면 범퍼와 트렁크 면적은 빈틈없이",
+        "필름을 안착 후 마감 시켜줘합니다.",
+        "",
+        "그렇기에 전문적인 차량 정비 지식은 물론이고",
+        "수많은 차량의 파츠 탈거 및 조립 경험이",
+        "풍부한 작업자에게 시공을 맡기시는 것",
+        "또한 매우 중요한 포인트입니다.",
+        "",
+        "어설픈 탈거 및 역순 재조립이 이루어지면",
+        "차후 단차와 잡소리가 발생되는",
+        "경우도 있거든요..💦",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 7
+    },
+    {
+      "order": 23,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        14
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 24,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        15
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 25,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "리어범퍼 면적 먼저",
+        "필름을 흡착시켜줍니다.",
+        "",
+        "실면적보다 훨씬 더 러프한",
+        "사이즈로 재단하여 포지셔닝 해준 뒤",
+        "2차 정밀 핸드 커팅을 실시합니다.",
+        "",
+        "필름 아끼려고 도장부 면적에",
+        "딱 맞게끔 1차 재단을 하게되면 당연히",
+        "필름을 팽창시키고 수축 시키는 과정에서",
+        "도장면 안쪽까지 마감할 수 있는 여유",
+        "사이즈가 나올 수 없게 된답니다 ☝🏻",
+        "",
+        "그래서 필름 로스를 감당하더라도",
+        "위와같이 항상 넉넉한 사이즈로",
+        "필름을 안착해 줘야 하죠.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 4
+    },
+    {
+      "order": 26,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        16
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 27,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        17
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 28,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "이후 2차 핸드컷 및 마감까지",
+        "이루어지면 위와같이 깔끔한 작업",
+        "결과물을 확인해볼 수 있는것입니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 29,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        18
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 30,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        19
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 31,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "트렁크 범퍼 면적의 경우 번호판 장착면까지",
+        "빈틈없이 시공이 진행되어야합니다.",
+        "",
+        "하지만 필름의 흡착률을 저하시킬 수 있는",
+        "각종 얼룩과 이물질들이 번호판 뒤쪽으로",
+        "축적되어있는 것을 확인하였고 사전 탈지",
+        "과정을 꼼꼼하게 진행하였습니다 🧼",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 32,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        20
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 33,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "철저한 전처리 후에",
+        "이후 필름을 포지셔닝해주었구요 ☝🏻",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 34,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        21
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 35,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        22
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 36,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "휀다 및 캐릭터라인 상부 도장면까지",
+        "도장면 한 판으로 이루어져있었기에 필름도",
+        "1장으로 해결봐야하는 상황이었습니다.",
+        "",
+        "만약 앞서 말씀드린 것처럼 필름을",
+        "아끼겠다고 도장면 한 판에 2장 이상의",
+        "필름이 사용되면 필름 2장이 구분되는",
+        "라인이 물리적으로 생길 수밖에 없기때문에",
+        "시공 후 이질감으로 이어지는 것이죠.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 4
+    },
+    {
+      "order": 37,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        23
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 38,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "주유구 커버, 리어램프 마감부",
+        "안쪽으로 마감이 완료되었습니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 39,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        24
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 40,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        25
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 41,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "도어면적의 경우 사선으로",
+        "덮어줘야하기에 사전에 시공 라인을",
+        "명확하게 표시해둔 뒤 작업을 실시합니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 2
+    },
+    {
+      "order": 42,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        26
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 43,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        27
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 44,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "블랙 컬러를 먼저 덮어준 뒤,",
+        "사선 라인을 살려서 기존 도장부 라인을",
+        "꺼내주면 위와같이 아주 멋스러운",
+        "포인트가 형성되는 것이죠 ㅎㅎ",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 45,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        28
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 46,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "3줄 라인간 적절한 너비를 활용하여",
+        "포인트를 살려주었습니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 47,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        29
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 48,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "해당 작업의 경우 사전에 철저하게",
+        "시공 프로세스를 모두 계산한 뒤 본작업에",
+        "착수해야 변수가 발생되지않고 매끄럽게",
+        "시공을 마무리할 수 있습니다 😊",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 49,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        30
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 50,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        31
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 51,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "후면부의 경우 어느 각도에서도",
+        "본도장 레드 컬러는 확인할 수 없게끔",
+        "유광 블랙(에이버리) 필름으로 빈틈없는",
+        "시공이 마무리되었구요 🎉",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 52,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        32
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 53,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "차주분 역시나 작업 결과물을 확인하시고",
+        "너무나도 흡족해 해주셨습니다 :)",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 54,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        33
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 55,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        34
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 56,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "세상에 하나뿐인 차주분만의",
+        "커스터마이징이 완성된 것입니다.",
+        "",
+        "이렇게 오늘은 LF소나타 차량의",
+        "부분 랩핑 포인트 데칼 작업으로",
+        "오너분만의 커스터마이징 꾸미기 니즈를",
+        "실현시켜드리는 시공기를 살펴보았습니다 ✌🏻",
+        "",
+        "전체 랩핑, PPF, 포인트 데칼 시공 등",
+        "",
+        "머릿속으로 그려왔던 세상에 하나뿐인",
+        "차량을 A~Z 빈틈없는 최상의 퀄리티로",
+        "실현시켜드리는 루시드랩 꼭 기억해주세요 🔥",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 57,
+      "kind": "se-component se-talktalk se-l-custom",
+      "lines": [],
+      "images": [
+        35
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 58,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        36
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 59,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    }
+  ],
+  "images": [
+    {
+      "index": 1,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTk2/MDAxNzAwNjE4MzE3Njc1.4wjVvh8CqBbFRQj9A_iiZYBSoRKWJDq4fGtafmc0etMg.uK4fN2_40I77A348fKEsX62mWRwUL-nzZZsYTVJn4Ssg.JPEG.rywns1126/KakaoTalk_20231120_122733067_25_%EB%B3%B5%EC%82%AC.jpg?type=w966",
+      "local": "images/001.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 2,
+      "url": "https://simg.pstatic.net/static.map/v2/map/staticmap.bin?caller=smarteditor&markers=color%3A0x11cc73%7Csize%3Amid%7Cpos%3A127.1277506%2037.4882353%7CviewSizeRatio%3A0.7%7Ctype%3Ad&w=700&h=315&scale=2&dataversion=170.52",
+      "local": "images/002.jpg",
+      "alt": "",
+      "classes": "se-map-image",
+      "status": "downloaded",
+      "width": 1400,
+      "height": 630
+    },
+    {
+      "index": 3,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNjIg/MDAxNzAwNjE5ODMyMTMw.cIGigB8cUIZCO8oqbqftrqZ15dRWptl36Xy0Kp1h_uog.p9PJpulVxdgikdBTir6t4NfZ3m6BtxO-aVpeF0Bbyycg.JPEG.rywns1126/KakaoTalk_20231120_122654584_%EB%B3%B5%EC%82%AC.jpg?type=w966",
+      "local": "images/003.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 4,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfODMg/MDAxNzAwNjE5OTQyMDQw.K8p6YDS5VJdYP2LdKfVQOJeJ8hx60J-ud_f-P9OOqCkg.cqvwg9FXfkXLgGeFu-cVso9cQX76Ljq557AFQ4P1eoQg.JPEG.rywns1126/KakaoTalk_20231120_122654584_02.jpg?type=w966",
+      "local": "images/004.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 5,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNDQg/MDAxNzAwNjE5OTQyMDM1.P-cXiA7gqCxfEctgl7-Nl1HuPTnMH9dy9In8_Y1azYog.dWmIpvb3s2nvTiGBPRw5naI2yTtRUPED949R_Iiyh2cg.JPEG.rywns1126/KakaoTalk_20231120_122817058_19.jpg?type=w966",
+      "local": "images/005.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 6,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNDIg/MDAxNzAwNjIwMjAzNDQ5.Ydpyl2hHoibffANtBvC_LT9K5JOOB0dVVujhvY7Jfdsg.zns34hHCuA2Sn8B8H8VS4mX1OVSuPDU2rDpFvk0-VJ4g.JPEG.rywns1126/KakaoTalk_20231120_122654584_01_%EB%B3%B5%EC%82%AC.jpg?type=w966",
+      "local": "images/006.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 7,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTQz/MDAxNzAwNjIwMzM0NzQw.XgBtqoOHibqu2FGDWY7M1D0XM97Cl1NJVlsCP_mg-r0g.xLJoPWgXdrqoZEPWaiMFVmKPu4V1IwIU8pxhK5IoaJIg.JPEG.rywns1126/KakaoTalk_20231120_122654584_03.jpg?type=w966",
+      "local": "images/007.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 8,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTYz/MDAxNzAwNjIwMzM4Mjg4.y3lYiTZ-lLIb3YLWlIl6EzekjMd5w2vQ5W9xeQRBExkg.pL5OGFEIVRSFoWaq6hJLXm8ABtdzfMYwxiUIRpjgElwg.JPEG.rywns1126/KakaoTalk_20231120_122654584_04_%EB%B3%B5%EC%82%AC.jpg?type=w966",
+      "local": "images/008.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 9,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTcx/MDAxNzAwNjIwNTUwODIy.mBMnBriJrd8QSKrsPqQiPLtdZ6vgu9aoCa9PqXzDwGMg.-bovOobJ8emw-jGfaCgSCVstVIRhh-GSizQa7lE9_cwg.JPEG.rywns1126/SE-2af3d8de-ee92-4773-985a-f7fb575d5f4b.jpg?type=w966",
+      "local": "images/009.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 10,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTI0/MDAxNzAwNjIwNTgxNTU1.w-SuA47u4Y7HdjUyfMhldv7MsmilZbUgNxX7Sl_5Et8g.oHMpUCpoua6zgB5hq2-b820xThWksVlvTKakl7OBL3Ig.JPEG.rywns1126/KakaoTalk_20231120_122654584_07.jpg?type=w966",
+      "local": "images/010.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 11,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNzQg/MDAxNzAwNjIwNTgxNTcw.PcP0W16O_DL6CcShifncF0o9B2ofSgLbclQBdJAmNjIg.yVFubsUM6BhqGkoh5WkW2vcu_U4aiY-htWmzCU7pM3Mg.JPEG.rywns1126/KakaoTalk_20231120_122654584_12_%EB%B3%B5%EC%82%AC.jpg?type=w966",
+      "local": "images/011.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 12,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNDcg/MDAxNzAwNjIwNjQxNzUy.o6uBkDeQvy2CFgUxF4PUPDStnigJwTHQwap8ToEdxMIg.PZbhVePDEhztSMJSCaaNuTLNFQ_vy_Q2R74xxQ7Zlv0g.JPEG.rywns1126/KakaoTalk_20231120_122654584_14.jpg?type=w966",
+      "local": "images/012.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 13,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMjcz/MDAxNzAwNjIwNjQxNzQ0.ZqHjq9iiPhqUseaXViH08FNQZm9Mah0MNNMOB5Mwaxgg.b3Vgs48dfpy6mEOrZw5AESe51T8cUVs3jQduVT8iKIUg.JPEG.rywns1126/KakaoTalk_20231120_122654584_15.jpg?type=w966",
+      "local": "images/013.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 14,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMjAy/MDAxNzAwNjIxMDc2NzQz.8D9x5u99-Srj1JJkG4h3YHfoNcohq4mbCkG0dvMNxlAg.3Lq7By08YtNfPHlFcUhM-lYCttOO2Aw4ptapseZlf0cg.JPEG.rywns1126/SE-8e2df057-9eed-43ef-a31e-5f9cf52c577f.jpg?type=w966",
+      "local": "images/014.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 15,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfOTgg/MDAxNzAwNjIxMTQ0MjQy.hIpl25p594DzXstmPYJuD0uUcByBcUsaV_LrrAoiWFgg.OAdA98pnQuEfg_GDAo92177CxxFvCoJ2yOKZKOIPvjcg.JPEG.rywns1126/KakaoTalk_20231120_122654584_19.jpg?type=w966",
+      "local": "images/015.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 16,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMjQg/MDAxNzAwNjIxNTEwNjE5.us5aM8hX2TqpP7SLQuWeqEmiXH0N1oZjdVrwJviHODAg.nbsED3rV4gpZqqvJDsrROs5PV7kXecgXoBNhirPF-Gog.JPEG.rywns1126/KakaoTalk_20231120_122654584_21.jpg?type=w966",
+      "local": "images/016.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 17,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNiAg/MDAxNzAwNjIxNTEwNjEx.MoZNm-ya8Cp1QKV89HpdeCN7yAHC8Mm_a6doU2Xqcdsg.oBxEF8AlXfU4Nwdn8zK1VVTPqM7EMEmJL985vKjdA0Ug.JPEG.rywns1126/KakaoTalk_20231120_122654584_24.jpg?type=w966",
+      "local": "images/017.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 18,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNCAg/MDAxNzAwNjIxNTgyOTU1.jlr10-vK1ZD0WYRH7r8rCQmkmze-kb14XJWduPlA9_4g.eIzxa_GjkFeZF0-I9Co9WIZ-S1sxSp1WU6BRnGmF5oQg.JPEG.rywns1126/KakaoTalk_20231120_122654584_26.jpg?type=w966",
+      "local": "images/018.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 19,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTE1/MDAxNzAwNjIxNTgyOTY5.qsphsXhimADNeuSUjOe_yGfhJWtaVlErkGkTYlbr-yAg.QC9qm8c13c9Kwh2ZdrR-KlRkFYbxsEC4MsbTdAqJPIMg.JPEG.rywns1126/KakaoTalk_20231120_122654584_27.jpg?type=w966",
+      "local": "images/019.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 20,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTU5/MDAxNzAwNjIyMDgxMTY4.J6Li59WXdOyHycVcP9Q0eGQLT58pj51-YPA_axJwxcsg.wkrmptALAo5RYBiXsAcjsZLE47__Vof43XmCZDVkTWUg.JPEG.rywns1126/KakaoTalk_20231120_122654584_28.jpg?type=w966",
+      "local": "images/020.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 21,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNjMg/MDAxNzAwNjIyMTI3MjQ2.ATmSOfkhpk6ARycNXP6I7H6mkPLtWJyW-XiaMrB78AUg.UDMNtTAsEbwUzvh2jwTBcTbsa9F1avnsEmbVKBNuUoQg.JPEG.rywns1126/KakaoTalk_20231120_122733067.jpg?type=w966",
+      "local": "images/021.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 22,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMjY0/MDAxNzAwNjIyMTMwNjc0.JYCzDFnTmZQl50-MtQOkWZiITRm7NXYLk-62bk-HuTYg.DAbIXxcFr3x35u0_saHsw67ssRM9FMDPb1M8OxcKAN8g.JPEG.rywns1126/KakaoTalk_20231120_122733067_02.jpg?type=w966",
+      "local": "images/022.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 23,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTQw/MDAxNzAwNjIyODA1NDY2.Gdr3aOZtLTl5N8ci1EVt4fQc7F1HhCzo9q1B3SqEYA0g._TruqV6Hzd0m0yse9w_Hm7LASU5uz6AM3wShin5nqusg.JPEG.rywns1126/SE-f9d6e37b-b527-4369-a31f-cb12930e2d23.jpg?type=w966",
+      "local": "images/023.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 24,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTIz/MDAxNzAwNjIyODQ5NjEw.mMhZhB-lsmDzZZF7433vBQPHFgXh8mQAOnQgfQXGiukg.b2YsBmmch567iesfOh-CGF1EwL3EpFNKJ6-j-s2B88kg.JPEG.rywns1126/KakaoTalk_20231120_122733067_05.jpg?type=w966",
+      "local": "images/024.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 1288
+    },
+    {
+      "index": 25,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMjA2/MDAxNzAwNjIyOTA4MjIx.exNxrXCPBCEyVaCx7keCsljcwhaStd1srL7OSU03VeEg.dFj0v5hJdUPXWMcSJtk16sf_8Od1c9xdtD_M1Tns9zog.JPEG.rywns1126/KakaoTalk_20231120_122733067_08.jpg?type=w966",
+      "local": "images/025.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 26,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMjY3/MDAxNzAwNjIyOTUxNjc4.0FHHAQCPO4OcHCtewIW38fdZNg5TiTnkC0bJS0Fb2b4g.xzbooIHpLclt-_QEDbdy63Jdn5CXmBzkKVx6LqtbyNEg.JPEG.rywns1126/KakaoTalk_20231120_122733067_14.jpg?type=w966",
+      "local": "images/026.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 27,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTM1/MDAxNzAwNjIyOTM0MjM4.v7lr_tbS8Q5VvEfDLfI1BQ-_KMn-fdOkgx8zdFSbDiMg.6fQzYt9nvTtQlZTBIDH6QL5hC7OjO_wTPsYQ_1Ball4g.JPEG.rywns1126/KakaoTalk_20231120_122733067_17.jpg?type=w966",
+      "local": "images/027.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 28,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNjcg/MDAxNzAwNjIzMDEzMDQw.b_pTqVpPhSquQ23G5osLZftExzVY479G85uKEPryX_Eg.TQcXliHQLNZKjvZJsxflzCqSWU5yl7GXYm4x5WUzcJsg.JPEG.rywns1126/KakaoTalk_20231120_122733067_19.jpg?type=w966",
+      "local": "images/028.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 29,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMjgy/MDAxNzAwNjIzMDU5MDg5.0KnMnjBuFPHQeMWufGPdSYeJ_rXleZu7u_Rak4zJhakg.rkCY1OXeiNumOgmPxkgPo_aBAHn8INTpjtFk185FHX0g.JPEG.rywns1126/KakaoTalk_20231120_122733067_21.jpg?type=w966",
+      "local": "images/029.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 30,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMzkg/MDAxNzAwNjIzMTI3NzA3.f8MjyZ0KKZKvOqkfJulK_nZYyT1q_bUeeEg31y6wN14g.nHpyESY2n9XxlkK-PcEbTTm6--dBxoWAuQFSCVtlK_Mg.JPEG.rywns1126/KakaoTalk_20231120_122733067_23.jpg?type=w966",
+      "local": "images/030.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 31,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTE0/MDAxNzAwNjIzMTI3NzI4.oJ1f0h7uG6nXj4NqVFdvAWQa7sYfYDGBUF51inTWGXQg.-UvoXZEdw6GlHwtrzEg-wzdybP7wNizWBTvpbWbFAbgg.JPEG.rywns1126/KakaoTalk_20231120_122733067_24.jpg?type=w966",
+      "local": "images/031.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 32,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTQ1/MDAxNzAwNjIzMTk0Njk3.p4gBTwWeaBnHsxq-O-Q2y_w9pendaUgB8griGTMnAP4g.cIwmP6_ciLA3cX2YqDGUM5FpiGesgYRWW71_2jY3rf4g.JPEG.rywns1126/KakaoTalk_20231120_122817058_11.jpg?type=w966",
+      "local": "images/032.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 33,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTQ2/MDAxNzAwNjIzMjU0MjI3.FEMLFXwe0wgZxEahGXYLjyhByz5y4k-kgcK9jBXsYYcg.MoEgazRU3iNkhXNFFIqlisd5PopcMor3ph41peotUywg.JPEG.rywns1126/KakaoTalk_20231120_122817058_16_%EB%B3%B5%EC%82%AC.jpg?type=w966",
+      "local": "images/033.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 34,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfNDMg/MDAxNzAwNjIzMjQ1ODE2.Je4TqQytAmvWMBzTHlFbD5rZh6N0z510nozDQKZDl5Mg.zPUiigm8K8d7Il3Ei4IOOfBLaG5QHVCFuPwSfyrHEo8g.JPEG.rywns1126/KakaoTalk_20231120_122817058_20.jpg?type=w966",
+      "local": "images/034.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 725
+    },
+    {
+      "index": 35,
+      "url": "https://postfiles.pstatic.net/MjAyMzExMjJfMTk5/MDAxNzAwNjIzMzg0ODk1.TJLCmJ0bQkPg52rvlLUmHMwPoV9tbCAFk565d2zi6Osg.ax5yLtKXdOLGJqf_3vwbXENVWjQs14aKPhmjRaQMc_og.JPEG.rywns1126/353535.jpg?type=w966",
+      "local": "images/035.jpg",
+      "alt": "",
+      "classes": "se-talktalk-custom-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 323
+    },
+    {
+      "index": 36,
+      "url": "https://blogfiles.pstatic.net/MjAyMzExMDNfMTk2/MDAxNjk4OTc2MzE4MjQ3.LtCtb7ibdOfWZyGrHHqbn-g08bL89d8H5-UG5NyfAawg.nGZrKcpM9kdCdztsa6IerJkWpEZAuDXL3m95vm2FLzwg.JPEG.rywns1126/RVBQWLN.jpg?type=w1",
+      "local": "images/036.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 936,
+      "height": 313
+    }
+  ],
+  "video_components": [],
+  "text_chars": 2067,
+  "nonempty_lines": 114,
+  "line_median": 19.0,
+  "download_status": "body_retrieved",
+  "human_review_status": "완료",
+  "sheets": [
+    "sheet_01.jpg"
+  ],
+  "downloaded_images": 36,
+  "failed_images": 0,
+  "text_read": true,
+  "sheets_read": [
+    "sheet_01.jpg"
+  ],
+  "review_scope": "전체 본문 및 게시 정지 이미지 연락판. 영상 재생·미세 마감 전수 확대·성능 검증 제외."
+}

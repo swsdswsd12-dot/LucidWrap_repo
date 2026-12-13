@@ -1,0 +1,580 @@
+{
+  "inventory_index": 95,
+  "logNo": "223593087336",
+  "title": "싼타페 하이브리드 6인승, 연비 미쳤네",
+  "url": "https://blog.naver.com/lucidwrap/223593087336",
+  "publication_date": "2024. 9. 23.",
+  "categoryNo": "23",
+  "status": "완료",
+  "excluded_case": null,
+  "construction_type": "차량정보",
+  "published_exact": "2024. 9. 23. 11:22",
+  "retrieved_at_kst": "2026-12-04T12:17:49.620608+09:00",
+  "parser": "smarteditor",
+  "blocks": [
+    {
+      "order": 1,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        1
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 2,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        2,
+        3
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 3,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "싼타페 하이브리드 6인승, 연비 미쳤네",
+        "",
+        "높은 유류비와 지속되는 경기 침체 속에서, 차량 유지비는 많은 사람들에게 큰 부담으로 다가오고 있습니다. 특히 자동차는 일상생활에서 필수적인 이동 수단이기 때문에, 많은 운전자들이 경제적이고 효율적인 차량을 찾고 계십니다.",
+        "",
+        "이러한 배경 속에서 신차, 중고차할 거 없이 HEV 모델의 수요가 급증하고 있습니다. 그중에서도, 싼타페 하이브리드는 넓은 실내 공간과 완벽한 풀체인지 디자인으로 주목받고 있습니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 3
+    },
+    {
+      "order": 4,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        4
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 5,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        5
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 6,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        6
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 7,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "확장된 외부 디자인 덕분에 실내 공간 역시 넉넉해졌으며, 그 활용성까지 뛰어납니다. 무엇보다 싼타페 하이브리드 연비 효율성이 높기 때문에 내연기관 차량보다 유지비 측면에서 확실히 경제적입니다.",
+        "",
+        "중형 SUV임에도 불구하고 15.5km/l의 뛰어난 연비를 자랑하는 이 모델은 연비와 성능의 완벽한 조화를 이뤄낸 모습입니다. 또한, 커진 외관과 강렬한 디자인 요소는 SUV만의 강인함을 한층 더 돋보이게 하구요."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 8,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        7
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 9,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        8
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 10,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "우리 시대의 하이테크 트렌드를 반영해 세련된 디자인과 기술적 디테일이 조화를 이루며, 미래지향적 이미지를 강조한 싼타페 하이브리드는 H자 형태의 전후 램프와 수평형 헤드램프로 독특한 인상을 줍니다. SUV의 매력을 극대화하는 루프랙과 히든 타입의 어시스트 핸들도 이 차량만의 특징입니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 11,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        9
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 12,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        10
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 13,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        11
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 14,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "차량의 실내는 문을 열자마자 한눈에 들어오는 하이테크 디자인 요소로 가득 차 있으며, 이는 탑승자의 감각을 만족시키는 차별화된 경험을 제공하고 있습니다. 파노라마 디스플레이와 터치형 조작 시스템은 직관적이고 미래적인 느낌을 주며, 공조 시스템도 최소한의 버튼으로 구성되어 디지털화된 조작감을 선사합니다.",
+        "",
+        "더불어 싼타페 하이브리드 6인승 모델은 패밀리카로서도 큰 인기를 끌고 있습니다. 가족들이 함께 타는 상황을 고려해 무선 충전 시스템을 두 대까지 지원하며, 살균 기능이 있는 멀티 트레이를 통해 위생적 관리까지 가능합니다.",
+        "",
+        "자동차는 더 이상 단순한 이동 수단이 아닌, 일상과 아웃도어 활동 모두를 지원하는 동반자로 자리 잡고 있습니다. 넓은 실내 공간과 다양한 활용성을 바탕으로, 싼타페 하이브리드는 일상적인 주행부터 여가 활동까지 모두를 아우르는 최적의 SUV로 거듭난 모습입니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 15,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        12
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 16,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        13
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 17,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "싼타페 하이브리드 6인승 모델은 2열에 독립형 시트를 배치하여 탑승자에게 보다 넓은 공간감을 제공합니다. 또한 3열 시트를 쉽게 폴딩할 수 있어, 필요에 따라 좌석을 확장하거나 적재 공간으로 활용할 수 있어 실용적이구요.",
+        "",
+        "실내의 편안함을 극대화하면서도, 와이드 테일게이트를 통해 트렁크의 개방감이 더욱 커져, 레저나 야외활동 시에도 편리함과 넉넉한 공간을 느낄 수 있습니다.",
+        "가족이 함께 타기에 충분한 공간과 편의성을 제공하기 위해 상품성 개선을 진행했고, 그로 인해 출고가는 다소 인상되었습니다."
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 18,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        14
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 19,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "2025년형 싼타페 하이브리드의 현재 가격은 다음과 같습니다.",
+        "",
+        "1.6 HEV 2WD",
+        "- 익스클루시브 : 3,888만 원",
+        "- 프레스티지 : 4,205만 원",
+        "- 프레스티지 플러스 : 4,347만 원",
+        "- 캘리그래피 : 4,739만 원",
+        "",
+        "위 가격은 세제혜택 후 판매 가격이며, 옵션을 제외한 기본 가격입니다.",
+        "",
+        "1.6 HEV AWD",
+        "- 익스클루시브 : 4,254만 원",
+        "- 프레스티지 : 4,571만 원",
+        "- 프레스티지 플러스 : 4,713만 원",
+        "- 캘리그래피 : 5,105만 원"
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 3
+    },
+    {
+      "order": 20,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        15
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 21,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "AWD 모델의 경우, 친환경차 세제 혜택이 적용되지 않고 2WD 모델 기본 사양의 복합 연비와 최대 1.9km/l나 차이가 나기 때문에 하이브리드 모델의 경제성을 우선으로 생각하신다면 반드시 고려하셔야 될 부분입니다.",
+        "",
+        "이렇게 오늘은 싼타페 하이브리드 차량에 대해 살펴보았는데요. 최근 하이브리드는 기본으로, 성능 좋은 차량들이 많이 출시되고 있는 가운데, 아직도 국산차 판매 순위에서 상위권을 차지하고 있는 싼타페가 새삼 대단해 보이네요 ㅎㅎ"
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ]
+      ],
+      "bold_count": 0
+    }
+  ],
+  "images": [
+    {
+      "index": 1,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMTA4/MDAxNzI2ODIwMjYxODM1.f90QY7VnoGsLii3Dq8N_DOYbc7dlpU55JfwN8ZCsPq0g.qjOg4JZfX9lptqFfqlQeRF7T8wBTVVgoQ1qIgzFSQfYg.JPEG/%EB%A3%A8%EC%8B%9C%EB%93%9C%EB%9E%A9.jpg?type=w966",
+      "local": "images/001.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 473
+    },
+    {
+      "index": 2,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfODYg/MDAxNzI2ODIwMjY4NDY4.nCEcDHtN-Z-PUVVpb48FkhyP4mabL3jPawpwVwlkHH0g.x4gPmVLEnDNfhq3Q6k5NTXTNyk8Jtfns2HEjKsB1cqgg.JPEG/20240920_171531.jpg?type=w466",
+      "local": "images/002.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 229
+    },
+    {
+      "index": 3,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfODIg/MDAxNzI2ODIwMjY4Mzcz.4dtMwQjUsmWROwgHUWmZ7w1Z1xboaZtMQi3lZTdm-v8g.f5v6mDC9cXVXgkhYPerG6qGgOkYOM2hgtynhufsixeIg.JPEG/20240920_171538.jpg?type=w466",
+      "local": "images/003.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 466,
+      "height": 228
+    },
+    {
+      "index": 4,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMTA2/MDAxNzI2ODIwMjg1ODE0.oVmm-Fuee3PtWemxCAkv86XfuKO7Nc9NWoVJP2wAloQg.FhJ11UGqReKJbIaljupuWibhhgmHd-lFiv7LG7f-qDog.JPEG/20240920_171625.jpg?type=w966",
+      "local": "images/004.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 476
+    },
+    {
+      "index": 5,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMTg3/MDAxNzI2ODIwMzQ5Nzg1.4kDB-4fmdiaFWyK06KBS1uXDYN5-g4gb4UQ3sAaNABEg.6Gx2AulrNS6K5kaw56_LvHrv1_SVk5B3VEzJ6tb-I6Eg.JPEG/20240920_171710.jpg?type=w966",
+      "local": "images/005.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 479
+    },
+    {
+      "index": 6,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfNjUg/MDAxNzI2ODIwMjk1ODc2.QFu1ieW61Xf5h_Sir4uOTtewUVwcGd1t4IQpIIr6URog.Jyy3ovh0FwRHeRHEza3QtOabNFog0GUIc_nKltxT9pkg.JPEG/20240920_171634.jpg?type=w966",
+      "local": "images/006.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 471
+    },
+    {
+      "index": 7,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfOTUg/MDAxNzI2ODIwMjg2MDc3.VbObfh6mRRAdGE0s6PwILooKZ3ecmP8KqjlwdN7GGvAg.fJrSM_kGxPsNmyET91-rqgIPBwLd5PpDvyJFzl9zRYEg.JPEG/20240920_171718.jpg?type=w966",
+      "local": "images/007.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 431
+    },
+    {
+      "index": 8,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMTI1/MDAxNzI2ODIwMzEwNTM4.UuNDnJxiEsX8WP8yuXNdp-Hzbwh17jvyMheS0099iUYg.setmztNQtBXPfzVUig7Cerap55bxOZpkommaP9bhQDQg.JPEG/20240920_171640.jpg?type=w966",
+      "local": "images/008.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 482
+    },
+    {
+      "index": 9,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMjk2/MDAxNzI2ODIwMzI2MzUw.ci8HHOBuEv-cSnaTZaJqlb79KFSlm_ZOA78lkhITq1Qg.tycxO2cV8BsZ7QNb6ePz4s5Ak879jvoq9s47qLAYvCwg.JPEG/20240920_171649.jpg?type=w966",
+      "local": "images/009.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 365
+    },
+    {
+      "index": 10,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMjY1/MDAxNzI2ODIwMzI2NDI3._IhjWruOTo9GzWULIWmeAAXc-YNmvJFwp3C4U5kaFz4g.3wPcp_P5yVqic-XN-E1NoqC2mHIRhXV-SK41Wov6Q2Ug.JPEG/20240920_171655.jpg?type=w966",
+      "local": "images/010.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 364
+    },
+    {
+      "index": 11,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMTQ2/MDAxNzI2ODIwMzI2Mzg0.pkqeupwSkixR6H_siJS8u3SderNgar2Mp7CZWUgGAuEg.jn9WAePL5d1SYNteYE_WQ0F2axpGezbuNopFdTFg2rsg.JPEG/20240920_171702.jpg?type=w966",
+      "local": "images/011.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 428
+    },
+    {
+      "index": 12,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMjMy/MDAxNzI2ODIwMzM5MzYy.PwAfvZ_yaz1pTz7BaVi18uisUpDxmhypg6RTFSasdqgg.Ra_FGLQcjpPpeeaXPh2qm0Ixod_wkK4iNzz1ZwpHbvMg.JPEG/20240920_171549.jpg?type=w966",
+      "local": "images/012.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 476
+    },
+    {
+      "index": 13,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMjYw/MDAxNzI2ODIwMzM5NDMx.qOl6n8Uk9T9WVN72JcRq6qUNVhP0EV1Lu4uKWMp48lsg.oIC4pWIS0yhxKXJLrrA-o3iY-fXtMdZ19-DUezKgm64g.JPEG/20240920_171501.jpg?type=w966",
+      "local": "images/013.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 481
+    },
+    {
+      "index": 14,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMjAy/MDAxNzI2ODIwMzQ5ODQ0.Yr4uzBt_gLf9NZ_BiY3k4nwyrmSg70Dbv2Egj-xVF1kg.MKS-wsLGPcR49YhrkdCSmpRHRGTMtcsGVXh0W9IBUhwg.JPEG/20240920_171508.jpg?type=w966",
+      "local": "images/014.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 476
+    },
+    {
+      "index": 15,
+      "url": "https://postfiles.pstatic.net/MjAyNDA5MjBfMjk0/MDAxNzI2ODIwMzQ5Nzg1.l5jy0peN4Zv8fPAxo_HsWIiVJCLbvBayrY1a8am8VrUg.Wl3jFaBJtUpBtEKUqjX7iukrXXxVIAjBy8PubwwXfssg.JPEG/20240920_171515.jpg?type=w966",
+      "local": "images/015.jpg",
+      "alt": "",
+      "classes": "se-image-resource",
+      "status": "downloaded",
+      "width": 966,
+      "height": 479
+    }
+  ],
+  "video_components": [],
+  "text_chars": 1840,
+  "nonempty_lines": 26,
+  "line_median": 53.5,
+  "download_status": "body_retrieved",
+  "human_review_status": "완료",
+  "sheets": [
+    "sheet_01.jpg"
+  ],
+  "downloaded_images": 15,
+  "failed_images": 0,
+  "text_read": true,
+  "sheets_read": [
+    "sheet_01.jpg"
+  ],
+  "review_scope": "전체 본문 및 게시 정지 이미지 연락판. 영상 재생·미세 마감 전수 확대·성능 검증 제외."
+}

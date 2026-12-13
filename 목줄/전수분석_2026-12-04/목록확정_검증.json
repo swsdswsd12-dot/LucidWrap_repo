@@ -1,0 +1,113 @@
+{
+  "snapshot_started_kst": "2026-12-04T12:13:31+09:00",
+  "full_list_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "boundary_page": 8,
+  "boundary_behavior": "마지막 페이지 7의 20건을 반복 반환하므로 중복 제거",
+  "raw_rows_with_boundary_page": 220,
+  "unique_posts": 200,
+  "category_unique_posts": 200,
+  "missing_in_categories": [],
+  "extra_in_categories": [],
+  "empty_category_14": "category_14_page.html: 아직 작성된 글이 없습니다.",
+  "excluded": [
+    {
+      "inventory_index": 5,
+      "logNo": "224472899684",
+      "title": "성남 랩핑, BMW X4 무광 블랙 포스를 더하다",
+      "url": "https://blog.naver.com/lucidwrap/224472899684",
+      "publication_date": "2026. 11. 11.",
+      "categoryNo": "18",
+      "status": "기존 사례 제외",
+      "excluded_case": 3,
+      "construction_type": "본문 확인 후 분류"
+    },
+    {
+      "inventory_index": 10,
+      "logNo": "224414630957",
+      "title": "벤츠 CLE 200 출고 직후 전체 PPF 시공 실내까지 완벽하게 마무리",
+      "url": "https://blog.naver.com/lucidwrap/224414630957",
+      "publication_date": "2026. 9. 17.",
+      "categoryNo": "20",
+      "status": "기존 사례 제외",
+      "excluded_case": 2,
+      "construction_type": "본문 확인 후 분류"
+    },
+    {
+      "inventory_index": 15,
+      "logNo": "224355743998",
+      "title": "BMW i4 출고 직후 랩핑 메탈 카본 그레이가 찰떡이네",
+      "url": "https://blog.naver.com/lucidwrap/224355743998",
+      "publication_date": "2026. 7. 23.",
+      "categoryNo": "18",
+      "status": "기존 사례 제외",
+      "excluded_case": 1,
+      "construction_type": "본문 확인 후 분류"
+    },
+    {
+      "inventory_index": 16,
+      "logNo": "224351196218",
+      "title": "레인지로버 스포츠 P400 출고 직후 전체 PPF 작업 완료",
+      "url": "https://blog.naver.com/lucidwrap/224351196218",
+      "publication_date": "2026. 7. 19.",
+      "categoryNo": "20",
+      "status": "기존 사례 제외",
+      "excluded_case": 4,
+      "construction_type": "본문 확인 후 분류"
+    }
+  ],
+  "category_counts": [
+    {
+      "categoryNo": "13",
+      "name": "루시드랩 소개",
+      "count": 3
+    },
+    {
+      "categoryNo": "14",
+      "name": "공지사항",
+      "count": 0
+    },
+    {
+      "categoryNo": "15",
+      "name": "차량관리",
+      "count": 2
+    },
+    {
+      "categoryNo": "16",
+      "name": "오시는 길",
+      "count": 1
+    },
+    {
+      "categoryNo": "18",
+      "name": "전체랩핑",
+      "count": 45
+    },
+    {
+      "categoryNo": "19",
+      "name": "부분랩핑",
+      "count": 17
+    },
+    {
+      "categoryNo": "20",
+      "name": "PPF시공",
+      "count": 68
+    },
+    {
+      "categoryNo": "21",
+      "name": "실내 PPF / 윈드 쉴드",
+      "count": 25
+    },
+    {
+      "categoryNo": "23",
+      "name": "차량 정보",
+      "count": 39
+    }
+  ]
+}

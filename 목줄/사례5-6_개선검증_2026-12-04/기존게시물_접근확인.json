@@ -1,0 +1,20 @@
+[
+  {
+    "case": 5,
+    "url": "https://blog.naver.com/PostView.naver?blogId=lucidwrap&logNo=224400937809&redirect=Dlog&widgetTypeCall=true&noTrackingCode=true&directAccess=false",
+    "fetched_kst": "2026-12-04T16:23:10.500132+09:00",
+    "status": "public full body fetched",
+    "text_equal_to_archive": false,
+    "image_elements_archive": 19,
+    "text_equal_after_whitespace_normalization": true
+  },
+  {
+    "case": 6,
+    "url": "https://blog.naver.com/PostView.naver?blogId=lucidwrap&logNo=224262419408&redirect=Dlog&widgetTypeCall=true&noTrackingCode=true&directAccess=false",
+    "fetched_kst": "2026-12-04T16:23:10.816775+09:00",
+    "status": "public full body fetched",
+    "text_equal_to_archive": true,
+    "image_elements_archive": 75,
+    "text_equal_after_whitespace_normalization": true
+  }
+]

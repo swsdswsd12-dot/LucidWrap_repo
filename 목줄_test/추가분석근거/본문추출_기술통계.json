@@ -1,0 +1,33 @@
+{
+  "note": "본문 구조 추출 측정이며 의미·사진 분석 완료를 뜻하지 않음. 게시 이미지에는 반복 배너·스티커 등이 포함됨. 글별 중앙값의 중앙값은 전체 줄을 합친 중앙값과 다름.",
+  "yearly": {
+    "2023": {
+      "posts": 66,
+      "text_chars_median": 2259.0,
+      "nonempty_line_length_median_of_post_medians": 21.0,
+      "images_median": 35.5,
+      "images_total": 2455
+    },
+    "2024": {
+      "posts": 56,
+      "text_chars_median": 2047.5,
+      "nonempty_line_length_median_of_post_medians": 18.0,
+      "images_median": 41.5,
+      "images_total": 2253
+    },
+    "2025": {
+      "posts": 37,
+      "text_chars_median": 2171,
+      "nonempty_line_length_median_of_post_medians": 17,
+      "images_median": 50,
+      "images_total": 1689
+    },
+    "2026": {
+      "posts": 37,
+      "text_chars_median": 2021,
+      "nonempty_line_length_median_of_post_medians": 18.0,
+      "images_median": 47,
+      "images_total": 1449
+    }
+  }
+}

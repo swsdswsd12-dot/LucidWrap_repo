@@ -1,0 +1,48 @@
+{
+  "case": 6,
+  "source_body_sha256": "a41d4dea2528bf51a596a38de9fdd83e7ff824dfa5658fecab4cdf993c420e84",
+  "policy": "기존 문장을 삭제·추가·수정하지 않고 사진 표지 이동/추가와 문장 경계의 빈 줄만 조정",
+  "original_placements": 25,
+  "new_placements": 34,
+  "unique_images": 33,
+  "new_original_indices": [
+    127,
+    18,
+    60,
+    82,
+    71,
+    119,
+    144,
+    138,
+    129
+  ],
+  "all_original_placements_preserved_in_order": true,
+  "prose_preserved_ignoring_whitespace_and_photo_markers": true,
+  "wording_changes": [],
+  "comparison_pair": {
+    "indices": [
+      19,
+      133
+    ],
+    "caption": "왼쪽: 외장 무광 PPF 시공 전 / 오른쪽: 시공 후",
+    "kept_adjacent": true
+  },
+  "reviewed_contact_sheets": "원본연락판 01~08; 전체 169장 축소본을 실제 확인",
+  "reviewed_individual_enlargements": [
+    127,
+    18,
+    60,
+    82,
+    71,
+    119,
+    144,
+    138,
+    129,
+    59
+  ],
+  "rejected_enlarged_candidate": {
+    "original_index": 59,
+    "reason": "58과 비슷한 경계 작업 정보이며 방향이 돌아간 구도여서 추가 필요가 낮음"
+  },
+  "not_claimed": "169장 전부를 원본 100%로 개별 확대 검토한 것은 아님. 새 선택9장은 긴변1400px로 각각 확인. 과거 게시물이나 신규 채팅 테스트는 이번 하위 작업에서 수행하지 않음."
+}

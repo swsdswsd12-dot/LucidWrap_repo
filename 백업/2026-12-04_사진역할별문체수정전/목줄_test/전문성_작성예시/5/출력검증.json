@@ -1,0 +1,70 @@
+{
+  "case": 5,
+  "pages": 7,
+  "photo_count": 11,
+  "rendered_photo_order": [
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-31_025.jpeg",
+      "page": 1
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-15_020.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-20-09_005.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-31_006.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-41_008.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-50_010.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-25-51_011.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-10_018.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-09_017.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-24_023.jpeg",
+      "page": 6
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-26-17_021.jpeg",
+      "page": 7
+    }
+  ],
+  "body_text_equal_after_layout_normalization": true,
+  "links_preserved": true,
+  "images_match_source_bytes": true,
+  "pdf_file": "5_벤츠S580_PPF재시공_사진배치보완.pdf",
+  "pdf_sha256": "0f28a57227d48792403574a802a5da3764e31e1a16725accca000f29557ed1b3",
+  "visual_review": "passed: 전체 페이지 실제 렌더 확인. 마지막 조정은 변경 전 PNG와 해시 대조하여 동일 페이지를 확인하고, 변경 페이지를 다시 열어 한글·사진·문단·여백·문의 표시 확인.",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "final_render_changed_pages": [
+    6
+  ],
+  "other_rendered_pages_identical_to_previously_reviewed": true
+}

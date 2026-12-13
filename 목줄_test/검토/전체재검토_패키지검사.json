@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "counts": {
+    "references_checked": 20691,
+    "files": 2357,
+    "bytes": 564157012,
+    "text_files": 1284,
+    "published_images": 297,
+    "historical_photo_records": 779,
+    "included_originals": 34,
+    "additional_posts": 196,
+    "additional_image_elements": 7846,
+    "additional_sheets": 323,
+    "rereview_posts": 200,
+    "rereview_image_elements": 8147,
+    "rereview_sheets": 333,
+    "rereview_unplayed_video_posts": 49,
+    "improved_examples": 2,
+    "improved_example_photos": 37,
+    "improved_unique_example_photos": 36,
+    "technical_source_urls": 49,
+    "primary_source_urls": 47,
+    "manifest_pending": 1
+  },
+  "errors": [],
+  "date": "2026-12-06",
+  "actual_new_chat_test": false
+}

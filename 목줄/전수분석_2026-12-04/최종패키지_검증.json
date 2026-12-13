@@ -1,0 +1,30 @@
+{
+  "date_kst": "2026-12-04",
+  "actual_new_user_chat_test": false,
+  "isolated_folder_check": true,
+  "package_check": {
+    "ok": true,
+    "counts": {
+      "references_checked": 11023,
+      "files": 1344,
+      "bytes": 271028845,
+      "text_files": 648,
+      "published_images": 297,
+      "historical_photo_records": 779,
+      "included_originals": 34,
+      "additional_posts": 196,
+      "additional_image_elements": 7846,
+      "additional_sheets": 323
+    },
+    "errors": []
+  },
+  "zip_crc_ok": true,
+  "zip_paths_safe": true,
+  "zip_matches_folder_all_files": true,
+  "zip_entries": 1344,
+  "zip_bytes": 257530031,
+  "zip_sha256": "ed3ce8a9639eb46adb725779d697e196b069fd92feba77fa6ad856098db1abca",
+  "original_1_to_4_files": 783,
+  "original_1_to_4_unchanged": true,
+  "backups_crc_ok": true
+}

@@ -1,0 +1,170 @@
+{
+  "case": 6,
+  "pages": 17,
+  "photo_count": 34,
+  "unique_photo_count": 33,
+  "rendered_photo_order": [
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-35_006.jpeg",
+      "page": 1
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-32_002.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-33-33_007.jpeg",
+      "page": 2
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-33-34_008.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-33-32_006.jpeg",
+      "page": 3
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-31-57_001.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-32-02_005.jpeg",
+      "page": 4
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-00_004.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-03_006.jpeg",
+      "page": 5
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-04_007.jpeg",
+      "page": 6
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-08_009.jpeg",
+      "page": 6
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-10_011.jpeg",
+      "page": 7
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-11_013.jpeg",
+      "page": 7
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-13_016.jpeg",
+      "page": 8
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-11_003.jpeg",
+      "page": 8
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-19_022.jpeg",
+      "page": 9
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-22_025.jpeg",
+      "page": 9
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-36-25_028.jpeg",
+      "page": 10
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-20_012.jpeg",
+      "page": 10
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-26_019.jpeg",
+      "page": 11
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-31_025.jpeg",
+      "page": 11
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-37-32_026.jpeg",
+      "page": 12
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-38-35_011.jpeg",
+      "page": 12
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-38-38_012.jpeg",
+      "page": 13
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-46_022.jpeg",
+      "page": 13
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-51_030.jpeg",
+      "page": 13
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-40-51_008.jpeg",
+      "page": 14
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-41_015.jpeg",
+      "page": 14
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-38_010.jpeg",
+      "page": 15
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-33-33_007.jpeg",
+      "page": 15
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-36_008.jpeg",
+      "page": 15
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-44_019.jpeg",
+      "page": 16
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-40_013.jpeg",
+      "page": 16
+    },
+    {
+      "filename": "KakaoTalk_Image_2026-12-04-12-39-33_004.jpeg",
+      "page": 17
+    }
+  ],
+  "body_text_equal_after_layout_normalization": true,
+  "links_preserved": true,
+  "images_match_source_bytes": true,
+  "pdf_file": "6_BYD씨라이언7_무광PPF_문단사진보완.pdf",
+  "pdf_sha256": "0f4f989859b23f0844d33662e2cc64372b287ad7a73cf4efb2eaae31789b3b97",
+  "visual_review": "passed: 최종 PDF 전17쪽을1400px 렌더로 개별 확인. 한글·사진 비율·문단 대응·순서·배치 정상. 15쪽 전후 사진쌍과 캡션 함께 유지.",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "visual_review_date": "2026-12-06"
+}

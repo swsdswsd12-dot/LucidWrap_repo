@@ -1,0 +1,2861 @@
+[
+  {
+    "logNo": "223283662727",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223283662727/sheet_01.jpg"
+    ],
+    "photo_count": 28,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "일반 검색어 자동차 PPF필름+시공가격+생활보호 5종 작업기. 차종은 제목에 없음.",
+    "opening": "교봉 인사 뒤 G80 생활보호를 소개하고 큰 작업만 소개해 오다 작은 작업도 짚는다는 연재 맥락.",
+    "voice_terms": "생보 약칭을 먼저 풀어 설명하며 택시 도어컵을 떠올리게 하는 일상 비유, ㅎㅎ·체크 이모지 사용.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 113개, 행길이 중앙값 19자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "취약 부위 설명을 필러→컵→엣지→라이트→주유구→트렁크→미러 순으로 펼친 뒤 시공 및 마감 부위를 재순회한다. 5종에 미러·필러 추가여서 실제 7종임을 본문에서 보충.",
+    "photo_observations": "첫 사진은 매장 안 G80 전측면, 지도 뒤 동일 구도를 다시 소개. 4~11번은 부위 위치를 하나씩 확인하고 12~26번은 컵·라이트·주유구·트렁크·미러·엣지·필러 공정/결과로 재순회한다. 손가락과 문을 연 구도가 작은 시공 범위를 지목한다. 큰 완료 전경을 반복하기보다 부위 2~3장 뒤 설명이 중심이며 마지막은 문의 배너 두 장. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "생보도 전체 시공처럼 꼼꼼하다는 약속과 저가 업체 비교로 마침.",
+    "claim_cautions": "완벽·저가 업체 품질 비하와 손상 방지 효과는 재사용 금지. 생활보호 5종의 부위 구성은 이 사례 고유이고 표준으로 고정하지 않음.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "자동차 PPF필름 시공가격, 생활보호 PPF 5종 작업기",
+    "url": "https://blog.naver.com/lucidwrap/223283662727",
+    "publication_date": "2023. 12. 5.",
+    "categoryNo": "20",
+    "inventory_index": 136,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 170,
+      "other_aligned_paragraph_elements": 2,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223282564255",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223282564255/sheet_01.jpg",
+      "게시물/223282564255/sheet_02.jpg"
+    ],
+    "photo_count": 45,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "모델X+본넷 범퍼 미러 도어+기스 완벽 방어로 범위와 보호효과를 제목에 열거.",
+    "opening": "문콕 경험·온라인 탐색·파란 도장 관리 고민이라는 과거 차주 동기를 전면에 배치.",
+    "voice_terms": "매우 매우, 별 다섯, 저 교봉, 러프한·포지셔닝·스퀴징 등 현장어와 친근한 존대가 혼재.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 122개, 행길이 중앙값 18.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "전처리→범퍼→도어→미러→본넷→휀다→라이트→완료 마감 순. 작업 순서가 일정한 차량 부위 순서가 아니라 실제 자료 설명을 따른다. CORE 제품 설명은 결과 구간에 늦게 등장.",
+    "photo_observations": "파란 모델X 전측면 대표→지도→앞/뒤 전경. 세정 손동작 근접, 범퍼 필름과 도어의 젖은 표면, 미러/본넷/휀다/램프 순으로 공정이 이어진다. 29번부터 전경·측면·라이트·카본미러·도어 가까운 각도와 낮은 전측면을 왕복한다. 투명필름 작업은 주름/여유분·물기·마스킹으로 확인하고 완료는 반사광과 부위 비교로 보여준다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 1개를 확인했다(9/10). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "공정 A~Z 공개, 필름 소모 감수, 정직한 시공·사후관리로 질문 유도.",
+    "claim_cautions": "안쪽 마감 최소 2배 수명, 최진보 TPU, 완벽 기스 방어, 무보정 주장은 확인된 새 근거 없이는 재사용 불가. 고객 경험과 제품 CORE도 이 글 한정.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "테슬라 모델X 본넷 범퍼, 사이드미러, 도어 PPF로 기스 완벽 방어",
+    "url": "https://blog.naver.com/lucidwrap/223282564255",
+    "publication_date": "2023. 12. 4.",
+    "categoryNo": "20",
+    "inventory_index": 137,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          9,
+          10
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 195,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 1,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223278289047",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223278289047/sheet_01.jpg"
+    ],
+    "photo_count": 26,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "E클래스 튜닝+루프스킨 가격+E63 변신의 결과형 제목.",
+    "opening": "중고 E300을 AMG 룩으로 바꾸는 단골의 의뢰를 범위 목록과 함께 소개.",
+    "voice_terms": "업어오신·가성비 끝판왕·화룡점정 같은 구어와 기술어, 질문 환영·ㅎㅎ로 마무리.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 91개, 행길이 중앙값 19자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "루프 몰딩 탈거·클레잉·루프 안착/마감→미러 카본→카나드/레터링→재조립→완성 평가. 화살표를 전후 설명에 사용.",
+    "photo_observations": "첫 전측면 전경 이후 루프를 위에서 본 흰 상태→몰딩 제거→손으로 클리닝→검정필름 부착→완성 루프가 이어진다. 11/12 비슷한 상부각도 전후를 나란히 읽게 하고 미러는 분리부품 원색/부착/완성 3단계. 카나드17/18도 비슷한 범퍼 각도로 변화 비교. 끝은 위쪽 루프 각도와 전측면을 섞어 투톤 인상을 정리한다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "대표 1인 경험과 정비 지식, 10만원 저가 시공 비교를 거쳐 질문 환영.",
+    "claim_cautions": "E63 변신은 외관 룩이며 성능 개조로 표현하면 안 됨. 추가 파츠 작업을 랩핑의 효과로 일반화 금지. 가격 비교와 영구 품질 암시는 제거.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벤츠 E클래스 튜닝, 자동차 루프스킨 가격 따져보고 E63 AMG로 변신",
+    "url": "https://blog.naver.com/lucidwrap/223278289047",
+    "publication_date": "2023. 11. 29.",
+    "categoryNo": "19",
+    "inventory_index": 138,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 141,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223277916098",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223277916098/sheet_01.jpg",
+      "게시물/223277916098/sheet_02.jpg"
+    ],
+    "photo_count": 70,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "송파+자동차 랩핑 가격/전체랩핑 가격을 반복한 상담 유도형 제목.",
+    "opening": "A6 은색의 분위기 변경 희망과 3M 사틴블랙 추천을 소개.",
+    "voice_terms": "노크·맛집·교봉·극상·ㅎㅎ 등 친근함과 최상급 홍보가 강하다. 한 판 시공은 본넷 두 장을 덧대는 예시로 설명.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 164개, 행길이 중앙값 17.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "세척/클레잉/탈거→본넷·휀다·트렁크·도어·측면·범퍼→손상 부위 샌딩→크롬딜리트·루프·헤드라이트 보호→완성 근접.",
+    "photo_observations": "사틴 완성 전측면을 대표로 먼저 보여주고 3/4에 원색/변경색 전측면 비교. 클리닝 손동작→탈거램프→본넷/트렁크/도어/측면/범퍼의 필름과 마스킹이 길게 이어진다. 36~40은 범퍼 손상·손/공구·부분마감을 가깝게 묶은 문제해결 구간. 50부터 전경에 모서리 원표시·미러·삼각창·루프·안테나·후면근접을 끼워 색상과 마감을 함께 보여준다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 1개를 확인했다(63/64). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "도장 색이 보이지 않는 마감·1인 총괄을 반복 강조하며 송파 검색어와 상담으로 종료.",
+    "claim_cautions": "전체 랩핑 본문에 라이트 보호필름이 포함되어 앞으로 서비스 분리 필요. 샌딩, 차주 고지, 중국산/저가 비하, 대기 고객 주장은 새 사실로 이전 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "송파 자동차 랩핑 가격, 전체랩핑 가격 따지기전에",
+    "url": "https://blog.naver.com/lucidwrap/223277916098",
+    "publication_date": "2023. 11. 29.",
+    "categoryNo": "18",
+    "inventory_index": 139,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          63,
+          64
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 262,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 1,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223272603239",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223272603239/sheet_01.jpg"
+    ],
+    "photo_count": 36,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "자동차 꾸미기+데칼 부분랩핑+앳지있는 결과의 일반 검색형.",
+    "opening": "김포에서 캐리어 입고한 LF소나타 단골이라는 사연 후 곧바로 Before-After를 선공개.",
+    "voice_terms": "세상 하나뿐·커스터마이징·A~Z, ㅎㅎ·이모지와 손님을 차주분으로 높이는 말투.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 114개, 행길이 중앙값 19.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "사선 투톤 완성 선공개→기존 빨강/앞부분 유지 계획→탈거→후면·번호판 탈지→측면 한 장→사선 표시와 세 줄 간격→완성.",
+    "photo_observations": "붉은 전측면 대표 후 지도, 4/5번 측면의 붉은 원형과 검정후반/사선3줄 완성 비교를 선공개한다. 실제 공정은 뒤램프/스포일러 탈거→후면필름→번호판 자리 근접→측면/사선 마스킹. 27 이후 측면과 뒤쪽 사각 구도를 반복해 사선 위치 및 전체 투톤 효과를 보여준다. 닮은 측면들도 선의 간격과 다른 방향을 설명하는 역할. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "디자인 사전 계산과 정비·재조립 경험을 내세우며 말미 랩핑·PPF·데칼 전반 홍보.",
+    "claim_cautions": "기존 단골 방문 거리·만족은 과거 사연. 끝부분 타 시공 홍보는 미래 원고에서 금지. 한 판 무조건 한 장 원칙과 단차 보장은 새 작업 근거 필요.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "자동차 꾸미기, 자동차 데칼 부분랩핑으로 앳지있게",
+    "url": "https://blog.naver.com/lucidwrap/223272603239",
+    "publication_date": "2023. 11. 23.",
+    "categoryNo": "19",
+    "inventory_index": 140,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 172,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223270032342",
+    "classification": "전체랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223270032342/sheet_01.jpg",
+      "게시물/223270032342/sheet_02.jpg"
+    ],
+    "photo_count": 66,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "잠실+랩핑 제거+랩핑 뜻+재시공으로 검색 표현과 작업형태를 결합.",
+    "opening": "카마로 사고 수리 후 기존 사틴 고스트펄의 색차 때문에 유광으로 바꾸었다는 인과를 길게 설명.",
+    "voice_terms": "교봉 대표 1인, 강추·감성 한스푼·끝내준다의 추천어와 작업 중계 존댓말.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 186개, 행길이 중앙값 18.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "렌더링 안내→기존 상태/탈거→제거→접착 잔사·마스킹→본넷·측면→다음날 후면/범퍼 탈거→전면→빛 각도별 결과. 범퍼·테일램프의 탈거 의존 순서를 실제 사례로 풀어쓴다.",
+    "photo_observations": "흰 전측면 완성 대표. 3/4번 기존 부분수리 상태 다음 5~8번은 야경 배경의 렌더링이며 현장사진과 구분되어 본문 3D 설명에 대응한다. 제거 중 흰/검정이 섞인 장면→본넷·측면→범퍼/램프 분해→필름→재조립이 길다. 완료54~64는 전후측 다양한 거리, 일부 빛방향 차이를 보여줘 펄 결과를 설명한다. 렌더링을 실제전후로 쓰면 안 된다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "3D 컬러 미리보기, 부품 구조 이해, 필름 절약보다 품질 강조, 편한 질문 요청.",
+    "claim_cautions": "사고·1년6개월·고객 후회 발언·렌더링 제공은 새 작업에 이전 금지. 사틴을 무광으로 괄호 표기한 부분은 정확한 제품 표기로 정리 필요.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "잠실 자동차 랩핑 제거 후, 랩핑 뜻에 맞게 재시공",
+    "url": "https://blog.naver.com/lucidwrap/223270032342",
+    "publication_date": "2023. 11. 20.",
+    "categoryNo": "18",
+    "inventory_index": 141,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 298,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 95,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223270029778",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223270029778/sheet_01.jpg"
+    ],
+    "photo_count": 7,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "투싼 별칭 페리와 정식 페이스리프트를 함께 쓰고 출시일·가격·실내를 나열.",
+    "opening": "인사 없이 NX4의 예상·스파이샷·경쟁차 소식으로 시작.",
+    "voice_terms": "예상됩니다·보입니다·기대됩니다가 반복되는 길고 객관화된 서술. 시공글의 교봉 화자와 이모지가 없다.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 11개, 행길이 중앙값 201자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "출시 전망→전면/측면/후면 디자인→파워트레인 전망→실내→가격 인상 예상.",
+    "photo_observations": "현장 시공사진은 없고 위장막 차량, 전면 예상도, 비교 렌더링과 실내 디자인 이미지 총7개. 첫 컷은 위장막 정면이다. 중간 같은 전면 예상도가 재등장하며 디자인 비교 목적이고 후반 실내/색상 두 차 비교가 나온다. 사진에 출처/영상자막이 포함되어 차량뉴스 시각자료임을 드러낸다. 원본 후보선택의 사정은 확인할 수 없다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "매장 시공 CTA가 없는 정보 글.",
+    "claim_cautions": "2023년 당시 예상 출시·가격·디젤 단종 등 추측은 현재 정보가 아님. 실제 제조사 근거 없이 기술 사실에 쓰지 않는다.",
+    "era_relation": "같은 2023년에도 시공글과 현저히 다른 장문 정보체. 시기 변화만으로 필자 교체라 단정할 수 없으며 2026 시공 말투 재현의 중심 표본에서 제외.",
+    "title": "투싼 페리(신형 투싼 페이스리프트) 소식 이제 나온다, 출시일 및 가격 실내 정보까지",
+    "url": "https://blog.naver.com/lucidwrap/223270029778",
+    "publication_date": "2023. 11. 20.",
+    "categoryNo": "23",
+    "inventory_index": 142,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 0,
+      "other_aligned_paragraph_elements": 14,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223262665049",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223262665049/sheet_01.jpg"
+    ],
+    "photo_count": 30,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "하남+랩핑 루프스킨 제거 재시공+비용 의문형.",
+    "opening": "디스커버리 낡은 필름이 비치는 상태를 곧바로 문제로 제시해 제거 필요성과 비용 변수 연결.",
+    "voice_terms": "삭을대로·1센치마다 뚝뚝·잘 하는집 같은 현장 구어, 정의 설명 뒤 ☝🏻·ㅎㅎ.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 109개, 행길이 중앙값 17자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "기존 열화→랙/안테나 탈거→필름·본드·오염 제거→전처리 완료→마스킹→몰딩 상부·후면 루프→미러 전후→전경·썬루프 마감.",
+    "photo_observations": "매장 간판 앞 야간 전측면이 대표이며 본문은 바로 루프 열화 근접부터 시작한다. 몰딩/안테나 제거→필름벗김·잔사·닦는손→흰 루프 노출→마스킹/검정필름→미러→완료 루프 순서. 같은 높은 루프각도 반복이 상태변화 설명에 유효하다. 끝은 전측면과 앞뒤 위에서 본 지붕으로 유리와의 연속성을 보여준다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "한 판 한 장·안쪽 마감·추가 시공 제안으로 품질 설명, 합리적 가격과 사후관리 CTA.",
+    "claim_cautions": "보편 3년 주기, 필름 열화 원인, 고객 흡족 반응, 하남 평판은 검증 없이 미래 원고에 고정 금지. 제목 비용에 확정 금액은 없다.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "하남 자동차 랩핑 루프스킨 제거 후 재시공 비용은?",
+    "url": "https://blog.naver.com/lucidwrap/223262665049",
+    "publication_date": "2023. 11. 12.",
+    "categoryNo": "19",
+    "inventory_index": 143,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 166,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223260418046",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223260418046/sheet_01.jpg",
+      "게시물/223260418046/sheet_02.jpg",
+      "게시물/223260418046/sheet_03.jpg"
+    ],
+    "photo_count": 86,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "RS7·돌빵 예방법·송파 전체 PPF 가격을 합친 질문형 검색 제목.",
+    "opening": "신차 출고 전 예약 고객의 직접 인용으로 신뢰를 세우고 고성능차의 스크래치 고민을 독자 질문으로 확장.",
+    "voice_terms": "자자·거두절미·집중해서 봐주세요·이니까요ㅎㅎ, 차주님 직접 호명. 안쪽 마감과 한판 시공을 비전문가에게 풀어 설명.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 160개, 행길이 중앙값 21.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "탈거 최소화→본넷·앞범퍼·도어·미러·스포일러·트렁크·루프→작은 파츠→전후 비교→완성 부위 재순회. 필름 제품은 결과부 옥타곤으로 소개.",
+    "photo_observations": "대표는 흰 RS7 전측면. 초반 정면·전후사각·레터링 근접을 폭넓게 소개한 뒤 본넷 열고 가장자리를 손으로 보여주며 시공 시작. 범퍼/도어/스커트/미러/스포일러/뒤/루프/작은 커버를 순회한다. 52~63은 거의 같은 각도의 전후 쌍, 이후 본넷·휀다·루프·후면 확대가 길게 이어진다. 투명PPF의 변화가 작아 비슷한 전경 반복은 설명 없는 경우 줄일 여지가 있다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 15개를 확인했다(4/5; 7/8; 11/12; 26/27; 40/41; 48/49; 50/51; 52/53; 54/55; 56/57; 58/59; 60/61; 62/63; 64/65; 66/67). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "10년 경력 1인, 로스 감수, 가까이 마감 보라는 설득과 가격/부위 상담 CTA.",
+    "claim_cautions": "모든 스크래치 온전 보호, 고장 절대 없음, 재시공 절대 없음, 6~7mm 고정값·컴퓨터 재단 불가 단정은 신규 지침으로 삼지 않는다.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "2023 아우디 RS7 자동차 돌빵 예방법? 송파 전체 PPF 가격까지",
+    "url": "https://blog.naver.com/lucidwrap/223260418046",
+    "publication_date": "2023. 11. 9.",
+    "categoryNo": "20",
+    "inventory_index": 144,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          4,
+          5
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          7,
+          8
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          11,
+          12
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          26,
+          27
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          40,
+          41
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          48,
+          49
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          50,
+          51
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          52,
+          53
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          54,
+          55
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          56,
+          57
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          58,
+          59
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          60,
+          61
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          62,
+          63
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          64,
+          65
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          66,
+          67
+        ],
+        "caption": [
+          "전 / 후"
+        ],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 253,
+      "other_aligned_paragraph_elements": 3,
+      "image_group_components": 15,
+      "video_components_not_played": [
+        {
+          "block": 67,
+          "text": ""
+        },
+        {
+          "block": 99,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223252695410",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223252695410/sheet_01.jpg",
+      "게시물/223252695410/sheet_02.jpg",
+      "게시물/223252695410/sheet_03.jpg"
+    ],
+    "photo_count": 78,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "G80 스포츠+제거 후 사틴블랙 투톤+가격 알아보자.",
+    "opening": "랩핑 수요 증가를 말한 뒤 기존 시공 불량으로 재방문한 사례를 문제로 제시.",
+    "voice_terms": "안타까운 심정·내 차 마음·칼빵 걱정돼요라는 독자 질문과 직접 말투, 사틴을 반무광으로 정의.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 176개, 행길이 중앙값 19.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "불량 근접 원인→기존 필름 제거→사틴 본넷→나이프리스 사용법→측면 투톤선→트렁크/그릴/미러→완성 마감. 제거와 재시공의 필요성이 사진 순서 논리.",
+    "photo_observations": "완성 투톤 전측면 대표 후 기존 금색 상단 전후측·손가락 지목으로 문제를 소개. 기존필름 제거는 흰 원색이 돌아오는 순서를 보이고 25~52 검정 필름 안착/초록 라인테이프/마스킹/트렁크를 단계별 반복. 53~55 미러 위해 내부도어와 분해부품을 보여준다. 완료부는 넓은 전측면→본넷/라인·미러·몰딩 근접→후면으로 배치, 같은 부분 반복의 역할이 금색에서 사틴으로 변화 설명. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 2개를 확인했다(7/8; 46/47). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "희망 탈거/나이프리스 요구를 디테일 지키며 수용한다고 상담 유도.",
+    "claim_cautions": "평균 200~250만원·10년 경력은 당시 주장. 타 업체 AS 및 작업 원인, 남성 선호 일반화, 미탈거/통시공 불가 단정을 재사용하지 않는다.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "제네시스 G80 스포츠, 자동차 랩핑 제거 후 사틴블랙 투톤 재시공 가격 알아보자",
+    "url": "https://blog.naver.com/lucidwrap/223252695410",
+    "publication_date": "2023. 11. 1.",
+    "categoryNo": "19",
+    "inventory_index": 145,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          7,
+          8
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          46,
+          47
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 276,
+      "other_aligned_paragraph_elements": 2,
+      "image_group_components": 2,
+      "video_components_not_played": [
+        {
+          "block": 53,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223223755901",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223223755901/sheet_01.jpg"
+    ],
+    "photo_count": 28,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "앞범퍼 긁힘? 알고보니 아니었네라는 반전 이야기+범퍼 PPF 중요성.",
+    "opening": "기존 시공 차량의 경미한 사고 후 필름 제거로 도장 상태를 확인하기로 했다는 상황 설정.",
+    "voice_terms": "조마조마·안도의 한숨·축하 이모지가 검사 과정을 작은 이야기로 만든다.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 108개, 행길이 중앙값 19.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "사고 흔적→필름 들춰 첫 보호 확인→다른 긁힘도 확인→제거/잔사→옥타곤 재부착→램프·미러 추가→완성 광도/근접.",
+    "photo_observations": "은색 911 전측면 대표와 후면 입고 전경 뒤 5~10번은 같은 범퍼 긁힘을 손으로 필름 들어 보이는 연속 근접이다. 손상 위치와 필름 아래 상태를 비교하는 이야기 핵심. 12~20 범퍼·하단램프·미러 필름 작업 후 21~26 미러 완료/전측면/정면/범퍼 원표시 근접으로 결과 확인. 보호 성능 일반값이 아니라 이 게시사진의 상태 설명으로 한정해야 한다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "사진 확대 권유를 품질 자신감으로 연결하고 최상 제품·시공 상담 요청.",
+    "claim_cautions": "이 사고의 보호 사례를 모든 충격 완벽 방어로 일반화 금지. 고객 감탄·출고 상태와 동일·범퍼 수리보다 저렴은 이번 자료 없으면 쓰지 않음.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "포르쉐 911 출고 후 앞범퍼 긁힘? 알고보니 아니었네, 범퍼 PPF의 중요성",
+    "url": "https://blog.naver.com/lucidwrap/223223755901",
+    "publication_date": "2023. 9. 28.",
+    "categoryNo": "20",
+    "inventory_index": 146,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 169,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223217695232",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223217695232/sheet_01.jpg",
+      "게시물/223217695232/sheet_02.jpg"
+    ],
+    "photo_count": 45,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "i8+카본 포인트 랩핑+가격 적당함으로 범위 축소의 장점을 약속.",
+    "opening": "BMW 입고량과 앞선 i8 링크로 연재 맥락 제시 후 기존 파랑 포인트를 카본으로 바꾸는 방향.",
+    "voice_terms": "블루죽이기?·콧구멍 그릴·누워 시공 사진 아쉽다 같은 대표 개인 구어와 유머.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 153개, 행길이 중앙값 19자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "시공 부위 계획→루프 안테나 탈거/클레잉/마감→사이드·그릴·엠블럼→리어범퍼 탈거 가니쉬→미러→전후측 전경 및 근접.",
+    "photo_observations": "문을 위로 연 i8 전측면이 대표이고 초반에는 과거 i8 글 링크 배너가 별도 포함. 파란 그릴·뒤 가니쉬·사이드·원래 루프를 먼저 보여준다. 루프 안테나 탈거/세정/필름/카본 완료를 연속 배치하고 뒤범퍼의 분해·가니쉬 안착·재조립을 별도 묶음으로 전개. 마지막 카본 결 근접과 문 열린 전체 실루엣은 서로 다른 역할이며 원본 파란 포인트와 비교가 명확하다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "정비 이해도·차종별 유동 공정·10년 경험을 강조하며 니즈 파악과 기억해 달라는 마침.",
+    "claim_cautions": "카본 필름은 실제 탄소 소재 부품과 구분. 엠블럼은 랩핑 아닌 교체라고 구별한 설명 유지. 경험/입고 증가와 고객 비용 만족은 근거 없이 반복 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "BMW i8 자동차 랩핑, 카본 랩핑으로 포인트주면 적당한 차량 랩핑 가격에 가능해",
+    "url": "https://blog.naver.com/lucidwrap/223217695232",
+    "publication_date": "2023. 9. 21.",
+    "categoryNo": "19",
+    "inventory_index": 147,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 243,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223210363775",
+    "classification": "전체랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223210363775/sheet_01.jpg",
+      "게시물/223210363775/sheet_02.jpg",
+      "게시물/223210363775/sheet_03.jpg"
+    ],
+    "photo_count": 76,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "X6 40i+전체랩핑 가격 이상의 퀄리티라는 가치 강조.",
+    "opening": "페이스리프트 전후 외관 개인 취향에서 각진 범퍼의 시공 난도·차체 크기 이야기로 전환.",
+    "voice_terms": "베트맨 에디션·찰떡·신의 한수·싼마이 등 강한 구어, 모르셔도 좋다는 입문 독자 배려.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 174개, 행길이 중앙값 19.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "차량 구조와 색상 선정→탈거/전처리→본넷·휀다·도어·측면→루프/손잡이 카본→엠블럼·휠캡 교체→완성 전경·마감.",
+    "photo_observations": "사틴 완성 전측면 대표→파란 기존색 여러 방향→그릴/후면 분해와 바닥 부품→세정 손동작. 부위별 필름 안착·마감, 35~46에는 안테나/미러/몰딩 카본과 새 엠블럼을 분리 촬영한다. 47 이후 넓은 앞모습에서 범퍼·필러 화살표 근접으로 들어갔다가 뒤전경, 카본루프·손잡이 근접으로 돌아온다. 동일 구도만 반복하기보다 색변화/부품질감/끝선 증명이 분리된다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "맞춤 색상/포인트 컨설팅에서 시공·사후관리까지 묶어 문의 허들을 낮춤.",
+    "claim_cautions": "100만원 이하 비하·250만원 비교·고객 압도 반응·절대 기존색 노출 없음은 고정 금지. 전체 랩핑도 부위별 필름/파츠 교체를 명확히 구분해야 함.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "BMW X6 40i 자동차 전체랩핑 가격 이상의 퀄리티",
+    "url": "https://blog.naver.com/lucidwrap/223210363775",
+    "publication_date": "2023. 9. 13.",
+    "categoryNo": "18",
+    "inventory_index": 148,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 286,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 115,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223209293335",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223209293335/sheet_01.jpg"
+    ],
+    "photo_count": 5,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "연식+카이엔 쿠페 하이브리드+페이스리프트 국내 출시 의문.",
+    "opening": "매장 인사 없이 포르쉐 역사상 끝판왕 SUV 공개로 정보 시작.",
+    "voice_terms": "끝판왕·미친 수준·ㅎㅎ·포르쉐 치곤 밋밋 같은 평가어를 긴 문단 안에 섞음.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 12개, 행길이 중앙값 169.5자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "기본형 제원→터보GT→E하이브리드 가속→외관→실내 디스플레이→국내 출시/가격.",
+    "photo_observations": "첫 컷은 파란 카이엔의 흙먼지 속 주행 이미지. 이어 흰 차 전면 주행→뒤사각→실내 대시보드→노을 전측면 총5개로 디자인/상품 설명에 대응한다. 매장 공정이나 실제 시공 전후가 없으며 홍보성 자동차 이미지 구성이므로 현장사진 선택 기준과 분리한다. 동일차종 사진만으로 본문 제원·출시를 증명할 수는 없다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "시공 홍보·문의 CTA 없음.",
+    "claim_cautions": "출시되었다/아직 국내 정식 출시 전이라는 문장 충돌이 있고 당시 수치/가격은 재검증 필요. 정보체 문장을 작업 보고 사실로 옮기지 않음.",
+    "era_relation": "2023 정보 글의 장문이면서 구어적 평가를 가진 유형. 11월 투싼 예상체보다 감탄이 많고 2026 시공 목소리의 중심 규칙으로 적용하지 않음.",
+    "title": "2024 포르쉐 카이엔 쿠페 하이브리드, 페이스리프트 이제 국내 출시?",
+    "url": "https://blog.naver.com/lucidwrap/223209293335",
+    "publication_date": "2023. 9. 12.",
+    "categoryNo": "23",
+    "inventory_index": 149,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 3,
+      "other_aligned_paragraph_elements": 23,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223205788154",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223205788154/sheet_01.jpg"
+    ],
+    "photo_count": 5,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "신형 투싼 페이스리프트+실내만 바뀌나라는 독자 의문.",
+    "opening": "스포티지와 판매 경쟁·싼타페 호평이라는 시장 이야기로 시작.",
+    "voice_terms": "뚜두리 맞았죠·살짝쿵·리벤지·이정도면 인정 등의 구어가 긴 설명 문단에 들어감.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 14개, 행길이 중앙값 145.5자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "스파이샷·예상도 출처→전면/후면 변화 비평→실내 집중→파워트레인→가격/출시 예상.",
+    "photo_observations": "5개 모두 예상도/영상 캡처 성격. 첫 이미지는 전후 비교 배치, 다음은 같은 흰색 후측면 렌더링의 자막 차이 반복, 이어 검정색 후측면, 마지막 싼타크루즈와 투싼 정면 비교. 실내 중심 제목이지만 실제 이미지에서 실내는 보이지 않아 제목 약속을 사진만으로 입증하지 못한다. 현장 시공 글의 대표/공정/완성 순서와 별도 유형이다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "매장 문의보다 경쟁차와 변화 기대를 여운으로 끝냄.",
+    "claim_cautions": "예상도와 확정 발표를 구분해야 함. 최고 적중률·판매 참패·디젤 단종·8단 미션 및 출시 전망은 당시 글 주장.",
+    "era_relation": "같은 달 시공 글과 달리 장문 시사/차량정보형. 타깃 네 사례의 현장 시공 흐름과 별도로 보관.",
+    "title": "신형 현대 투싼 페이스리프트 출시하면 실내만 바뀌는거야?",
+    "url": "https://blog.naver.com/lucidwrap/223205788154",
+    "publication_date": "2023. 9. 8.",
+    "categoryNo": "23",
+    "inventory_index": 150,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 0,
+      "other_aligned_paragraph_elements": 31,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223205787899",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223205787899/sheet_01.jpg",
+      "게시물/223205787899/sheet_02.jpg"
+    ],
+    "photo_count": 38,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "레이 튜닝+데칼+랩핑 루프스킨 가격을 한 제목에 나열.",
+    "opening": "귀여운 개인화와 업체 아이덴티티 문의 증가에서 이번 맞춤 컨설팅으로 연결.",
+    "voice_terms": "귀엽다·원큐·노크·ㅋㅋㅎㅎ와 친근한 호명, 실제 시공 목록은 불릿으로 정리.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 103개, 행길이 중앙값 18자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "3M 사틴 키웨스트/범위 명시→A필러→8판 이상인 루프 구조 설명→미러→본넷/주유구/데칼→안테나·몰딩 완료→측면.",
+    "photo_observations": "하늘색 포인트 완성 레이 전측면 대표→기존 흰 차량/필러/루프→손에 든 필름 롤. 검정 A필러와 하늘색루프 공정이 별도로 진행되고 미러 탈거커버·완료, 본넷 사선·주유구·도어하단 데칼을 하나씩 소개한다. 27~34 지붕 전체에서 안테나와 몰딩 이음부로 가까워진 뒤 35/36 전체 모습으로 닫는다. 작은 부분작업도 전체조화와 마감근접을 따로 확보한 구성. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "차체가 작아도 작업 판수에 따라 가격이 달라지는 이유, 컨설팅과 마감 품질 강조.",
+    "claim_cautions": "레이 루프 8판 이상은 해당 구성이지 모든 차종 공식 아님. 고객 100% 만족·저가 야매 비하·의뢰량 증가는 새 근거 없으면 제외.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "기아 레이 튜닝, 자동차 데칼 및 레이 랩핑 루프스킨 가격 확실한거 원한다면",
+    "url": "https://blog.naver.com/lucidwrap/223205787899",
+    "publication_date": "2023. 9. 8.",
+    "categoryNo": "19",
+    "inventory_index": 151,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 161,
+      "other_aligned_paragraph_elements": 3,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223203981946",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223203981946/sheet_01.jpg"
+    ],
+    "photo_count": 21,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "타이칸 4S+범퍼 교환 후 PPF+시공가격.",
+    "opening": "매 신차 단골의 뒷범퍼 사고로 교환과 PPF를 함께 맡겼다는 사연.",
+    "voice_terms": "가뿐히·큰코다칩니다·필름만 붙일 줄 등의 비교어, 마지막 공정 목록을 짧게 재정리.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 84개, 행길이 중앙값 18.5자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "손상 소개→범퍼/램프/휠 탈거→새부품 조립→옥타곤 PPF→완료→4단계 요약.",
+    "photo_observations": "흰 타이칸 전측면 대표 바로 뒤 범퍼 손상 화살표 근접. 뒤범퍼 분해·휠 탈거·작은 부품 보관 상자/노란 천·범퍼 안쪽 사진이 교환 작업을 구체화한다. 작업자 손이 보이는 PPF 구간 뒤 16~18 뒤 전경, 19 매장 앞 출고. 중간 지바겐 참고글 배너는 이차 사진이 아니다. 공정이 짧은 부위 재시공도 분해/보관을 별도 시각 증거로 쓴다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 1개를 확인했다(9/10). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "정비 지식과 부품 배송 지원·긴 인연·AS 관리 약속으로 상담 유도.",
+    "claim_cautions": "PPF 있어도 도장 손상된 사고를 명시하는 예외 사례. 차량 가격/10년 경력/교환 지원과 AS는 현재 확인 필요. 범퍼 교체가 모든 PPF 공정은 아님.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "포르쉐 타이칸 4S 범퍼 교환 후 자동차 PPF 필름 시공가격 따져보면",
+    "url": "https://blog.naver.com/lucidwrap/223203981946",
+    "publication_date": "2023. 9. 6.",
+    "categoryNo": "20",
+    "inventory_index": 152,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          9,
+          10
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 130,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 1,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223199767122",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223199767122/sheet_01.jpg",
+      "게시물/223199767122/sheet_02.jpg"
+    ],
+    "photo_count": 64,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "G63 가격 방어+라이트 범퍼 본넷 PPF+유리 돌빵까지 매우 긴 키워드 제목.",
+    "opening": "여러 서울 샵 비교 후 의뢰한 올리브 메탈릭 차량과 중고 가격 방어 걱정으로 시작.",
+    "voice_terms": "빡쎈·광빨·실물 끝내준다와 형식적인 기술 설명이 혼합. 범위는 체크 목록으로 정리.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 202개, 행길이 중앙값 20.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "탈거/탈지/마스킹→범퍼·본넷 옆·미러·본넷→퓨전 윈드쉴드→휠하우스·라이트 퍼플→완료 근접.",
+    "photo_observations": "올리브 G63 전측면 대표→정면/앞뒤휀다 위치→엠블럼/방향등 탈거→세정 손·범퍼 마스킹·필름. 넓은 본넷 공정과 미러 근접 후 35~39 유리 시공이 별도 덩어리. 네 휠하우스 공정은 비슷하지만 위치가 다르고, 라이트/방향등의 퍼플색 변화가 이어진다. 결과는 정면·전측면과 미러/모서리 근접 왕복. 서로 다른 보호필름 작업을 사진상으로 구분해야 한다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 3개를 확인했다(11/12; 30/31; 53/54). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "정비 난이도와 도전 시공 대응, 타점 거절 작업도 문의하라는 마무리.",
+    "claim_cautions": "PPF·윈드쉴드·레터링 교체 혼합. PPF를 무조건 투명이라 정의하지만 컬러 PPF도 소개하여 정의 수정 필요. 완전 방어·비산·발수·가격·만족 근거 새로 확인.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벤츠 지바겐 G63 AMG 가격 방어 확실히 헤드라이트 범퍼 본넷 PPF를 비롯한 자동차 유리 돌빵 방지까지",
+    "url": "https://blog.naver.com/lucidwrap/223199767122",
+    "publication_date": "2023. 9. 1.",
+    "categoryNo": "20",
+    "inventory_index": 153,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          11,
+          12
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          30,
+          31
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          53,
+          54
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 302,
+      "other_aligned_paragraph_elements": 8,
+      "image_group_components": 3,
+      "video_components_not_played": [
+        {
+          "block": 95,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223197898765",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223197898765/sheet_01.jpg",
+      "게시물/223197898765/sheet_02.jpg"
+    ],
+    "photo_count": 44,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "파나메라4+전체 PPF 가격+가죽시트 코팅을 나란히 제시.",
+    "opening": "번호판·비닐도 그대로인 출고 탁송과 고가 차량 보호 동기를 길게 소개.",
+    "voice_terms": "차량 애정·골머리·시간 갈아넣어서라도 등 친근한 과장과 작업 중계체. 제품 성능은 불릿으로 열거.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 168개, 행길이 중앙값 20.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "본넷 전처리/엠블럼 탈거 선택→도어·옆면 한 장·트렁크·라이트·미러·휀다·범퍼→가죽 코팅→외관 완료.",
+    "photo_observations": "검정 파나메라 전측면이 첫1/2에 반복되고 뒤/높은 본넷 각도까지 도입. 본넷 필름과 측면 작업자, 라이트/미러, 휀다/범퍼로 진행한 후27~34 별도 가죽코팅 제품병·손동작·실내사진 묶음이 온다. 35부터 외관 전후측 전경을 다시 보여주고42번 탁송 사진으로 끝. 실내사진은 PPF 증거가 아닌 별도코팅 공정이라는 본문 구분이 필요하다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 3개를 확인했다(28/29; 30/31; 32/33). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "1인 집중·10여년·옥타곤 프리미엄과 사후 만족을 매장 방문으로 연결.",
+    "claim_cautions": "가죽코팅 효능을 PPF 특성으로 가져오지 않는다. 전체 PPF 외엔 선택지 없음·모든 면 손상보호·가격방어·제품성능·당시 금액 검증 필요. 탈거 선택 가능 문장은 무조건 탈거 주장과 구별.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "포르쉐 파나메라4 전체 PPF시공가격 체크 자동차 가죽시트 코팅까지",
+    "url": "https://blog.naver.com/lucidwrap/223197898765",
+    "publication_date": "2023. 8. 30.",
+    "categoryNo": "20",
+    "inventory_index": 154,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          28,
+          29
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          30,
+          31
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          32,
+          33
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 253,
+      "other_aligned_paragraph_elements": 3,
+      "image_group_components": 3,
+      "video_components_not_played": [
+        {
+          "block": 20,
+          "text": ""
+        },
+        {
+          "block": 21,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223196532558",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223196532558/sheet_01.jpg"
+    ],
+    "photo_count": 7,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "GV80 쿠페/페이스리프트+진짜 나와?+가격 출시 실내 나열.",
+    "opening": "국산 럭셔리 SUV 쿠페 시장을 연다는 기대감으로 시작.",
+    "voice_terms": "게임 끝이다ㅋㅋ·살펴봐야겠죠와 예상·가능성 문장이 장문으로 공존.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 20개, 행길이 중앙값 87.5자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "출시 예상→콘셉트 디자인 평가→파워트레인 3항목→실내 OLED→가격 인상/생산 일정.",
+    "photo_observations": "7개는 예상도/렌더링 성격이며 첫장은 GV80과 GLE 비교 합성. 다음 전측면/후측면 예상도, 빨강·검정 두방향 렌더링, 서로 다른 색 전측면 캡처가 나온다. 사진은 차체형상과 비교 목적이고 실제 시공과정·실내 확인 사진은 없다. 글자막·채널표기 있는 이미지는 참고 시각자료이지 샵실적이 아니다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "시공 CTA 없음.",
+    "claim_cautions": "마일드 하이브리드·자율주행 레벨3·가격과 출시일 등 당시 전망은 신규 사실로 활용 불가. 공식 발표와 추정 구별 필요.",
+    "era_relation": "정보형 긴 문단과 미래 전망을 사용하며 대표 시공자 인사 없음. 같은 연도 시공글과 유형 차이를 우선 구분.",
+    "title": "현대 제네시스 GV80 쿠페 페이스리프트 이제 진짜 나와? 가격, 출시일, 실내 정보 살펴볼까",
+    "url": "https://blog.naver.com/lucidwrap/223196532558",
+    "publication_date": "2023. 8. 29.",
+    "categoryNo": "23",
+    "inventory_index": 155,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 5,
+      "other_aligned_paragraph_elements": 37,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223181005102",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223181005102/sheet_01.jpg"
+    ],
+    "photo_count": 9,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "싼타페 풀체인지 공개!+출시·하이브리드·가격 검색어.",
+    "opening": "공식 공개와 예상도 적중, 쏘렌토 경쟁·디자인 호불호로 관심을 끎.",
+    "voice_terms": "칼 갈고·깡통·호보단 불·저 개인적으로라는 강한 개인 평가와 ㅎㅎ.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 14개, 행길이 중앙값 169.5자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "외관 실물/박스형→앞뒤 H 디자인 호불호→스페어타이어 아쉬움→실내→HEV/연비→출시·가격.",
+    "photo_observations": "첫 이미지는 바닷가 바위 옆 싼타페 전측면, 이어 스튜디오 전측면/측면/높은 후면/높은 전체. 뒤쪽에 대시보드와 센터콘솔 근접을 두고 동굴 주행·트렁크열린캠핑 장면으로 닫는다. 현장 기록이 아닌 차량 소개용 외관·실내·활용장면 9개 구성이다. 두 연속 실내 이미지는 공간 전체와 특정편의부위를 구별한다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "판매 경쟁 결과를 기다리고 결함 없기를 바라는 마무리, 매장 CTA 없음.",
+    "claim_cautions": "예상 연비·8단 변속기·가격인상·8월 확정 추정은 현행 안내에 쓰지 않는다. 대중 평판을 자료 없이 대표하지 않음.",
+    "era_relation": "정보형에도 개성 강한 구어 평가가 있어 11월 투싼의 건조한 예상체와 다름. 필자 동일 여부 미확인.",
+    "title": "신형 싼타페 풀체인지 드디어 공개! 출시일, 하이브리드, 가격 정보 살펴봐",
+    "url": "https://blog.naver.com/lucidwrap/223181005102",
+    "publication_date": "2023. 8. 11.",
+    "categoryNo": "23",
+    "inventory_index": 156,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 4,
+      "other_aligned_paragraph_elements": 29,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223179200613",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223179200613/sheet_01.jpg"
+    ],
+    "photo_count": 21,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "루프스킨 가격 질문+BMW 6GT 출고 시공기. 제목만 보면 랩핑처럼 보일 수 있음.",
+    "opening": "6GT 단종/프로모션 이야기 뒤 흰 차지만 지붕은 블랙이라는 외관 의도로 전환.",
+    "voice_terms": "차는 고로 흰색·가격 펌핑·편하게 질문, 중간 가격/안쪽마감 질문 소제목 아래 긴 설명.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 80개, 행길이 중앙값 21.5자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "화이트 루프 상태→랩플릭 블랙 PPF 선택 이유→안테나/몰딩 탈거·마스킹→건식 시공→안쪽마감→탁송.",
+    "photo_observations": "첫 컷은 높은 정면으로 보넷과 지붕을 함께 보여주며 일반 전측면 대표와 다르다. 지도 뒤 흰 루프 여러각도,8번 제품소개 이미지, 탈거 안테나·마스킹 후 검정 루프 완료로 넘어간다. 시공중 필름 과정은 적고 결과 루프 전후·측면 높은구도가 중심, 마지막 탁송 장면. 외관 검정만으로 랩핑/PPF 구별 불가하며 제품/본문 명시가 필수다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 1개를 확인했다(15/16). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "고급 필름/정비 지식·숙련도를 가격과 연결하고 다른 외관 포인트 상담.",
+    "claim_cautions": "본문이 명시적으로 랩핑 아닌 블랙 PPF·건식이라 설명. 제목/제품명만으로 랩핑 분류 금지의 핵심 사례. 보호/발수/프로모션·10만원 비교는 현재 근거 필요.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "자동차 루프스킨 가격? 2023 BMW 6GT 출고 후 시공기",
+    "url": "https://blog.naver.com/lucidwrap/223179200613",
+    "publication_date": "2023. 8. 9.",
+    "categoryNo": "20",
+    "inventory_index": 157,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          15,
+          16
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 111,
+      "other_aligned_paragraph_elements": 9,
+      "image_group_components": 1,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223172186015",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223172186015/sheet_01.jpg",
+      "게시물/223172186015/sheet_02.jpg"
+    ],
+    "photo_count": 52,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "모델X+전체 PPF 뿌시기+중요한 이유? 구어형 검색 제목.",
+    "opening": "신차 단골 감사와 테슬라 급가속·출고 증가에서 보호필름 수요를 설명.",
+    "voice_terms": "급가속 빠따감·클리어·맛집, 반복되는 짧은 사진 지시와 ㅎㅎ.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 107개, 행길이 중앙값 23자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "전처리→본넷·휀다·미러·도어·뒤/루프·스포일러·범퍼→실내 디스플레이·가죽코팅·유리발수·세차→완성.",
+    "photo_observations": "검정 모델X 전측면 대표와 지도 후 전후/문열린 실내를 소개. 전처리 손→전면/휀다/미러/도어/뒤/루프 투명필름→실내스크린→가죽코팅손→유리작업→세차/타이어/닦기까지 작업종류별 묶음이다. 44부터 전후전경과 화살표 범퍼 근접. 반사광은 결과 묘사 자료이지만 코팅이나 PPF 성능은 이미지로 입증되지 않는다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 6개를 확인했다(6/7; 29/30/31; 32/33; 36/37; 39/40; 41/42). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "가격대에 맞춘 구성과 품질·1인 시공을 강조하고 송파 문의.",
+    "claim_cautions": "전체 PPF 외에 코팅·세차 묶음. 새 글에서는 이번 작업만 분리. 테슬라 수요 증가·고속 운행 일반화·단골·오염 원인과 제품 광도는 사실 검증 필요.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "2023 테슬라 모델X 전체 PPF 뿌시기, 테슬라 PPF 중요한 이유?",
+    "url": "https://blog.naver.com/lucidwrap/223172186015",
+    "publication_date": "2023. 8. 1.",
+    "categoryNo": "20",
+    "inventory_index": 158,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          6,
+          7
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          29,
+          30,
+          31
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip3 se-l-default"
+      },
+      {
+        "image_numbers": [
+          32,
+          33
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          36,
+          37
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          39,
+          40
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          41,
+          42
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 183,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 6,
+      "video_components_not_played": [
+        {
+          "block": 59,
+          "text": ""
+        },
+        {
+          "block": 65,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223168302587",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223168302587/sheet_01.jpg"
+    ],
+    "photo_count": 31,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "레이+투톤 부분랩핑·루프스킨+포인트 튜닝 가능.",
+    "opening": "귀여운 차에 더 귀여운 포인트를 찾던 고객으로 시작해 모자를 씌우는 비유.",
+    "voice_terms": "엥 벌써 끝인가·ㅋㅋ·핑크 모자·자동 계산 같은 대표 개인 화자.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 76개, 행길이 중앙값 23.5자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "작은 엠블럼/손잡이 선완료→루프 도장 확인/탈지→오키드 필름→여러 판 안쪽 마감→본넷·미러→전후 전경.",
+    "photo_observations": "첫 대표는 전체차 대신 핑크 지붕 상부를 가까이 본 구도. 지도 뒤 원래 흰색 전후, 손가락이 도장·안테나 주변 상태를 지목하는 근접이 길게 이어진다. 핑크필름→지붕 완료→미러/엠블럼/본넷 사선 포인트→전후 전체 순서. 작은 색상 포인트를 끝에서 통합해 귀여운 투톤조화를 보여준다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "상담만으로 부위를 제안하는 10년 경험·포인트 비용효율·질문 환영.",
+    "claim_cautions": "클리어 손상 원인을 과거 제거 흔적 추정으로 말한 점은 단정 금지. 10년·고객 만족·최고 수준을 신규 사실로 복제하지 않음.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "레이 부분랩핑(투톤) 및 루프스킨으로 포인트 튜닝 가능해",
+    "url": "https://blog.naver.com/lucidwrap/223168302587",
+    "publication_date": "2023. 7. 28.",
+    "categoryNo": "19",
+    "inventory_index": 159,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 127,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223166754313",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223166754313/sheet_01.jpg"
+    ],
+    "photo_count": 35,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "235i 출고+송파 랩핑 가격보다 중요한 것의 가치형.",
+    "opening": "신차 화이트→개인 컬러 의뢰와 저가 업체 접촉 경험을 긴 가격 경고로 연결.",
+    "voice_terms": "호갱·행님·감성마력 이빠이·귀신같이 등 특히 거친 구어가 눈에 띔.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 110개, 행길이 중앙값 22.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "카키그린 랩핑/PPF 범위→본넷·도어·탈거→측면/루프→전면 다장 필름→헤드라이트·미러 PPF→스포일러/크롬→전후.",
+    "photo_observations": "카키 완성 전측면→지도→화이트 입고정면·루프·후면. 본넷과 측면 필름/작업자 낮은 자세 이후 19~23 전면 분해/마스킹·오버랩 부위·넓은필름 단계가 집중된다. 26/27 범퍼 모서리를 근접지목하고 미러PPF는 별도 한컷. 끝31/32는 비슷한 높은 정면의 흰/카키 전후비교,33 낮은전측면으로 마감. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "필름 품질과 정비 이해·사후관리를 가격 대비 가치로 설득.",
+    "claim_cautions": "한 판 한 장 절대 규칙과 달리 범퍼는 다수 필름 방식을 명시한 반례. 감성마력/다운포스는 물리 성능 아님. PPF 혼합·99% 가격 비례 주장은 재현 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "BMW 235i 출고 후 송파 자동차 랩핑 가격보다 중요한 것",
+    "url": "https://blog.naver.com/lucidwrap/223166754313",
+    "publication_date": "2023. 7. 26.",
+    "categoryNo": "18",
+    "inventory_index": 160,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 178,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 44,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223162205884",
+    "classification": "전체랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223162205884/sheet_01.jpg"
+    ],
+    "photo_count": 33,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "미니쿠퍼S+데칼 스티커(광고랩핑)+작업했음의 간단한 구어 제목.",
+    "opening": "골프 업체 업무차를 회사 아이덴티티 마스코트로 바꾼다는 의뢰 배경.",
+    "voice_terms": "짠·귀엽네요ㅜㅜㅋㅋ·다 필요없고·시간만 주면 안되는 것 없음의 강한 구어.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 89개, 행길이 중앙값 20자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "손상/샌딩·클레이→기존 제거·3M 사틴화이트 전체→탈거 부품 재조립→로고 데칼 부착→전후측·루프 광고 결과.",
+    "photo_observations": "로고 완성 미니 전측면 대표→지도→검정/흰 일부입고→도장손상 근접과 작업자샌딩. 흰색 전체랩핑 완료를 먼저 여러방향으로 보여준 뒤21~25 로고·하단라인을 붙이는 작업자 사진. 마지막 본넷 로고 정면·옆면 글자·뒤·하단끊김선 근접으로 광고내용의 가독성과 배치를 확인시킨다. 전체색 변경과 데칼 추가를 두단계로 나눴다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "10년이라도 조심한다는 마스킹 설명과 맞춤 광고차 가능성을 문의로 연결.",
+    "claim_cautions": "제목 데칼이지만 전체 화이트 랩핑을 포함하므로 본문으로 범위 판단. 업체 사연·고객 만족·모든 작업 가능·샌딩 필요성은 신규 사실로 전이 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "미니쿠퍼S 자동차 데칼 스티커(차량광고랩핑) 작업했음",
+    "url": "https://blog.naver.com/lucidwrap/223162205884",
+    "publication_date": "2023. 7. 21.",
+    "categoryNo": "19",
+    "inventory_index": 161,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 151,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223160352408",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223160352408/sheet_01.jpg"
+    ],
+    "photo_count": 29,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "랩핑 비용+도색 비교+색상 결 차이, 차종 없는 일반 검색 제목.",
+    "opening": "신차 모델Y의 흰색은 좋지만 펄 질감을 더 원한다는 요구로 제품 추천에 연결.",
+    "voice_terms": "한스푼·배탈 난다·광도 예술·우와 원래 이런 색상? 같은 구어와 가상 반응 사용.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 86개, 행길이 중앙값 22.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "3M 사틴 플립 고스트펄 제안→도색 비용 비교→본넷/도어→램프·범퍼 탈거→뒤→퍼플 라이트 PPF→파츠 조립→광도 결과.",
+    "photo_observations": "첫 사진은 흰 계열 모델Y 앞 사선 완성 전경이다. 2~4에서 입고 전경을 여러 방향으로 보이고 5~8 본넷 필름과 손·도구, 9~16 뒤 펜더와 도어, 앞 범퍼 탈거·부착 과정으로 이어진다. 17~18은 라이트의 작업 중/결과 근접 장면이며 별도 PPF 작업 문맥이다. 19~26 완성 정면·낮은 라이트 각도·뒤 사선·필러 근접을 섞어 고스트 펄의 조명 변화를 보여 준다. 서로 비슷한 흰색 전후는 본문에 명시된 관계 이상을 썸네일 색만으로 단정하지 않는다. 27~29는 문의 배너와 지도이다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "색상 컨설팅부터 시공 A~Z 책임·질문 유도.",
+    "claim_cautions": "도색 대비 최대50%·중고차 불이익 일반화, PPF 혼합, 고객 만족과 10년 경험 미확인 재사용 금지. 펄/색상은 사진 조명과 구분.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "자동차 랩핑 비용, 도색이랑 랩핑 색상 결부터 달라요",
+    "url": "https://blog.naver.com/lucidwrap/223160352408",
+    "publication_date": "2023. 7. 19.",
+    "categoryNo": "18",
+    "inventory_index": 162,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 143,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223158347123",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223158347123/sheet_01.jpg"
+    ],
+    "photo_count": 8,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "카니발 하이브리드 출시 임박+가격/출시일/연비.",
+    "opening": "국내 미니밴 대표성과 하이브리드 수요·구매 대기 이야기로 시작.",
+    "voice_terms": "하브·말 다한 수준·짚어보죠의 구어가 긴 정보 문단에 섞인다.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 15개, 행길이 중앙값 142자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "예상도/패밀리룩→전후/휠 디자인→1.6 HEV·디젤→예상연비→가격·예약.",
+    "photo_observations": "8개 이미지 모두 카니발 신차 예상도·화면 캡처 계열이며 실제 샵 시공 사진이 아니다. 첫 사진은 흰색 차량 전측면, 뒤 정면 예상도 다음 빨강·흰색의 앞뒤 렌더링이 이어진다. 5~6은 두 차량/두 각도를 한 이미지로 묶은 비교 화면이고, 7~8은 앞 사선이 유사한 검정·남색 예상도이다. 시공 전경·공정·마감의 순서가 없고 외관 디자인 및 출시 전망의 설명 소재로 사용한다. 원본 후보 선정 이유나 렌더링의 실제 제작 주체는 이 배열만으로 확정하지 않는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "차량 구매 정보로 끝나며 시공 문의 없음.",
+    "claim_cautions": "뉴욕맘모스 예상도와 공식 디자인을 구별해야 한다. 1년대기·13km 연비·가격상승·11월출시 등 당시 예상은 현행 사실 아님.",
+    "era_relation": "사진 수 적고 장문 정보형. 2026 현장 시공 초안에 해당 글의 소문·예상체를 가져오지 않음.",
+    "title": "신형 카니발 하이브리드 곧 나온다! 가격, 출시일, 연비 살펴보기",
+    "url": "https://blog.naver.com/lucidwrap/223158347123",
+    "publication_date": "2023. 7. 17.",
+    "categoryNo": "23",
+    "inventory_index": 163,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 4,
+      "other_aligned_paragraph_elements": 32,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223156456211",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223156456211/sheet_01.jpg",
+      "게시물/223156456211/sheet_02.jpg"
+    ],
+    "photo_count": 54,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "모델S 무광랩핑+도장 벗겨짐?의 작업/문제 결합.",
+    "opening": "차량 성능 소개→중고 차주의 어두운 반무광 희망→기존 제거 손상 발견이라는 전환.",
+    "voice_terms": "그런데 말이죠·짠·사이버틱·때깔·빡빡, 걱정 해소와 현장 하루 경과 중계.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 110개, 행길이 중앙값 21.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "도장 손상/접착 잔사→고지·샌딩 하루→본넷→측면/도어→트렁크→다음날 범퍼→라이트 PPF→완성.",
+    "photo_observations": "첫 사틴 블랙 완성 전경 뒤에 회색 입고차의 전후측면을 묶고, 7~15에서 손가락과 흰 원으로 기존 손상·면 상태를 상세히 보여 준다. 16~40은 본넷, 펜더, 도어, 뒤 펜더, 트렁크, 뒤/앞 범퍼, 라이트의 순으로 마스킹·필름 부착·부분 완료를 이어가는 긴 공정 기록이다. 손상 근접사진이 시공 전 준비 설명을 뒷받침하며 일반적인 완성 화보와 다르다. 41~51에서 정면·낮은 앞 사선·뒤 사선·상부 본넷 등 완성 각도를 반복한다. 이는 색·질감 확인의 역할이지만 인접한 비슷한 전경도 있다. 마지막 3개는 연락 배너·지도이다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "경력 있어도 방심 금지·전처리 중요성을 강조하며 제품 제안 상담.",
+    "claim_cautions": "무광 제목이나 제품은 사틴 반무광이라고 보충. 라이트 PPF 혼합·모델S 오너 고속주행 일반화·저가 필름 원인 추정·기간/고객사연 전이 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "테슬라 랩핑, 모델s 무광 랩핑 시공기, 자동차 도장 벗겨짐 ?",
+    "url": "https://blog.naver.com/lucidwrap/223156456211",
+    "publication_date": "2023. 7. 14.",
+    "categoryNo": "18",
+    "inventory_index": 164,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 185,
+      "other_aligned_paragraph_elements": 2,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 71,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223153137634",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223153137634/sheet_01.jpg"
+    ],
+    "photo_count": 6,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "모닝 페이스리프트 떴다!+가격/정보.",
+    "opening": "기아 공식 7월 출시와 풀체인지 같은 변화라는 기대.",
+    "voice_terms": "이게 모닝ㅋㅋ·오히려 좋아요·뽀인트, 정보글 중 강한 감탄·긴 문단.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 16개, 행길이 중앙값 114.0자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "LED 헤드램프→측면/필러/휠→리어→실내·색상/보조옵션→엔진→트림 가격.",
+    "photo_observations": "첫 이미지는 건축물 앞 민트색 모닝의 앞 사선 홍보 사진이며, 흰 차 정면과 민트색 뒤 사선/높은 뒤 각도를 거쳐 실내 대시보드와 짐을 싣는 생활 장면으로 끝난다. 총6개 모두 차종 소개를 위한 외관·실내·사용 장면이고 현장 시공 사진이나 시공 전후 묶음이 아니다. 사진 전후 본문은 디자인 변화와 활용·제원 이야기를 전개한다. 작업자·필름·마감 근접 장면이 없으므로 시공형 글의 사진 순서를 이 글에서 일반화할 수 없다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "곧 공도에서 보겠다는 기대 끝, 매장 CTA 없음.",
+    "claim_cautions": "경차 최초·옵션 제원/가격과 비교우위는 당시 출처 재검증 필요. 예상/확정 혼재를 미래 작성 기준으로 재현하지 않음.",
+    "era_relation": "시공글과 공유되는 친근한 감탄은 있으나 제품 소개·시장 정보 형식은 별도 유형.",
+    "title": "기아 모닝 페이스리프트 떴다! 가격 및 정보 살펴보기",
+    "url": "https://blog.naver.com/lucidwrap/223153137634",
+    "publication_date": "2023. 7. 11.",
+    "categoryNo": "23",
+    "inventory_index": 165,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 3,
+      "other_aligned_paragraph_elements": 34,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223150441177",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223150441177/sheet_01.jpg"
+    ],
+    "photo_count": 25,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "C클래스+실내 랩핑+고급지게 만들기 결과형.",
+    "opening": "알루미늄 도어·센터의 잔기스와 실내 변화 욕구를 소개.",
+    "voice_terms": "덜렁덜렁·짠·확인되실까요, 블랙 브러쉬의 중후함을 친근한 존대체로 설명.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 66개, 행길이 중앙값 22.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "기존 소재/잔기스→블랙브러쉬 추천→센터 통탈거/공조기 분해→시공·재장착/근접→도어 마스킹→명시적 BEFORE/AFTER.",
+    "photo_observations": "대표 사진은 차량 전체가 아니라 완성된 실내 센터 콘솔의 높은 사선 근접이다. 2번 외관 전경으로 차종을 보여 준 뒤 3~5 도어 트림과 센터 콘솔의 기존 상태, 6~9 분리 부품·송풍구·내부 구조, 10~16 브러시 결의 콘솔 완성 및 장착 사진으로 이어진다. 17 도어 마스킹·필름 사진 후 18~21 여러 좌석의 트림 결과를 비교한다. 실내 부분 랩핑은 부품 범위와 결 방향을 설명하는 사진이 주역이며 외관은 2·22에서만 맥락을 보탠다. 같은 콘솔을 정면·비스듬히 반복해 질감과 경계 위치를 보여 준다. 말미 배너·지도는 공정사진이 아니다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "사소한 부분도 정비 지식·안쪽 마감으로 시공하고 다양한 차종 문의 유도.",
+    "claim_cautions": "랩핑에 스크래치 걱정 없음·보호 효과를 확정한 문구는 PPF 특성과 혼동 우려. 실내를 익스테리어라 부른 용어도 수정 필요.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벤츠 C클래스 자동차 실내 랩핑으로 더 고급지게 만들기",
+    "url": "https://blog.naver.com/lucidwrap/223150441177",
+    "publication_date": "2023. 7. 8.",
+    "categoryNo": "19",
+    "inventory_index": 166,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 114,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223149431431",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223149431431/sheet_01.jpg"
+    ],
+    "photo_count": 8,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "신형 쏘렌토 임박+가격 실내 사전예약 나열.",
+    "opening": "사진 출처 뉴욕맘모스 명시 뒤 싼타페와 경쟁·페리 대 풀체인지 차이로 도입.",
+    "voice_terms": "기세 밀린다·그냥저냥·황토색 개선 희망, 개인 평가가 장문 정보에 동반.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 11개, 행길이 중앙값 124자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "전면 T램프→측면 소폭 변화→후면 추정→실내→엔진/기본옵션→가격/출시/예약.",
+    "photo_observations": "8개 이미지는 신형 쏘렌토 예상도와 비교 화면 중심이다. 대표는 보라색 측면 예상도, 다음 흰 차 앞 사선, 구형/신형을 한 화면에 둔 BEFORE/AFTER 이미지, 앞 펜더 측면, 후면 순이다. 6번 대시보드 실내 뒤 파랑 측면·앞 사선으로 끝난다. 여기의 BEFORE/AFTER는 차종 디자인 비교이며 매장 시공 전후가 아니다. 색상만 달리한 유사 구도는 예상 외형 소개에 쓰였으나 이번 신차량 작업의 필름 색 사례로 가져올 수 없다. 원본 후보 중 무엇을 제외했는지는 알 수 없다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "후속 풀체인지 기대, 시공 홍보 없음.",
+    "claim_cautions": "디젤 계획·기본 가격·7월예약 등 예상은 확정값으로 재사용 금지. 예상도는 실제 차 시공사진과 분리.",
+    "era_relation": "타깃 네 사례의 짧은 시공 중계와 다르며 정보체 별도 보관. 사진 출처 표시는 자료의 성격을 드러내는 긍정적 요소.",
+    "title": "신형 쏘렌토 페이스리프트 출시 임박이다! 가격, 실내, 사전예약 정보 정리",
+    "url": "https://blog.naver.com/lucidwrap/223149431431",
+    "publication_date": "2023. 7. 7.",
+    "categoryNo": "23",
+    "inventory_index": 167,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 0,
+      "other_aligned_paragraph_elements": 27,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223146388019",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223146388019/sheet_01.jpg"
+    ],
+    "photo_count": 26,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "AMG GT63S 보호필름 효과+무광 PPF 재시공.",
+    "opening": "일반 재시공 사유와 달리 기존 자사 시공 차량의 사고 후 방문이라고 구분.",
+    "voice_terms": "하지만?·한번밖에 안 하는 사람 없음·궁댕이·넘사벽 등 반전과 구어 강조.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 72개, 행길이 중앙값 22.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "뜯긴 필름·보존 도장→필름 제거→새 필름→스퀴징·커팅→마감·폼세차→무광 완료.",
+    "photo_observations": "AMG GT63 앞 사선이 대표이며 곧바로 뒤 정면과 사고 부위 근접으로 초점을 옮긴다. 3~8은 벗겨진 무광 필름과 손으로 들어 올린 투명막·그 아래 면을 보여 주고 9번 제거물 한 덩어리를 든 사진이 제거 완료의 시각적 구두점이다. 10~14 뒤 범퍼 재시공과 인접 패널 물기, 15 거품 세차 다음 16~23 뒤 범퍼·센서·모서리의 결과를 여러 각도와 흰 화살표로 제시한다. 공정 전체를 나열하기보다 손상→제거→재부착→결과에 집중하는 복원형 구성이다. 썸네일로 보호 성능을 보증할 수 없으며 이 사고의 본문 설명에 한정한다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "범퍼 교체비 절감과 사고 처리/청구 지원으로 재시공 문의.",
+    "claim_cautions": "단일 사고 보호 결과를 모든 사고에 보장 금지. 무광 도장과 무광 PPF 조합은 이 사례 범위. 수리비 절감·청구 지원·일반 재시공 원인은 현재 확인.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벤츠 amg gt 63s 차량 보호필름 효과 제대로 보고 무광 ppf 재시공",
+    "url": "https://blog.naver.com/lucidwrap/223146388019",
+    "publication_date": "2023. 7. 4.",
+    "categoryNo": "20",
+    "inventory_index": 168,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 121,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223143116571",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223143116571/sheet_01.jpg",
+      "게시물/223143116571/sheet_02.jpg"
+    ],
+    "photo_count": 64,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "911 카레라4S+자동차 PPF·전체가격 따져봐야함.",
+    "opening": "17년식의 감가방어·포스 소개 후 도장 스월 발견으로 별도 폴리싱 협의.",
+    "voice_terms": "자랑/늦은밤 현장 이야기·광빨·ㅎㅎ, 독자에게 왜 탈거일까요 질문 후 답.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 156개, 행길이 중앙값 21.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "손상→폴리싱 협의·전체 시공목록→윈드쉴드→본넷·루프·스포일러→범퍼·도어·측면→틴팅/완료.",
+    "photo_observations": "검은 911 앞 사선 대표 뒤 2~6 전체 모습, 7~9 조명 반사 속 도장 스크래치 근접으로 작업 전 필요를 보인다. 11~16 앞 유리 작업을 먼저 배치하고 본넷→루프→스포일러→펜더→뒤 범퍼→앞 범퍼→도어로 투명필름을 부착하는 연속 사진이 길게 이어진다. 45~46 작업자의 손과 자세를 끼워 넣고 47~61 완성 전경과 본넷 광택, 뒤 레터링, 도어 안쪽·손잡이·유리 경계를 번갈아 보여 준다. 같은 각도 반복은 공정 전후를 설명할 때 기능이 있으나 완성 앞 사선도 여러 장 반복된다. PPF와 앞유리 시공 사진은 본문에 각 작업으로 구분돼 있으며 신규 단일 시공 초안에는 그대로 합치지 않는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "차량 상태에 따른 공정 변경·품질과 저가 비교, 질문 환영.",
+    "claim_cautions": "PPF/광택/윈드쉴드/틴팅/가죽코팅 혼합. 차종으로 운전습관 추론 금지. 가격·제품성능·고객만족·탈거 필수 단정은 신규 확인 필요.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "포르쉐 911 카레라 4s, 자동차 ppf필름, 전체 ppf시공가격 따져봐야함",
+    "url": "https://blog.naver.com/lucidwrap/223143116571",
+    "publication_date": "2023. 6. 30.",
+    "categoryNo": "20",
+    "inventory_index": 169,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 250,
+      "other_aligned_paragraph_elements": 9,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 95,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223128619444",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223128619444/sheet_01.jpg"
+    ],
+    "photo_count": 10,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "5시리즈 풀체인지+공개됐네?+520i/530i 출시 가격 질문.",
+    "opening": "공식 공개 날짜와 신형 E클래스 비교에서 디자인 설명 시작.",
+    "voice_terms": "제 개인적으로·이건 최고bb·손 들어주고 싶다, 주관 평가와 스펙 숫자 혼합.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 18개, 행길이 중앙값 80.5자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "차체 치수→그릴/램프→경쟁 외관→측면/전기차→실내→해외 가격/국내 예상출시.",
+    "photo_observations": "첫 사진은 도로를 주행하는 빨간 BMW 전측면이고, 흰 차량 전경·어두운 전면 티저 뒤 벤츠 전면 사진을 경쟁차 비교 소재로 배치한다. 5~6 신형 BMW 뒤 정면·뒤 사선, 7~9 실내 대시보드·시트·야간 실내, 10 야외 측후면으로 신차 소개를 끝낸다. 총10개 모두 차량 정보 사진이며 필름 작업이나 마감 사진은 없다. 동일 브랜드가 아닌 4번 사진은 비교 대상이지 해당 시공차 사진이 아니다. 시공 전후 관계나 샵이 직접 촬영했다는 사실을 이 사진 배열에서 추정하지 않는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "다음 출시 예상으로 끝나며 매장 CTA 없음.",
+    "claim_cautions": "해외 원화 가격과 국내 예상 금액 혼동 금지. 제원·출시일·전기차 모델 표현은 제조사 최신자료 확인 필요.",
+    "era_relation": "긴 문단·적은 이미지의 차량정보 유형. 동일 필자 단정 없이 현장 문체와 분리.",
+    "title": "BMW 5시리즈 풀체인지 신형 공개됐네? 520i, 530i 출시 정보 가격은?",
+    "url": "https://blog.naver.com/lucidwrap/223128619444",
+    "publication_date": "2023. 6. 14.",
+    "categoryNo": "23",
+    "inventory_index": 170,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 4,
+      "other_aligned_paragraph_elements": 39,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 6,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223126669814",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223126669814/sheet_01.jpg",
+      "게시물/223126669814/sheet_02.jpg"
+    ],
+    "photo_count": 57,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "718 박스터 GTS+출고 후 전체 PPF의 간결한 작업형 제목.",
+    "opening": "2년 출고 대기 고객의 애정과 저렴/빠름보다 품질을 원하는 고객상 강조.",
+    "voice_terms": "다 필요없어·싼마이·자랑 여기까지·광빨·야매 등 강한 비교어와 직접 화자.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 149개, 행길이 중앙값 21자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "대기 사연/가죽코팅 의뢰→탈거/커버링→본넷·미러·루프뒤·측면·도어·범퍼·라이트→옥타곤 소개/완성.",
+    "photo_observations": "박스터 GTS 앞 사선 완성형 대표를 거의 같은 구도로 반복한 뒤 5~6 빨간 실내, 7~8 외관, 9~11 스포일러·범퍼/램프 분리부품을 보여 준다. 12~37은 마스킹과 본넷·미러·트렁크·펜더·도어·범퍼·유리·라이트의 투명필름 공정으로, 22·27 작업자 손동작이 포함된다. 38부터 완성 전경을 시작해 후면 레터링, 램프, 주유구, 손잡이, 흡기구, 패널 경계를 흰 화살표로 짚는 사진을 모으고 마지막 앞 사선으로 마친다. 전체PPF는 색 변화 대신 필름이 드러난 작업 중 사진과 경계 디테일이 핵심 증거이며 실내 사진만으로 가죽코팅 실시를 시각 확증하지 않는다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 1개를 확인했다(48/49). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "10년 경험·1인 정성·근접 마감·저가 업장 대비가 길고 질문 CTA.",
+    "claim_cautions": "타사 비하·안쪽마감 못하는 업장 망함·단차 없음·고객 대기/만족은 사실 또는 공정 가이드로 수입 금지. 코팅은 PPF와 분리.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "포르쉐 718 박스터 GTS 출고 후 전체 ppf시공",
+    "url": "https://blog.naver.com/lucidwrap/223126669814",
+    "publication_date": "2023. 6. 12.",
+    "categoryNo": "20",
+    "inventory_index": 171,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          48,
+          49
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 249,
+      "other_aligned_paragraph_elements": 2,
+      "image_group_components": 1,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223123717950",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223123717950/sheet_01.jpg"
+    ],
+    "photo_count": 7,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "렉서스 RX풀체인지+350h/450h+출시 전 가격 알아봤어.",
+    "opening": "5세대 RX의 간판 SUV성과 사전계약/출시 일정을 설명.",
+    "voice_terms": "대안 없다·길고 낮고 넓어졌다, 제원 설명 중 짧은 요약행이 있는 정보체.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 15개, 행길이 중앙값 125자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "두 하이브리드 구분→350h/450h/500 성격→전면·후면/실내→엔진·크기→가격/추천.",
+    "photo_observations": "렉서스RX의 7개 사진은 풍경 속 주황색 SUV를 대표로 시작해 정면 주행, 자전거와 함께하는 생활 장면, 사람과 후면, 어두운 대시보드, 밝은 시트, 다시 앞 주행으로 끝난다. 샵 배경이나 시공 손동작은 없고 외관·실내·상품 이미지가 긴 정보 단락 사이에서 차종 설명을 보완한다. 대표와 마지막의 주황색 차는 비슷한 환경이지만 구도가 다르며 매장 시공 전후가 아니다. 모델별 제원과 이미지가 일치한다고 사진만으로 검증할 수 없고 본문의 RX350h 중복 표기 문제도 이미지가 해결해 주지는 않는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "라이프스타일·우아함 구매 추천으로 끝, 시공 문의 없음.",
+    "claim_cautions": "350h 엔진 설명에 중복 상충이 보이고 가격은 전망. 사양·일정·연비는 당시 글만으로 확정 금지.",
+    "era_relation": "정보형 긴 문단의 2023 패턴. 하이브리드 종류 풀이 방식은 쉬운 용어설명의 예지만 사실은 별도 검증.",
+    "title": "렉서스 RX 풀체인지 rx350h, rx450h+ 출시 직전 정보 가격까지 알아봤어",
+    "url": "https://blog.naver.com/lucidwrap/223123717950",
+    "publication_date": "2023. 6. 8.",
+    "categoryNo": "23",
+    "inventory_index": 172,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 0,
+      "other_aligned_paragraph_elements": 32,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 14,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223123336842",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223123336842/sheet_01.jpg",
+      "게시물/223123336842/sheet_02.jpg"
+    ],
+    "photo_count": 37,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "GV70 크롬죽이기 가격+어이없는 사실로 강한 주목.",
+    "opening": "15만원 저가 실패 고객 인용과 재방문 사례를 길게 제시.",
+    "voice_terms": "야매·돈따라·궁둥이·감쪽같죠의 강한 구어. 범위는 목록, 크롬딜리트는 쉽게 정의.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 118개, 행길이 중앙값 20.5자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "가격 문제→시공 부위→몰딩/앞하단/랙/손잡이 분해→전후·완성 부위 순회.",
+    "photo_observations": "GV70 정면을 대표로 사용하고 2~9에서 앞 하단, 사이드 몰딩, 창 테두리, 루프레일, 손잡이, 뒤 범퍼 등 기존 크롬 부위를 흰 화살표로 차례로 지목한다. 10~19에서는 창틀 마스킹, 전면 하단 변화, 루프레일 필름과 분리 손잡이의 작업을 보여 준다. 20~34 결과는 전측면 전경→앞 하단→창틀/레일→손잡이→측면몰딩→뒤 범퍼로 시공 범위를 다시 순회한다. 비슷한 부위를 전후로 되돌려 보는 배치가 부분 작업 범위를 이해시키며 전체 차체 색 변화의 예로 쓰면 안 된다. 마지막 두 배너와 별도 연락판의 지도까지 확인했다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 3개를 확인했다(3/4; 5/6; 7/8). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "경력10년·정비·가장자리 마감·확대샷으로 프리미엄 설득.",
+    "claim_cautions": "저가=불량 단정·고객 인용·15만원·10년·현재 브랜드 점유율은 검증 없이 재사용 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "제네시스 GV70 크롬죽이기 가격 어이없는 사실",
+    "url": "https://blog.naver.com/lucidwrap/223123336842",
+    "publication_date": "2023. 6. 8.",
+    "categoryNo": "19",
+    "inventory_index": 173,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          3,
+          4
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          5,
+          6
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          7,
+          8
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 193,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 3,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223120155558",
+    "classification": "부분랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223120155558/sheet_01.jpg"
+    ],
+    "photo_count": 15,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "벨로스터N+튜닝+트렁크 카본 랩핑으로 짧고 명확.",
+    "opening": "차량 의미와 트렁크 포인트 의뢰를 소개한 뒤 작은 작업도 기술차 난다고 설명.",
+    "voice_terms": "직업병·별미·감성마력·짠, 자기 작업 과정의 개인적 감상.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 70개, 행길이 중앙값 20.5자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "작업 범위→네 파츠 탈거→3M카본 부착/마감→현대 엠블럼만 재장착→근접 결과.",
+    "photo_observations": "첫 사진은 벨로스터의 카본 질감 트렁크 근접이며 두 번째부터 차량 앞 사선·정면으로 전체 맥락을 제공한다. 4~6 흰 트렁크와 기존 레터링, 7 필름이 걸쳐진 뒤 정면, 8~12 카본으로 바뀐 뒤 정면과 엠블럼·램프 주변 근접으로 매우 짧게 끝낸다. 작업 중 사진은 7번 한 장이 핵심이고 결과 사진이 더 많다. 같은 뒷부분을 정면→사선→가까운 결무늬로 반복해 부분랩핑의 포인트를 강조한다. 이 배열은 본넷 공정 등 보이지 않는 절차를 추가로 상상할 근거가 아니며 배너/지도 제외 현장사진12장이다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "작업 경험·정비 지식·부분 시공 선택폭을 문의로 연결.",
+    "claim_cautions": "카본 랩핑을 실제 카본 부품/실제 출력 상승으로 해석 금지. 파츠 재장착 여부는 고객 선택이라는 구체 분기.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벨로스터N 튜닝, 트렁크 카본 랩핑",
+    "url": "https://blog.naver.com/lucidwrap/223120155558",
+    "publication_date": "2023. 6. 4.",
+    "categoryNo": "19",
+    "inventory_index": 174,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 115,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223117330291",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223117330291/sheet_01.jpg"
+    ],
+    "photo_count": 34,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "G63+블랙PPF 크롬죽이기+가격 대비 퀄리티 끝판왕.",
+    "opening": "더워지는 날씨에서 핫한 지바겐으로 연결하고 익숙해진 물건의 밋밋함 비유.",
+    "voice_terms": "따따블·광빨·A~Z, 품질 체크4항목으로 독자 평가 기준 제시.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 128개, 행길이 중앙값 22.5자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "크롬 범위/탈거→클레잉→랩플릭 미러블랙 설명/비교→개별파츠·리벳→타이어커버→전후.",
+    "photo_observations": "흰 G63 앞 사선으로 시작해 2~4 전면 전경과 5~12 은색 범퍼 장식·스페어타이어 커버 분리, 테이블 위 부품과 손으로 청소하는 장면을 제시한다. 13~21 검은 필름을 놓은 모습·광택·재조립·커버 부착 과정을 거쳐 22~31 범퍼 네 모서리, 미러, 스페어 커버 결과를 보여 준다. 28 은색 커버와 29~31 검정 커버는 글 후반의 비교 역할을 하므로 전체 배열이 완전한 촬영 시간순은 아니다. 검정색 변화는 보이지만 PPF 여부는 본문 제품·시공 명시를 근거로 분류해야 한다. 테이블 부품 비교와 손으로 경계를 가리키는 컷이 범위 설명을 돕는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "필름/마감/기포/이질감 네 항목과 탈거 숙련도를 상담으로 연결.",
+    "claim_cautions": "크롬죽이기여도 PPF라고 본문 명시. 보호·광도·가격우월/십중팔구 후회·10년 주장은 검증 필요. 모든 크롬죽이기를 랩핑으로 자동분류 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벤츠 지바겐 G63 AMG 블랙 PPF 크롬죽이기 가격 대비 퀄리티 끝판왕",
+    "url": "https://blog.naver.com/lucidwrap/223117330291",
+    "publication_date": "2023. 6. 1.",
+    "categoryNo": "20",
+    "inventory_index": 175,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 202,
+      "other_aligned_paragraph_elements": 3,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223115572556",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223115572556/sheet_01.jpg",
+      "게시물/223115572556/sheet_02.jpg"
+    ],
+    "photo_count": 59,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "GLS600 가격방어+전체PPF/앞유리돌빵 윈드쉴드 긴 제목.",
+    "opening": "2.5~3억원·듀오톤 옵션값과 신차 비닐로 가치보존 동기 강조.",
+    "voice_terms": "먹고 자도 될 공간·시간 갈아넣어·노크, 긴 고객 요청 설명이 공정에 앞선다.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 176개, 행길이 중앙값 22.5자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "일부 탈거만 허용→범퍼/본넷/도어/뒤/필러/미러/루프→유리퓨전→옥타곤 완료 근접.",
+    "photo_observations": "마이바흐 GLS 앞 사선 대표 뒤 엠블럼·전면·유리·측면·신차 실내·뒤 사선을 묶어 입고 상태를 소개한다. 9~36은 전면 마스킹→범퍼 필름→펜더·본넷·도어·뒤 범퍼·필러·라이트·미러의 순서이며 17·20~22 실제 손동작을 보인다. 37~42 루프/앞 유리 작업은 별도 범위로 묶인다. 43~56 완성 전경과 그릴 옆 모서리·라이트·미러·패널 경계·엠블럼을 세부 확대한다. 최소 탈거 요청으로 바깥 마감한 곳을 설명하는 본문이 있어 모든 경계가 안쪽 마감이라는 일괄 판정은 금지된다. 비슷한 전면 전경이 앞뒤에서 되풀이되지만 중간 디테일이 구체적 범위를 채운다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "고객 희망에 맞춘 무탈거·시간투입·맞춤 솔루션.",
+    "claim_cautions": "무탈거 범퍼의 일부는 가장자리 마감이라고 한계를 밝힌 중요한 예외. 필수탈거/모든안쪽마감을 일반화 금지. 가격·비산·품질성능은 별도 확인.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벤츠 gls600 마이바흐 가격 방어 최고의 선택은 전체 PPF와 자동차 앞유리 돌빵 예방 윈드쉴드",
+    "url": "https://blog.naver.com/lucidwrap/223115572556",
+    "publication_date": "2023. 5. 30.",
+    "categoryNo": "20",
+    "inventory_index": 176,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 294,
+      "other_aligned_paragraph_elements": 2,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223112263458",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223112263458/sheet_01.jpg",
+      "게시물/223112263458/sheet_02.jpg"
+    ],
+    "photo_count": 39,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "미니JCW+범퍼 본넷PPF+클리프디자인 광도는 덤.",
+    "opening": "기존 황변·스톤칩 문제를 먼저 보여주며 재시공 제품 선택 이유 설명.",
+    "voice_terms": "밥먹고 탈거10년·광빨·사진 눌러보세요, 황변을 누렇게 변하는 현상으로 풀이.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 108개, 행길이 중앙값 22.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "황변/돌빵→에어덕트탈거/클레잉→라이트필름제거→범퍼→본넷→라이트/A필러→야외 완성 근접.",
+    "photo_observations": "대표는 매장 밖 검정 미니JCW 전측면이다. 실내 입고 전경 뒤 5~9 손가락으로 도장 손상을 짚고 10~17 본넷 흡기구·로고·몰딩 분리와 세척, 18~26 범퍼/본넷/라이트/앞유리 필름 공정을 배치한다. 27~29 실내 결과를 먼저 보여 준 후 30~36 매장 밖 자연광의 본넷 반사·앞 범퍼·정면으로 마무리한다. 앞부분 보호 작업답게 후면 전체 시공 사진은 없고 앞쪽 구도를 집중 반복한다. 실내 조명과 야외 나무 반사를 함께 보여 주지만 광택 수치나 향후 보호성능은 이를 근거로 정량화할 수 없다. 끝 3개는 연락 배너·지도이다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "프리미엄 필름의 광도·내구성과 꼼꼼한 마감으로 컨택 권유.",
+    "claim_cautions": "옥타곤의 내구성/방오/수명·저가 제품 인과·고객 새차 반응·경력은 별도 검증. 황변 사진만으로 제품품질/원인 확정 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "미니쿠퍼 JCW 범퍼 본넷 PPF, 클리프디자인의 광도 표현은 덤",
+    "url": "https://blog.naver.com/lucidwrap/223112263458",
+    "publication_date": "2023. 5. 26.",
+    "categoryNo": "20",
+    "inventory_index": 177,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 178,
+      "other_aligned_paragraph_elements": 2,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223110772659",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223110772659/sheet_01.jpg",
+      "게시물/223110772659/sheet_02.jpg"
+    ],
+    "photo_count": 48,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "강남+색상변경 무광랩핑+X5M 결과.",
+    "opening": "전후 선공개 후 화이트→사틴블랙, 완전 무광은 부담이라는 고객 인용.",
+    "voice_terms": "실물깡패·넘사벽·웅장한 빵·불철주야, 시간 경과를 중계.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 122개, 행길이 중앙값 21.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "최소탈거 요청→휀다/본넷/도어→새벽 트렁크→다음날 뒤·범퍼무탈거→루프→라이트PPF→완성.",
+    "photo_observations": "첫 장은 매장 밖 사틴블랙 X5M 측전면으로, 2~3 흰색과 사틴블랙 정면을 인접 배치해 초반부터 변화를 약속한다. 4~5 흰차 입고 후 펜더→본넷→도어·뒤 펜더→트렁크→범퍼→루프 순으로 작업 과정이 길게 이어지고 분리 부품13번과 안쪽 경계8~9가 세부 설명을 돕는다. 34~35 라이트 PPF 공정 뒤 완성 뒤 사선·라이트 가장자리·측면·정면을 보여 주고 44~45 다시 외부 자연광으로 끝낸다. 본문의 최소 탈거 요청은 사진상 일부 탈거와 양립하며 ‘완전 무탈거’로 확대하면 안 된다. 앞뒤 실내/실외 전경 반복은 조명별 질감 역할을 한다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "제약 안에서도 품질·2박3일 집중·맞춤 가격/컨설팅.",
+    "claim_cautions": "2박3일은 이 사례 일정이지 표준아님. 라이트PPF 혼합·고객 직접발언·새벽작업 사실 전이 금지. 탈거 여부는 작업별 판단.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "강남 자동차 색상변경 무광 랩핑으로 BMW X5M 익스테리어 UP",
+    "url": "https://blog.naver.com/lucidwrap/223110772659",
+    "publication_date": "2023. 5. 24.",
+    "categoryNo": "18",
+    "inventory_index": 178,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 208,
+      "other_aligned_paragraph_elements": 2,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223106713842",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223106713842/sheet_01.jpg",
+      "게시물/223106713842/sheet_02.jpg"
+    ],
+    "photo_count": 56,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "송파+전체PPF+97년식 F355+가치보존.",
+    "opening": "희귀 소장차 의뢰에 감개무량한 대표 소회로 시작.",
+    "voice_terms": "한땀한땀·낭만끝판왕·눈 피로·물바다, 구조 설명과 현장 감상.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 149개, 행길이 중앙값 21자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "광택후→앞휀다/도어→엔진커버 보호/개별컷→본넷/팝업라이트→루프필러 한장→측후면/범퍼→완성.",
+    "photo_observations": "빨간 F355의 팝업 라이트를 올린 앞 사선을 대표로 쓰고, 2~9 정면·측면·엔진커버의 구멍 구조·레터링 등 올드카의 형태를 소개한다. 10~36 펜더·도어·엔진커버·본넷·범퍼·필러·루프에 젖은 필름이 올라간 장면을 연속 제시하며 엔진실 위 수건15번과 작업자 손28~29번이 해당 구조에 맞춘 공정을 보여 준다. 37 이후 완성 전경 사이에 루버, 도어/유리 경계, 팝업 라이트, 미러, 뒤램프의 근접을 넣는다. 팝업 라이트 닫힘·열림을 모두 보여 주는 구성이 차종 고유 특징이며 모든 차에 반복할 정형 사진목록은 아니다. 필름 성능은 사진만으로 확정하지 않는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "희귀 차 구조 대응·엔진룸 커버링·안쪽마감 근접으로 신뢰 형성.",
+    "claim_cautions": "랩플릭 최우수 TPU·충격/황변/힐링·희귀대수/고객만족은 별도 근거. 원본사진 없으므로 사진 제외이유 추정 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "송파 전체 ppf 시공으로 페라리 F355(97년식) 가치 보존하기",
+    "url": "https://blog.naver.com/lucidwrap/223106713842",
+    "publication_date": "2023. 5. 19.",
+    "categoryNo": "20",
+    "inventory_index": 179,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 253,
+      "other_aligned_paragraph_elements": 1,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 70,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223102890197",
+    "classification": "전체랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223102890197/sheet_01.jpg",
+      "게시물/223102890197/sheet_02.jpg"
+    ],
+    "photo_count": 54,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "Z4+사틴블랙3M+다운포스 더하기의 감각형.",
+    "opening": "전후 선공개→화이트도 좋지만 개인화하고 싶은 고객으로 연결.",
+    "voice_terms": "키야·입떡·옷입는다·거두절미, 반무광 정의와 Point 문장.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 127개, 행길이 중앙값 23자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "전면범퍼 탈거/오버랩 계획→범퍼 완성/조립→본넷→측면→후면→전체·미러유광 근접.",
+    "photo_observations": "Z4 사틴블랙 앞 사선 대표 뒤 흰색/검정 정면2~3번의 대비를 먼저 보여 준다. 4~7 흰차 전경 후 앞 범퍼를 분리한8~11번, 필름을 나눠 붙이는12~16번, 본넷·옆면·도어·뒤 범퍼 공정으로 진행한다. 32~48 완성 전경과 앞 흡기구·도어 경계·손잡이·뒤 모서리·미러 등을 번갈아 배치한다. 오버랩 설명이 있는 범퍼의 여러 근접은 한 장 시공의 일괄 원칙을 반박하는 실제 사례이다. 50~52는 992·맥라렌·노란 박스터의 다른 글 링크 배너로, Z4 현장사진이나 작업내역으로 세면 안 된다. 후반 전경 반복은 색과 윤곽을 재확인하는 기능이다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "정비숙련·사전 공정계획·포트폴리오 둘러본 뒤 노크.",
+    "claim_cautions": "오버랩이 필요한 범퍼를 명시해 무조건 한장 원칙 예외. 다운포스는 외관 인상으로 고쳐야 함. 경력·99%·고객 와 발언 재사용 금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "BMW Z4 20i 랩핑, 사틴블랙 3M 랩핑지로 다운포스 더하기",
+    "url": "https://blog.naver.com/lucidwrap/223102890197",
+    "publication_date": "2023. 5. 15.",
+    "categoryNo": "18",
+    "inventory_index": 180,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 220,
+      "other_aligned_paragraph_elements": 0,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 63,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223101152859",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223101152859/sheet_01.jpg",
+      "게시물/223101152859/sheet_02.jpg"
+    ],
+    "photo_count": 58,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "제거후+에이버리슈프림+재규어XKR 재시공.",
+    "opening": "전후 결과 선공개→2년 방치로 열화된 고객 대화→손상 발견.",
+    "voice_terms": "낭만끝판왕·롤백·짠·감쪽같죠, 고객과 작업자 직접 대화 삽입.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 117개, 행길이 중앙값 24자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "열화/잔사·도장손상→샌딩→브라운제안→마스킹/부식볼트→본넷/뒤/도어/범퍼→유리막→근접.",
+    "photo_observations": "브라운 재규어 완성 대표 뒤 파란색 입고/브라운 완료를 2~3에서 직접 대비한다. 6~20은 기존 필름 열화·뜬 경계·오염·제거 중 장면을 손가락과 클로즈업으로 길게 설명한다. 21~42 펜더·본넷·도어·트렁크·범퍼의 갈색 필름 부착과 작업자 자세를 보이고24번 색상칩도 끼워 넣는다. 43~55 완성 전경→그릴/덕트→옆면→트렁크 모서리·손잡이·필러→전체로 돌아간다. 평범한 색상변경보다 제거·바탕면 문제에 사진 비중을 준 글이며 파랑이 제거 전 필름인지 원도장인지 각각은 본문 명시로 해석해야 한다. 마지막 지도는 후대 글과 다른 형태여서 현재 위치 확인 자료로 쓰지 않는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "상태에 따라 달라지는 난이도와 10년 경험, A~Z 컨설팅.",
+    "claim_cautions": "랩핑과 유리막 혼합. 방치기간·손상원인·샌딩 복원과 접착잔사 성능을 새 작업에 전이 금지. 샌딩/폴리싱 용어 혼용도 보완 필요.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "자동차 랩핑 제거 후 에이버리 랩핑지 슈프림으로 재시공한 재규어 XKR",
+    "url": "https://blog.naver.com/lucidwrap/223101152859",
+    "publication_date": "2023. 5. 13.",
+    "categoryNo": "18",
+    "inventory_index": 181,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 192,
+      "other_aligned_paragraph_elements": 5,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 81,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223092787618",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223092787618/sheet_01.jpg"
+    ],
+    "photo_count": 5,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "K8 하이브리드 뭐바뀜?+페이스리프트 소식 의문.",
+    "opening": "그랜저 결함과 K8 판매 회복 추세·기존 디자인 충격 회상.",
+    "voice_terms": "꾸역꾸역·존버·페리아닌페리, INFO제원목록과 긴 의견문단.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 25개, 행길이 중앙값 48자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "판매/옵션추가→가격/제원목록→연식변경→페리 미공개→다음연식 전망.",
+    "photo_observations": "대표는 K8 뒤램프를 강조한 야간 광고 장면이다. 2번과4번은 동일한 노을 속 앞 사선 주행 이미지를 반복하고, 3번은 어두운 바닥의 상부 차량, 5번은 노을 속 뒤 주행으로 끝난다. 5장 모두 차종 홍보 이미지이며 샵 시공과 관련된 과정·마감 사진은 없다. 동일 이미지 재사용이 실제로 관찰되지만 정보가 추가되는 반복이라고 단정할 근거는 약하다. 하이브리드 제목과 본문의 가솔린/LPG 제원 혼재는 이 사진만으로 해결할 수 없으며 신규 글의 사실이나 근거로 옮기면 안 된다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "차기 변화 기대, 시공 CTA 없음.",
+    "claim_cautions": "하이브리드 제목과 가솔린/LPG V6 목록의 범위 불일치. 판매50%·가격·연비·출시예상 재검증 필요.",
+    "era_relation": "작업형과 다른 정보체. 2026 초안에는 제목-실제범위 일치 반례로 활용.",
+    "title": "2023 K8 하이브리드 정보 뭐가 바뀌었나 살펴볼까? 페이스리프트 소식은?",
+    "url": "https://blog.naver.com/lucidwrap/223092787618",
+    "publication_date": "2023. 5. 3.",
+    "categoryNo": "23",
+    "inventory_index": 182,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 3,
+      "other_aligned_paragraph_elements": 41,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 8,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223083773219",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223083773219/sheet_01.jpg",
+      "게시물/223083773219/sheet_02.jpg"
+    ],
+    "photo_count": 54,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "E220d 카브리올레+사틴다크그레이+랩핑 시공.",
+    "opening": "메탈릭퍼플→다크그레이 완성 선공개와 대전 재방문 사연.",
+    "voice_terms": "롤백·새옷·짠·응어리날아감, 작업INFO목록 뒤 짧은 공정 중계.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 118개, 행길이 중앙값 19.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "기존제거→원색→탈거/본넷/범퍼→옆/트렁크→다음날뒤→크롬/라이트/데칼→완성.",
+    "photo_observations": "대표는 은회색 벤츠 정면, 2~4에는 보라색 기존 랩핑→파란 원차체→은회색 완성을 연속 배치한다. 5~15 보라 필름 제거·엠블럼 분리·바탕면 청소, 16~30 새 필름의 본넷·범퍼·측면·트렁크 순으로 이어진다. 31~38 완성 전경과 경계 근접 뒤39~42 측면 데칼 부착 과정을 별도 추가한다. 43~51은 지붕을 닫거나 연 모습, 매장 밖 도로와 넓은 야외 공간을 번갈아 보여 준다. 전경 반복은 조명·오픈탑 상태 차이를 보여 주는 기능이 있으나 모든 비슷한 컷을 기본 의무로 삼지 않는다. 세 단계 색 변화는 본문 설명과 결합해 읽어야 한다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 2개를 확인했다(45/46; 48/49). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "한 차량 집중·안쪽마감·멀리서 재방문·컨설팅.",
+    "claim_cautions": "PPF·유리막·랩핑 혼합. 한차량집중 원칙의 현재성·재방문/감정·제품명은 새 근거 필요.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벤츠 e220d 카브리올레 사틴다크그레이 랩핑 시공",
+    "url": "https://blog.naver.com/lucidwrap/223083773219",
+    "publication_date": "2023. 4. 24.",
+    "categoryNo": "18",
+    "inventory_index": 183,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          45,
+          46
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          48,
+          49
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 175,
+      "other_aligned_paragraph_elements": 10,
+      "image_group_components": 2,
+      "video_components_not_played": [
+        {
+          "block": 75,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223078494886",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223078494886/sheet_01.jpg"
+    ],
+    "photo_count": 10,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "싼타페MX5 예상도 진짜?+출시일 가격 알아봄.",
+    "opening": "사진출처 뉴욕맘모스 후 스페어타이어 미적용 아쉬움.",
+    "voice_terms": "폼미친·비빌만한·물들어올때 노젓기, 경쟁차 수치와 의견 혼합.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 17개, 행길이 중앙값 96자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "예상도/스파이샷→뒤디자인→쏘렌토판매비교→출시소문→예상가격/차체.",
+    "photo_observations": "첫 장이 싼타페 후측면 선화 스케치인 정보형 게시물이다. 2~3 위장막 차량의 앞뒤 스파이샷, 4~6 서로 다른 색의 뒤 사선 예상도, 7~9 기존/예상 모델 또는 앞뒤를 붙인 비교 화면, 10 전면 렌더링으로 구성된다. ‘이전/이후’처럼 보이는 병렬은 신차 디자인 예상 비교이지 실제 랩핑 전후가 아니다. 샵 현장·작업자·필름 사진이 없고 시공 공정 순서를 분석할 수 있는 자료가 아니다. 같은 뒤 사선 반복은 예상 색상과 디자인 차이를 설명하는 용도이며 실제 출시 외형이나 제원을 확정하는 증거로 취급하지 않는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "공도에서 만나길 기대하며 종료.",
+    "claim_cautions": "스파이샷 기반 예상·판매수치·8월소문·가격인상은 당시 자료. 렌더링을 시공실사로 다루지 않음.",
+    "era_relation": "긴 뉴스형; 소문임을 밝힌 문장과 확립 추정이 혼재하므로 확정도 구분만 참고.",
+    "title": "싼타페 풀체인지 mx5 예상도 이번엔 진짜네 ? 출시일이랑 가격 알아봄",
+    "url": "https://blog.naver.com/lucidwrap/223078494886",
+    "publication_date": "2023. 4. 18.",
+    "categoryNo": "23",
+    "inventory_index": 184,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 2,
+      "other_aligned_paragraph_elements": 37,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223078494365",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223078494365/sheet_01.jpg"
+    ],
+    "photo_count": 32,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "BMW 크롬죽이기+돌빵/본넷·생활보호PPF 모두 열거.",
+    "opening": "5시리즈 차종만으로 고속주행 즐김을 단정하고 수리비 걱정으로 전개.",
+    "voice_terms": "필름아끼는법모름·밟으세요·그집은루시드랩, INFO불릿과 부위별생활상황.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 148개, 행길이 중앙값 19.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "본넷/라이트/범퍼→트렁크리드/주유구/미러→크롬몰딩/필러→전후·완료.",
+    "photo_observations": "BMW5시리즈 앞 사선 대표 뒤 정면·창틀의 기존 크롬을 보여 준다. 6~16 앞부분 마스킹·본넷·라이트·범퍼 PPF 공정을 묶고17~20 뒤 범퍼와 도어·미러에 작업하는 사람의 사진을 이어준다. 21~24 창 테두리 및 뒤 사선 결과,25~29 본넷·라이트·앞 전경으로 끝난다. 크롬죽이기와 프론트/생활보호PPF가 한 글에 묶여 있어 검정 창틀 결과를 투명PPF 결과로 오인하지 않게 범위를 구별해야 한다. 전면은 젖은 필름 과정, 창틀은 색 변화 근접으로 서로 다른 시각 증거를 사용한다. 30~32 배너·지도는 작업사진이 아니다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "A~Z1인·AS재방문없음·안쪽마감으로 문의.",
+    "claim_cautions": "차종만으로 운전습관 추론금지. 7종 구성은 해당 사례. 랩핑+PPF 혼합·안전하게 밟으라는 보장·절대AS없음 표현 재현금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "BMW 크롬죽이기, 자동차 돌빵 스크래치 방지를위한 본넷 PPF와 생활보호PPF 시공까지 끝",
+    "url": "https://blog.naver.com/lucidwrap/223078494365",
+    "publication_date": "2023. 4. 18.",
+    "categoryNo": "20",
+    "inventory_index": 185,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 212,
+      "other_aligned_paragraph_elements": 12,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223074036559",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223074036559/sheet_01.jpg"
+    ],
+    "photo_count": 8,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "2023 GV80쿠페 콘셉트 떴다+가격출시일.",
+    "opening": "제네시스하우스 실물공개 장소/날짜와 기대.",
+    "voice_terms": "크·예술작품·긴장해야·칼갈았다, 개인 기대가 길게 나옴.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 16개, 행길이 중앙값 121.5자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "전면→쿠페측면/카본루프→뒤/스포일러→실내→파워트레인/예상가격/출시.",
+    "photo_observations": "GV80쿠페 콘셉트의 주황색 측면을 같은 주황 배경에 놓은 사진이 대표이다. 뒤이어 산 배경 전측면, 트랙 측면·높은 뒤 사선·어두운 뒤 주행, 실내 버킷시트, 휠, 헬멧을 실은 실내를 보여 준다. 8개 모두 콘셉트카의 디자인·스포츠 이미지 소개이며 랩핑이나 PPF 현장사진이 아니다. 외관 전체→사용 맥락→실내/휠 디테일이라는 정보글 배열은 관찰되지만 시공 순서로 재해석하지 않는다. 실내 헬멧 사진은 스포츠 분위기를 전달하며 주행성능 수치를 검증하지 않는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "양산차 실물 궁금함으로 마침.",
+    "claim_cautions": "콘셉트 소재/디자인을 양산확정으로 옮기지 않음. 예상가격·생산일은 당시 전망.",
+    "era_relation": "긴 정보/감상형. 구조화된 현장 공정 대신 외관 부위 순회라는 유형 차이.",
+    "title": "2023 제네시스 GV80 쿠페 콘셉트 떴다! 가격이랑 출시일 살펴봄",
+    "url": "https://blog.naver.com/lucidwrap/223074036559",
+    "publication_date": "2023. 4. 14.",
+    "categoryNo": "23",
+    "inventory_index": 186,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 3,
+      "other_aligned_paragraph_elements": 37,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 11,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223072433932",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223072433932/sheet_01.jpg",
+      "게시물/223072433932/sheet_02.jpg",
+      "게시물/223072433932/sheet_03.jpg"
+    ],
+    "photo_count": 79,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "기존제거·재작업+고스트펄유광 맥라렌570S.",
+    "opening": "전후선공개와 출력제원→노란랩핑 싫증→클래식화이트 펄 요청.",
+    "voice_terms": "상상현실·새수트·양카·믿으세요, 주인공형 작업자와 질문답변.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 212개, 행길이 중앙값 19.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "기존제거/잔사→INFO범위→본넷/휀다/도어→내장재탈거 이유(미러)→블랙PPF루프→미러/라이트→실내외완성.",
+    "photo_observations": "맥라렌의 문을 올린 고스트펄 완성 모습이 대표이고 노랑 기존→흰 계열 완료 정면 비교가2~3에 놓인다. 4~15 기존 노랑 필름과 제거된 회색 면, 지적하는 손과 손상 근접을 먼저 보이며16~49 새 필름을 본넷·펜더·측면·범퍼·도어 안쪽까지 붙이는 긴 작업 기록으로 이어진다. 50~59 루프와 필러의 검정 PPF 공정, 분리 미러 비교,60~62 라이트 공정이 별도 등장한다. 63~76 완성 전경, 낮은 흡기구와 문 경계, 루프, 야외 펄색 근접, 문을 올린 앞뒤로 끝난다. 79개 중 후미3개는 연락/지도. 매끄럽게 끝난 차만이 아니라 제거 문제와 복잡한 형상을 설명하는 컷의 비중이 큰 사례이다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "슈퍼카경험·내장 탈거까지 구조이해·색상/포인트 제안.",
+    "claim_cautions": "전체랩핑/블랙PPF/라이트PPF/코팅 혼합. 건습식 차이를 서술하지만 모든제품 공통 규칙아님. 고객사연·실적·보호보장 이전금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "기존 자동차 랩핑 제거 후 재작업, 고스트펄 유광 맥라렌 570S",
+    "url": "https://blog.naver.com/lucidwrap/223072433932",
+    "publication_date": "2023. 4. 12.",
+    "categoryNo": "18",
+    "inventory_index": 187,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 329,
+      "other_aligned_paragraph_elements": 17,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 115,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223068069966",
+    "classification": "차량정보",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223068069966/sheet_01.jpg"
+    ],
+    "photo_count": 10,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "2023 소나타디엣지 공식공개?+가격/출시 알아봄.",
+    "opening": "공개와 모빌리티쇼·커뮤니티호평을 바탕으로 디자인 변화.",
+    "voice_terms": "가스라이팅·메기·캬·물들어올때, 랩핑업자 관점의 범퍼 난도 짧게 삽입.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 22개, 행길이 중앙값 81.0자. 시공글의 촘촘한 가운데 정렬·의미 단위 줄바꿈보다 긴 정보 문단을 사용하고 사진 사이에 여러 문장의 설명을 둔다. 기본 정렬이 중심이며 일부 소제목만 가운데 정렬된다. 수치는 관찰값이지 작성 목표가 아니다.",
+    "process_result_flow": "전면/N라인→패스트백뒤→실내→예상가격/출시→차기전기차 추정.",
+    "photo_observations": "쏘나타 디엣지 정보글은 차량 전면 절반을 잘라 보인 빨간 차 이미지가 첫 장이다. 흰 차 앞 사선, 빨간 차 주행, 정면 주행, 뒤 정면과 높은 후면 주행으로 외관 디자인을 먼저 다룬다. 7~8 디스플레이 근접과 실내 전경을 붙이고9~10 멀리 보이는 해안도로 주행과 측면 전경으로 끝낸다. 10장 모두 신차 홍보/정보 사진이며 시공 전후나 루시드랩 현장 작업의 근거가 아니다. 같은 차의 다른 시점은 외관·실내 정보 전개에 맞춰 배치했지만 당시 원본 후보나 선택 배제 이유는 확인할 수 없다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "실물영접 기대, 매장문의 없음.",
+    "claim_cautions": "날짜·요일 표현·민심·마지막내연기관 추정 검증필요. 공개사진만으로 실제시공 난도 확정하지 않음.",
+    "era_relation": "정보체에서도 시공자 시점 한문장 등장하나 실제 시공 사례 아님. 유형별 경계 유지.",
+    "title": "2023 소나타 디엣지 공식 공개 떳네? 가격이랑 출시일 알아봤는데",
+    "url": "https://blog.naver.com/lucidwrap/223068069966",
+    "publication_date": "2023. 4. 7.",
+    "categoryNo": "23",
+    "inventory_index": 188,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 4,
+      "other_aligned_paragraph_elements": 47,
+      "image_group_components": 0,
+      "video_components_not_played": [
+        {
+          "block": 13,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223066167441",
+    "classification": "전체랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223066167441/sheet_01.jpg"
+    ],
+    "photo_count": 31,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "K8색상변경+기막힌랩핑+(스노우화이트펄아님) 대비 제목.",
+    "opening": "전후선공개→그레이 변화요구→3M사틴화이트/카본포인트INFO.",
+    "voice_terms": "쥐색·밤바·짠·이쾌락, 고객 미안 발언과 감탄 가상반응 사용.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 138개, 행길이 중앙값 20.0자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "60여삼각그릴 난도 설명→본넷/휀다/루프/트렁크→측면/카본부품→앞범퍼 디테일→완성.",
+    "photo_observations": "사틴화이트 K8 정면 대표 뒤 기존 어두운색/흰색 전측면2~3번을 인접해 보여 준다. 본넷4번 다음 기존 그릴5~6번으로 되돌아가는 등 전체 사진은 엄밀한 시간순이 아니다. 7~16 본넷·펜더·루프·트렁크·측면 공정 후17~20 복잡한 전면 그릴과 범퍼를 마스킹하고 흰 필름을 붙인 모습을 집중한다. 21~28 앞뒤 완성 전경과 라이트·전면 근접으로 마감한다. 이 차의 넓고 복잡한 전면 형태가 공정 서사의 중심이며 카본 포인트는 본문 범위와 대응해 설명해야 한다. 반복 정면은 전후·그릴 작업·완성 역할을 나눠 갖지만 단순 수량 목표로 반복할 근거는 아니다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "그릴난도를 메인사례로 집중하고 원하는 색질감 현실화 상담.",
+    "claim_cautions": "그릴60개·한판·고객발언·모든색상가능 주장 근거필요. 사틴화이트와 순정펄의 제품차이는 실제제품명으로 유지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "K8 색상 변경 기막힌 차량 랩핑 (스노우 화이트 펄 아님)",
+    "url": "https://blog.naver.com/lucidwrap/223066167441",
+    "publication_date": "2023. 4. 6.",
+    "categoryNo": "18",
+    "inventory_index": 189,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 202,
+      "other_aligned_paragraph_elements": 8,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223063996230",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223063996230/sheet_01.jpg",
+      "게시물/223063996230/sheet_02.jpg"
+    ],
+    "photo_count": 43,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "스크래치방어+전체PPF+타이칸4S.",
+    "opening": "신차가격과 차종기반 고속운행 추측→보호필요성을 길게 설명.",
+    "voice_terms": "마음놓고밟으세요·언박싱·숨막히는마감, 목록형 범위와 질문 존대.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 161개, 행길이 중앙값 21자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "탈지/본넷→휀다/도어/크롬→무탈거범퍼/뒤→실내디스플레이·하이그로시→완성·레터링도색.",
+    "photo_observations": "흰 타이칸 앞 사선 대표 후 앞뒤 입고 전경·라이트로 시작한다. 5~20 본넷·펜더·측면·앞뒤 범퍼 투명필름 작업을 손동작과 마스킹으로 보여 준 뒤21~30 실내 계기판·대시보드·송풍구 패널의 보호 필름 장면을 한 묶음으로 둔다. 31~40 완성 전경 사이에 필러 경계·본넷 엠블럼·검정 레터링·램프/범퍼 근접을 삽입한다. 외관과 실내 PPF는 범위가 다르며 레터링/크롬 관련 추가 작업은 해당 본문에 명시된 범위만 사실로 사용할 수 있다. 동일 흰색에서 변화가 미묘하므로 시공 중 필름과 경계 설명 컷이 중요한 역할을 한다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "고객 무탈거 요청 조정·시공자 보람·가격/필름컨설팅.",
+    "claim_cautions": "PPF+크롬+도색 혼합. 손상완전해결·차종운전습관 추론·제품최상급·엔진길들이기/고속유도 표현 재현금지. 디스플레이습식은 새작업 확인필수.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "자동차 스크래치 방어를위한 전체 ppf 시공 진행된 포르쉐 타이칸 4s",
+    "url": "https://blog.naver.com/lucidwrap/223063996230",
+    "publication_date": "2023. 4. 4.",
+    "categoryNo": "20",
+    "inventory_index": 190,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 251,
+      "other_aligned_paragraph_elements": 8,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223058781965",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223058781965/sheet_01.jpg"
+    ],
+    "photo_count": 30,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "모델Y+사이버틱한 색상 선택+(3M랩핑지).",
+    "opening": "전후 선공개와 차종 바꿀 때마다 오는 단골, 반무광/사이버감 두 요구.",
+    "voice_terms": "게임세계관·간지·AtoZ·짠, 사틴을 괄호로 반무광 설명.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 117개, 행길이 중앙값 20자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "INFO범위→다수탈거→본넷/도어/후면→넓은후면한판/범퍼→PPF/바디킷/레터링제거→유리막·야외.",
+    "photo_observations": "대표는 바디킷이 보이는 모델Y 앞 정면이고2~3 흰 입고/사틴실버 완료 앞 사선으로 비교한다. 5~6 램프와 범퍼를 분리한 흰차 후7~18 본넷·도어·뒤 펜더·트렁크·앞뒤 범퍼 필름 부착을 기록한다. 11~13에는 작업자와 넓은 필름을 당기는 모습이 연속해 있어 패널 처리 규모를 보여 준다. 19 라이트 주변,20~22 레터링·본넷·라이트 결과를 끼운 뒤23~26 앞뒤 전경,27 매장 앞 야간 전경으로 끝낸다. 바디킷·PPF·유리막 등 혼합된 글이므로 완성차의 모든 변화가 랩핑 단독 효과라고 서술하지 않는다. 내부·외부 조명 차이를 보여 주는 마지막 컷은 실제 색을 정확히 보정한 자료라는 뜻은 아니다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 1개를 확인했다(11/12). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "샘플 기반 색상 제안·방심금물·실물인도와 빠른 답변.",
+    "claim_cautions": "랩핑·라이트PPF·바디킷·유리막 혼합. 카본손잡이·레터링 제거는 이작업 범위. 단골/만족·전차량 탈거 규칙 이전금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "테슬라 모델Y 사이버틱한 랩핑 색상으로 선택했어 (3M 랩핑지)",
+    "url": "https://blog.naver.com/lucidwrap/223058781965",
+    "publication_date": "2023. 3. 29.",
+    "categoryNo": "18",
+    "inventory_index": 191,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          11,
+          12
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 170,
+      "other_aligned_paragraph_elements": 8,
+      "image_group_components": 1,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223056847448",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223056847448/sheet_01.jpg",
+      "게시물/223056847448/sheet_02.jpg"
+    ],
+    "photo_count": 64,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "캘리포니아 블랙→옐로우 컬러PPF+무결점.",
+    "opening": "차량 제원/가격/2014주문량→전후→색변경과 보호를 원하는 동기.",
+    "voice_terms": "어마무시·안쪽마감확인?·광빨·귀뜸, 자연광 결과 중요성을 직접 언급.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 189개, 행길이 중앙값 21자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "제품/범위→공정계획→본넷/휀다/뒤/측면→범퍼/상부→하드탑·라이트투명PPF→유리막→근접/야외.",
+    "photo_observations": "옐로우 페라리 캘리포니아 전측면 대표 다음 검정 입고/옐로우 완료를 대비한다. 5번 WRAPPFLEEK 필름 포장과6번 제품 안내 자료가 있어 색만 보고 랩핑으로 분류할 수 없는 컬러PPF 사례이다. 9~15 노랑 필름·본넷·펜더 작업,16~19 분리부품/레터링 제거,20~38 트렁크·측면·범퍼·작은 커버까지 이어진다. 39~43 미러부품·루프/필러·라이트 공정 후44~58 전경과 덕트·엠블럼·미러·패널 경계를 보여 준다. 59~61 야외 주간 앞뒤와 매장 앞 야간으로 조명별 모습을 마친다. 상세제품표가 실려 있어도 성능표 전체를 연락판으로 정밀검증한 것은 아니다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 1개를 확인했다(40/41). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "건습식선택·구조이해·보이지않는마감·영상/자연광 증거.",
+    "claim_cautions": "옐로우는 랩핑 아닌 컬러PPF 명시. 광도30%·최초건습식·보호/복원/발수·10년·고객불만불가 보장 검증필요. 유리막 분리.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "페라리 캘리포니아 블랙에서 옐로우 컬러 PPF 무결점 시공",
+    "url": "https://blog.naver.com/lucidwrap/223056847448",
+    "publication_date": "2023. 3. 27.",
+    "categoryNo": "20",
+    "inventory_index": 192,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          40,
+          41
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 291,
+      "other_aligned_paragraph_elements": 10,
+      "image_group_components": 1,
+      "video_components_not_played": [
+        {
+          "block": 92,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223053488734",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223053488734/sheet_01.jpg"
+    ],
+    "photo_count": 27,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "머스탱5.0+무광랩핑+송파 찾는다면.",
+    "opening": "전후 선공개→머슬카 로망→오래 본 검정에서 레드 변신.",
+    "voice_terms": "감성마력·멘탈날림·병적집착·게임커스터마이징, 직접 화자 과장.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 149개, 행길이 중앙값 20자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "TECKWRAP FlameRed/포인트INFO→GT500바디킷계획→측면/본넷→분리범퍼→검정포인트→라이트PPF→완성.",
+    "photo_observations": "빨간 머스탱 완성 앞 사선 대표 뒤 검정/빨강 전측면2~3을 인접 배치한다. 4~8 검정 원차체 전경과 빨간 뒤모습이 섞인 뒤9~15 펜더·트렁크·본넷·범퍼 필름 작업으로 진행한다. 17~18 검정/빨강 뒤 사선,21~22 검정/빨강 앞 라이트 쪽의 비교를 후반에도 넣는다. 즉 완성사진 묶음 중간에 전 상태를 되돌려 보여 주는 대비형 구성이다. 10·13·19·22의 화살표는 굴곡과 경계에 시선을 모으고 전체 전경이 많아 공정 디테일 양은 상대적으로 적다. 본문에 있는 라이트PPF 등 혼합작업을 색상변경 효과와 구분해야 한다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "한차량집중·제품선택부터관리 컨설팅·송파 문의.",
+    "claim_cautions": "출력/다운포스 표현은 인상으로 한정. 택랩제조국/시공성·최다판매·타사비하·고객만족과 타차미입고 현재확인.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "포드 머스탱 5.0 무광 랩핑 송파에서 찾는다면",
+    "url": "https://blog.naver.com/lucidwrap/223053488734",
+    "publication_date": "2023. 3. 23.",
+    "categoryNo": "18",
+    "inventory_index": 193,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 201,
+      "other_aligned_paragraph_elements": 13,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223038807407",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223038807407/sheet_01.jpg",
+      "게시물/223038807407/sheet_02.jpg"
+    ],
+    "photo_count": 41,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "에이버리 제품 먼저+Q855TFSI+전체랩핑.",
+    "opening": "전후선공개→큰체급/편의사양→투박함 개선과 퍼플 선택.",
+    "voice_terms": "레이싱게임·블링블링·광빨·샵퍼스널컬러, 1인집중 강조.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 153개, 행길이 중앙값 20자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "도장손상고지→탈거/뒤3판계획→앞휀다/범퍼→뒤3판/측면→휠아치→본넷/블랙포인트/라이트→야외.",
+    "photo_observations": "대표는 매장 외부 햇빛 아래 보라색 Q8 전측면이다. 2~3 어두운 기존/보라 완성 앞 사선 비교 후 기존 전경, 보라 색상칩6번, 손으로 가리키는 오염·경계9~12번, 분리 뒤 부품13번, 필름롤14번으로 준비를 설명한다. 15~29 범퍼·도어·펜더의 색 변경과 작업자의 밀착 장면을 거쳐30~34 실내 완성 앞뒤·측면,35~39 야외 앞·측면과 도장면 반사를 보여 준다. 실내에서는 어둡고 밖에서는 밝게 읽히는 색 차이를 활용한 결과 구성이다. 38번에는 표면에 촬영자가 비치지만 이것만으로 광택 수치·필름성능을 주장할 수 없다. 끝은 연락배너2개이며 지도이미지는 없다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "큰차 패널구조에 맞춘공정·품질우선·맞춤색상컨설팅.",
+    "claim_cautions": "PPF혼합·차량제원·브랜드라인표기·고객취향/손상고지·절대동시입고안함 새사실로 전이금지. 실제도장판별 분리는 한장원칙과 구별.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "에이버리 랩핑지로 아우디 Q8 55tfsi 자동차 전체랩핑 시공",
+    "url": "https://blog.naver.com/lucidwrap/223038807407",
+    "publication_date": "2023. 3. 8.",
+    "categoryNo": "18",
+    "inventory_index": 194,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 232,
+      "other_aligned_paragraph_elements": 9,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223031182703",
+    "classification": "PPF",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223031182703/sheet_01.jpg",
+      "게시물/223031182703/sheet_02.jpg"
+    ],
+    "photo_count": 62,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "컨티넨탈GT+무광PPF(랩핑아님)+퍼플라이트 강조.",
+    "opening": "전후 텍스처 변화와 작업범위→고급감/개인화/보호 니즈.",
+    "voice_terms": "비빌수없는·새수트·그런데말이죠·눌러보세요, 습식 정의와 Point탈거설명.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 231개, 행길이 중앙값 19자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "도장손상검수/전처리하루→본넷/트렁크/범퍼→미러내장탈거→도어→루프필러인위경계→라이트전후→야외.",
+    "photo_observations": "대표는 매장 앞 흰 벤틀리 전체 모습이고2~5 실내 흰색 외관을 보여 준다. 6~13 손가락·빨간 원·화살표로 기존 흠집과 경계를 지목한 뒤14~36 무광PPF의 본넷·트렁크·범퍼·측면·도어/손잡이 공정을 기록한다. 37~42는 루프와 필러의 경계 처리에 집중하고 본문도 인위적인 경계를 만든다고 설명하여 ‘항상 경계가 없다’의 반례이다. 44~46 엠블럼,49~53 라이트 필름의 전후 근접 뒤54~59 완성 전경과 매장 밖으로 마친다. 원래 흰색이 유지되어 색변화 대신 반사 질감과 필름 공정을 보여 주는 PPF 사진 서사이며 ‘무광이므로 랩핑’ 판정은 금지된다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 4개를 확인했다(6/7; 8/9; 10/11; 12/13). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "1인총괄·컨설팅·복잡한구조대응과 가까운마감.",
+    "claim_cautions": "PPF는유광/투명만이라는규칙 반례. 이어진루프/필러를인위경계로 나눈 명시적 예외. 제품효과·하루·불가능단정·현재운영원칙 재확인.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벤틀리 컨티넨탈 GT 전체 클리프디자인 무광 PPF(랩핑 아님), 라이트 PPF 퍼플 컬러 작업까지",
+    "url": "https://blog.naver.com/lucidwrap/223031182703",
+    "publication_date": "2023. 3. 1.",
+    "categoryNo": "20",
+    "inventory_index": 195,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          6,
+          7
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          8,
+          9
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          10,
+          11
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          12,
+          13
+        ],
+        "caption": [
+          "눌러서 크게 확인 해보세요 :)"
+        ],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 312,
+      "other_aligned_paragraph_elements": 24,
+      "image_group_components": 4,
+      "video_components_not_played": [
+        {
+          "block": 89,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223024729198",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223024729198/sheet_01.jpg",
+      "게시물/223024729198/sheet_02.jpg"
+    ],
+    "photo_count": 39,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "CLS450+무광랩핑+택랩퍼플매트크롬 제품색상.",
+    "opening": "전후선공개와 흰→보라 색대비 난도·필름선택을 길게 설명.",
+    "voice_terms": "넘사벽·새수트·시공흔적용납못함·365일, 과장된 자신감.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 107개, 행길이 중앙값 19자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "탈거→트렁크/측면→본넷텐션주의→리어→앞범퍼분해/검정포인트→생활PPF/유리막→완성.",
+    "photo_observations": "CLS의 매우 낮은 전면 사선이 대표이고 흰색/퍼플 완료 전측면2~3으로 색 대비를 준다. 6번 필름 색상칩 뒤7~20 뒤 트렁크·펜더·본넷·도어·뒤 범퍼를 작업하는 순서로 앞선다. 21~26은 휠과 앞 범퍼를 분리하고 마스킹한 전면을 처리하며 작업자와 넓은 필름을 보여 준다. 27~36 완성 앞 범퍼·그릴 근접에서 전체 앞 사선·펜더·뒤 사선·측면으로 확장하고 다시 낮은 전면으로 마무리한다. 자주 쓰는 앞부터 뒤 순서의 반례로 실제 이 글은 뒤쪽 공정이 먼저다. 조명에 따른 퍼플 크롬의 명암이 강조되며 보호·유리막 관련 효과는 색사진으로 추정하지 않는다. 수집된 원문은 각 이미지를 단독 컴포넌트로 배치한다. 텍스트 없이 이미지가 연속될 수 있으므로 연락판 격자를 원문의 가로 묶음으로 해석하지 않았다.",
+    "promotion_cta": "국내최고·10년·1인한차집중·모르셔도질문.",
+    "claim_cautions": "택랩텐션/색빠짐은 해당제품 자료검증 필요. 랩핑PPF코팅혼합·국내최고·AS율·보증성 문장과 현재운영 사실 분리.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "벤츠 CLS 450 무광 랩핑, 택랩 퍼플 매트 크롬 색상",
+    "url": "https://blog.naver.com/lucidwrap/223024729198",
+    "publication_date": "2023. 2. 23.",
+    "categoryNo": "18",
+    "inventory_index": 196,
+    "published_image_groups": [],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 165,
+      "other_aligned_paragraph_elements": 4,
+      "image_group_components": 0,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223015376912",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223015376912/sheet_01.jpg"
+    ],
+    "photo_count": 36,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "머스탱5.0+사틴(반무광)블랙3M. 본문제목은 유광무광사이로 설명.",
+    "opening": "전후먼저→유광검정싫증/완전무광부담→사틴추천.",
+    "voice_terms": "무광에반사몇방울·꾸안꾸·로망, 질감을 비유로 풀어말함.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 129개, 행길이 중앙값 19자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "외관점검/차주고지→본넷덕트탈거→앞휀다/트렁크/리어→앞범퍼→퍼플PPF→결과/영상.",
+    "photo_observations": "대표는 머스탱 뒤 사선과 열린 문 옆 작업자가 함께 보이는 현장 장면으로, 완성차 전측면 고정의 예외다. 2~3 유광 본넷/사틴 본넷,4~5 유광/사틴 전측면 비교를 초반에 둔다. 7~10 손으로 기존 손상·오염을 가리키고11~22 본넷·펜더·트렁크·범퍼 작업을 전개한다.23~25 라이트PPF 별도 장면 다음26~33 완성 앞뒤 전경과 필러/미러 경계를 넣는다. 31~32 뒤 사선은 매우 비슷한 각도로 반복되고 추가 정보의 차이는 크지 않다. 대표의 작업자와 사진 속 인원만으로 현재 대표1인시공이나 실제 작업자 수를 확정할 수 없다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 2개를 확인했다(2/3; 4/5). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "1인차량집중·예약제·가락시장역8분과 문의.",
+    "claim_cautions": "라이트PPF혼합·차종운전습관추정·10년·고객만족·예약제/옛위치 현재확인. 사진광택만으로반사율 확정금지.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "포드 머스탱 5.0 랩핑 사틴(반무광)블랙 3M 랩핑",
+    "url": "https://blog.naver.com/lucidwrap/223015376912",
+    "publication_date": "2023. 2. 14.",
+    "categoryNo": "18",
+    "inventory_index": 197,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          2,
+          3
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          4,
+          5
+        ],
+        "caption": [
+          "시공 전/후 비교 먼저 보시죠,",
+          "눌러서 크게 확인하세요 :)"
+        ],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 188,
+      "other_aligned_paragraph_elements": 8,
+      "image_group_components": 2,
+      "video_components_not_played": [
+        {
+          "block": 50,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223008619980",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223008619980/sheet_01.jpg",
+      "게시물/223008619980/sheet_02.jpg"
+    ],
+    "photo_count": 37,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "992카레라4GTS+전체블랙PPF+퍼플헤드라이트.",
+    "opening": "전후먼저→흰검정극대비와 고가차탈거난도.",
+    "voice_terms": "사부작·새수트·광빨·당연히, 건습식을 액체사용 여부로 설명.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 145개, 행길이 중앙값 21자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "부품탈거→본넷/휀다/도어→3M미러랩핑 별도→도어안쪽추가→건식제품설명/광도비교→야외.",
+    "photo_observations": "매장 밖 검정 포르쉐992 앞 사선 대표 뒤2~5 흰색/검정 앞뒤 비교를 연속 배치한다. 6~12 흰차 상태와 앞 범퍼·휠·램프·트림을 분리한 모습,13~20 검정 필름으로 본넷·펜더·도어를 순차 덮은 상태로 이어진다.21~30 검정 완료 측면, 미러, 손잡이를 든 손, 문 안쪽·도어실·루프 경계의 근접을 집중적으로 제시한다.31~34 실내 전면과 야외 반사로 마친다. 색 변화가 크지만 본문은 블랙PPF 건식과 미러3M랩핑을 구분하므로 하나의 전체랩핑 사례로 정리하면 안 된다. 원도장 노출·안쪽마감 설명은 이 작업의 실제 범위에만 한정한다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 2개를 확인했다(2/3; 4/5). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "국내최초·A~Z총괄·도어안쪽범위추가·컨설팅.",
+    "claim_cautions": "PPF제목이지만 미러는3M랩핑인 혼합 사례. 미러PPF하자단정은 다른미러PPF글과상충하므로보편규칙금지. 최초실적·3억·성능·옛문정역정보 재검증.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "포르쉐 992 카레라 4 GTS 전체 PPF(블랙 컬러), 퍼플 헤드라이트 필름 시공",
+    "url": "https://blog.naver.com/lucidwrap/223008619980",
+    "publication_date": "2023. 2. 8.",
+    "categoryNo": "20",
+    "inventory_index": 198,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          2,
+          3
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          4,
+          5
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 214,
+      "other_aligned_paragraph_elements": 7,
+      "image_group_components": 2,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223006106328",
+    "classification": "시공혼합",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223006106328/sheet_01.jpg",
+      "게시물/223006106328/sheet_02.jpg"
+    ],
+    "photo_count": 56,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "F타입컨버터블+화이트전체랩핑+카본/라이트PPF 범위열거.",
+    "opening": "대표1인운영설명→전후→시공목록→재도장손상/워셔글루건문제.",
+    "voice_terms": "허리남아나질않음·짠·백마디보다사진·새차미소, 현장감 강함.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 141개, 행길이 중앙값 20자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "상태검수→후면/스포일러→측면/카본→본넷/검정필러→리어→앞범퍼오버랩→카본상세/라이트→야외.",
+    "photo_observations": "흰 F타입 완성 앞 사선 대표 뒤 주황/흰색 앞뒤 비교를2~5에 둔다.7~13 손가락·빨간 원으로 기존 흠과 안쪽 부품 상태를 지목하고14번 분리 부품,15~36 트렁크·사이드스커트·도어·본넷·뒤/앞 범퍼 필름 작업을 보인다.37~48 완성 앞 전경과 흡기구·카본 본넷 포인트·미러·손잡이·뒤 스포일러/로고·경계 근접을 조합한다.50번 라이트PPF를 거친 후51~54 야간 도로 앞뒤 전경으로 마친다. 사진상 같은 흰색 작업이라도 카본 포인트와 라이트 추가시공을 구분해야 한다. 범퍼 오버랩은 본문 명시 사실로 반영하며 ‘한 장 무경계’ 일반화의 반례다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 4개를 확인했다(2/3; 4/5; 8/9; 12/13). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "부품/순서/마스킹의사전계획·전과정책임·문의.",
+    "claim_cautions": "PPF혼합·사고/재도장원인·워셔수리와만족은이사례한정. 차종운전습관단정금지. 오버랩예외와문정역옛주소 분리.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "재규어 F타입 컨버터블 유광 화이트 전체 랩핑 필름 시공, 부분 카본 랩핑 및 헤드라이트 PPF",
+    "url": "https://blog.naver.com/lucidwrap/223006106328",
+    "publication_date": "2023. 2. 5.",
+    "categoryNo": "18",
+    "inventory_index": 199,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          2,
+          3
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          4,
+          5
+        ],
+        "caption": [
+          "시공 전 후 비교 사진 먼저 보고 가시죠 🔥",
+          "Before 👉🏻 After"
+        ],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          8,
+          9
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          12,
+          13
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 215,
+      "other_aligned_paragraph_elements": 11,
+      "image_group_components": 4,
+      "video_components_not_played": [
+        {
+          "block": 74,
+          "text": ""
+        }
+      ]
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  },
+  {
+    "logNo": "223003338151",
+    "classification": "전체랩핑",
+    "text_read": true,
+    "sheets_read": [
+      "게시물/223003338151/sheet_01.jpg"
+    ],
+    "photo_count": 27,
+    "status": "완료",
+    "reason": "전체 본문 및 해당 글의 모든 연락판을 실제 읽고 시각 검토했다. 연락판에 있는 모든 게시 이미지의 장면·순서·역할을 검토한 완료 상태이며 미세 마감 품질·제품 성능 검증이나 동영상 재생 분석의 완료를 뜻하지 않는다.",
+    "title_pattern": "718박스터S+에이버리슈프림옐로우+전체랩핑의정확한작업형.",
+    "opening": "전후먼저→흰바디빨강탑에서개성있는노랑희망→추천.",
+    "voice_terms": "모든남자로망·실물죽여줌·허리·거두절미, 밝은감탄체.",
+    "paragraph_layout": "본문 원래 줄바꿈을 읽음. 비어 있지 않은 행 103개, 행길이 중앙값 22자. 설명 블록과 이미지 블록이 교차하며 문장 중간 줄바꿈도 사용한다. 원문 DOM도 가운데 정렬 위주이며 일부 핵심어를 굵게 강조한다. 이 관찰 수치는 작성 분량이나 검색 공식이 아니다.",
+    "process_result_flow": "도장크랙/기존PPF황변고지→본넷엠블럼탈거→대비색/오버랩풀이→측후면/스포일러→앞범퍼→재조립/완성.",
+    "photo_observations": "노란 박스터S 앞 사선 대표 뒤2~3 흰색/노랑 동일 계열 각도 비교,4번 야간 완성 정면을 미리 보여 준다.5~9 손가락으로 기존 오염과 흠을 짚은 다음10~19 본넷·트렁크·주유구·사이드·앞뒤 범퍼의 필름 부착을 기록한다.20~26 완성 본넷·앞 사선·뒤 사선·측면을 반복하며 접이식 지붕을 연 모습과 닫은 모습을 모두 넣는다. 전체랩핑에서 색 변화와 차체 윤곽이 큰 축이고 근접사진은 주로 작업 전 확인에 쓰였다. 본문의 오버랩 설명을 사진의 넓은 필름 한 장만 보고 지우면 안 된다. 마지막은 전화 문의 배너 한 장으로 다른 글보다 짧은 마무리이다. 원문 레이아웃에서 실제 묶음 이미지 컴포넌트 3개를 확인했다(2/3; 6/7; 8/9). 연락판의 격자와 원문의 사진 묶음은 구분했다.",
+    "promotion_cta": "1인A~Z·다양한프리미엄브랜드정식취급·모르는독자질문환영.",
+    "claim_cautions": "기존PPF황변은입고상태이지이번PPF시공아님. 최소2박3일·사고발견·고객만족·정식취급현재확인. 오버랩을여러장조합으로명확히풀이한예.",
+    "era_relation": "2023 시공 글의 대표 교봉 화자와 짧은 행·대화형 존댓말은 2026 네 사례와 이어지는 관찰이다. 동일 필자 여부는 확인하지 않았다.",
+    "title": "포르쉐 718 박스터 S 에이버리 슈프림 옐로우 자동차 전체랩핑 시공",
+    "url": "https://blog.naver.com/lucidwrap/223003338151",
+    "publication_date": "2023. 2. 2.",
+    "categoryNo": "18",
+    "inventory_index": 200,
+    "published_image_groups": [
+      {
+        "image_numbers": [
+          2,
+          3
+        ],
+        "caption": [
+          "시공 전 후 비교",
+          "눌러서 크게 확인해보세요 :)"
+        ],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          6,
+          7
+        ],
+        "caption": [],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      },
+      {
+        "image_numbers": [
+          8,
+          9
+        ],
+        "caption": [
+          "도장면 크랙 및 PPF 황변 현상 발견"
+        ],
+        "kind": "se-component se-imageStrip se-imageStrip2 se-l-default"
+      }
+    ],
+    "layout_evidence": {
+      "source": "record.json의 수집된 원문 DOM 블록",
+      "center_aligned_paragraph_elements": 151,
+      "other_aligned_paragraph_elements": 6,
+      "image_group_components": 3,
+      "video_components_not_played": []
+    },
+    "source_limitations": "이번 추가 글의 전달 전 원본 설명·전체 원본 사진 후보군은 미제공. 고객 사연·시공 경력·세부 공정·성능·현재 연락처는 당시 게시글의 주장 또는 역사적 정보이며 새 작업의 사실로 이전할 수 없다."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "required_files": [
+    "01_통합작성가이드.md",
+    "02_운영메모.md",
+    "03_현재매장정보.md"
+  ],
+  "upload_bytes": 49286,
+  "required_relative_links_checked": [
+    [
+      "01_통합작성가이드.md",
+      "02_운영메모.md"
+    ],
+    [
+      "01_통합작성가이드.md",
+      "03_현재매장정보.md"
+    ]
+  ],
+  "core_files_synced": 26,
+  "static_feedback_scenarios": 8,
+  "actual_plus_account_test": false,
+  "naver_publication_test": false
+}

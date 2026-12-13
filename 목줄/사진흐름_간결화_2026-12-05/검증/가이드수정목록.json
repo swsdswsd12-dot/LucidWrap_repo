@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-05",
+  "applied": true,
+  "review_scope": "기존 지침과 사용자 편집 피드백 대조. 새 블로그/기술/검색/매장 조사 및 실제 새 채팅 테스트 수행 안 함.",
+  "backup_checked": "/Users/melonjul/Desktop/LucidWrap/백업/2026-12-05_사진흐름수정전",
+  "files": [
+    {
+      "file": "AGENTS.md",
+      "before_sha256": "e5931e4b6845054628118863c621fb83c2e7672b82943e0f32bc83140125afd9",
+      "after_sha256": "df152f13034b30f492f02b6c97e3223f852caa19aad56cf40893c285d93b43fa",
+      "bytes": 7407
+    },
+    {
+      "file": "FIRST_MESSAGE.txt",
+      "before_sha256": "32b40a1703c77eca712fab46a975e1fc3c16594a1070d3260feb3b3f8eb37d79",
+      "after_sha256": "96307b1cc9ff92f92785d00b89f96cb6855636a75737aedbd80ffc659970cc77",
+      "bytes": 6047
+    },
+    {
+      "file": "START_HERE.md",
+      "before_sha256": "e32ad96fd4bd2b655d5bc04650fa355b547d401509867388c20cf67682115fff",
+      "after_sha256": "e143def613826da63cd44f46adaccf69168a36e125b92358b9e539c7fceed17b",
+      "bytes": 9534
+    },
+    {
+      "file": "00_시작안내.md",
+      "before_sha256": "b0f6131d82d0b5eea452da02df8f9865a27738f9f1469fa789850db1479a5920",
+      "after_sha256": "37a5c28e502ffc31fc576b17f8e17db4672d1b2e77248b83800da731be4350d0",
+      "bytes": 7494
+    },
+    {
+      "file": "01_문체와구성_가이드.md",
+      "before_sha256": "4b9a481411dbd65bc249c4185053629ef4ff2fb1a6431c54ada33bc553e11e96",
+      "after_sha256": "bfcd0c8d376e647c5ae91ee223471e9dbd2d4bd65a346732aa91d7b9b84d722c",
+      "bytes": 18964
+    },
+    {
+      "file": "05_작업입력_양식.txt",
+      "before_sha256": "f4f7966bd71c758333180f4d0b247896fba97ee483558aaece2068bf3e191c54",
+      "after_sha256": "7182661174c209dd866659e2971c10ff26d1d3c908f1627c5e261e73be5c0100",
+      "bytes": 3123
+    },
+    {
+      "file": "06_초안출력_형식.md",
+      "before_sha256": "eb46b958148368ad130bffdcae5f79073ae44b05d3a7b1b61378e31def12a041",
+      "after_sha256": "062c17b1eda2c11f49e7dfa97f996858585972e31c6287fcd516005c65832bb4",
+      "bytes": 9660
+    },
+    {
+      "file": "07_최종검토_체크리스트.md",
+      "before_sha256": "1970e436a2c2a94b7cb5d2aa025600132acc0eaf6acfba65e0a03231a79c42e2",
+      "after_sha256": "567fd6821f4d290e0a0d8b46830e09d59ce1b79292fe4fd596f891c3f69ae61f",
+      "bytes": 9450
+    },
+    {
+      "file": "09_사진선택과배치_가이드.md",
+      "before_sha256": "50bbf68818a2f3ddcacd1c2c060c4db5987e443fa7a8b49b30a42ac042766e31",
+      "after_sha256": "06aaf10a35a976889952b496cdaf08adad9e97e84b23cbb57ad62cedf92e3377",
+      "bytes": 19961
+    },
+    {
+      "file": "10_가이드변경_결정표.md",
+      "before_sha256": "d822349a90175333c8dd5bac57fb300058cc19566fe4c56c3297d1240c6ce4d8",
+      "after_sha256": "4c92fd701f4e51a31c85082083290f11aeb9a3edfd3c5bcd987a6b560db93ea8",
+      "bytes": 15966
+    },
+    {
+      "file": "11_본문작성과파일출력_기준.md",
+      "before_sha256": "a33a6f903c26db8531ba276f8799aded33f65a6f187e72b2e59624de095fb16b",
+      "after_sha256": "4fbfa2b6c50d9d6998a6f00404b00bc6984c05f888e948c26d1ef12c7c6d4d85",
+      "bytes": 11917
+    },
+    {
+      "file": "12_전문설명과차량도입_가이드.md",
+      "before_sha256": "05886e98bad081f9903185cadd605b5ab3e9748eb7114c304ee3031261efb88d",
+      "after_sha256": "9514c75476ec7b7ded41d0fc8c495d88c1c936b1215f64970c403f7b7e80e72c",
+      "bytes": 8626
+    },
+    {
+      "file": "PACKAGE_CONTENTS.md",
+      "before_sha256": "e6bc891162f5716110e7f23529510be5852af6d40155148b2c7d2aea4e00e1d5",
+      "after_sha256": "b9e9479ffe44f601e2f8084cf04800496e8f94a9d3ae87482608ff6e743d1651",
+      "bytes": 7701
+    }
+  ],
+  "preserved": "03 사실 검증, 04 검색, 08 매장, 13 기술 핵심 및 기술자료 원문; 원본 자료·사진·과거 분석 변경 없음",
+  "zip_rebuilt": false,
+  "zip_note": "최종 사례 반영 뒤 상위 작업자가 재압축·검증한다."
+}

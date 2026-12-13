@@ -1,0 +1,2407 @@
+{
+  "logNo": "224144283807",
+  "url": "https://blog.naver.com/lucidwrap/224144283807",
+  "retrieved_at_kst": "2026-12-04T12:17:44.331639+09:00",
+  "blocks": [
+    {
+      "order": 1,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        1
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 2,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "포르쉐 박스터 PPF 재시공, 무광으로 변신",
+        "",
+        "프리미엄 퀄리티 1인 책임 시공 전문,",
+        "루시드랩 교봉 인사드립니다 :)"
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 1
+    },
+    {
+      "order": 3,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        2
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 4,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        3
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 5,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        4
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 6,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "포르쉐라는 브랜드가 주는 설렘은",
+        "자동차를 좋아하는 분들이라면",
+        "누구나 공감하실 텐데요 😊",
+        "",
+        "그중에서도 오픈 에어링의 정수를",
+        "보여주는 박스터 GTS 모델이",
+        "저희 루시드랩에 입고되었습니다 🚗",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 7,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        5
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 8,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        6
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 9,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        7
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 10,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "이번 차주님께서는 차량을",
+        "중고로 구매해 오셨는데,",
+        "",
+        "기존에 시공되어 있던 전체 유광 PPF가",
+        "이미 5년에서 6년 정도 지난 상태라",
+        "",
+        "황변은 물론이고 필름 자체의 광택도",
+        "많이 죽어있는 상태였죠 😥",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 11,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        8
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 12,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        9
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 13,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "사실 PPF는 영구적인 것이",
+        "아니기 때문에 수명이 다하면",
+        "",
+        "과감하게 제거하고 다시 시공해 주는 것이",
+        "도장면 보호와 미관상 훨씬 이득입니다 👍",
+        "",
+        "차주님께서는 이번 기회에",
+        "아예 분위기를 확 바꿔보고 싶어 하셔서,",
+        "",
+        "기존 유광과는 180도 다른 매력을 가진",
+        "무광 PPF로의 변신을 결정하셨습니다 ✨",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 14,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        10
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 15,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        11
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 16,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        12
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 17,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "작업의 시작은 가장 고되고 정성이 필요한",
+        "기존 필름 제거부터 이루어졌습니다.",
+        "",
+        "오랜 시간이 흐른 필름이라 그런지",
+        "제거 과정에서 도장면에 남는 끈끈이 양이",
+        "정말 어마어마했는데요 😱",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 2
+    },
+    {
+      "order": 18,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        13
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 19,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        14
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 20,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        15
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 21,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "단순히 필름을 떼어내는 것에",
+        "그치지 않고 도막에 손상이 가지 않도록",
+        "",
+        "열풍기를 이용해 조심스럽게 달래가며",
+        "한 땀 한 땀 제거를 진행했습니다 🔥",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 22,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        16
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 23,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        17
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 24,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "도어 측면의 GTS 레터링 스티커 역시",
+        "필름과 함께 떨어질 수밖에 없는 상황이었는데,",
+        "",
+        "이런 부분까지 세심하게 체크하여",
+        "나중에 새 제품으로 완벽하게 재부착해",
+        "드리기로 약속하고 깔끔하게 떼어냈죠 ✔",
+        "",
+        "제거 후 남은 산더미 같은 끈끈이를 말끔히",
+        "닦아내는 데에만 하루를 꼬박 보낼 정도로",
+        "",
+        "기초 공사에 공을 들였는데,",
+        "",
+        "이 과정이 완벽해야",
+        "새로운 무광 필름을 올렸을 때",
+        "이물감 없는 완벽한 결과물이",
+        "나오기 때문입니다 ✨",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 4
+    },
+    {
+      "order": 25,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        18
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 26,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        19
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 27,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        20
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 28,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        21
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 29,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "본격적인 세척 단계에서는",
+        "폼건을 이용해 틈새에 낀 오염물과",
+        "남은 약재 성분을 완전히 제거했습니다 🧼",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 30,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        22
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 31,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        23
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 32,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        24
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 33,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "루시드랩은 철저하게 1인 프리미엄 시공",
+        "프로세스를 고집하고 있어,",
+        "",
+        "제가 직접 모든 과정을 컨트롤하며",
+        "놓치는 부분 없이 꼼꼼하게 살피고 있죠 👨‍🔧",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 5
+    },
+    {
+      "order": 34,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        25,
+        26
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 35,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        27,
+        28
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 36,
+      "kind": "se-component se-imageStrip se-imageStrip2 se-l-default",
+      "lines": [],
+      "images": [
+        29,
+        30
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 37,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        31
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 38,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "클리닝이 끝난 뒤에는",
+        "적재적소 파츠 탈거 후",
+        "",
+        "고객님께서 선택하신 클리프 디자인의",
+        "무광 PPF 필름을 본넷부터 한 면씩",
+        "안착시키기 시작했습니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 39,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        32
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 40,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        33
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 41,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "무광 PPF는 텐션을 조절하는 감각이 훨씬",
+        "예민해야 하는데요 ⚠️",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 42,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        34
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 43,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "특히 포르쉐 특유의 굴곡진",
+        "휀다와 범퍼 라인을 따라",
+        "",
+        "필름을 늘리고 수축시키는",
+        "과정에서 숙련된 기술이 없으면",
+        "",
+        "마감 부위가 들뜨거나",
+        "지저분해 보이기 십상입니다.",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 44,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        35
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 45,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        36
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 46,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        37
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 47,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        38
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 48,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "하지만 수많은 포르쉐를 다뤄온",
+        "경험을 바탕으로 기포 하나 없이",
+        "매끈하게 면을 잡아나갔습니다 👍",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 49,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        39
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 50,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        40
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 51,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        41
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 52,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "이번 작업에서 또 하나의 포인트는",
+        "바로 뒷 휀다에 위치한 에어덕트였습니다.",
+        "",
+        "입고 당시에는 화이트 컬러로",
+        "도색이 되어 있어 전체적인 무광 화이트",
+        "바디와는 다소 이질감이 느껴질 수 있는",
+        "부분이었죠 🤔",
+        "",
+        "차주님과 상의 끝에 이 부위는 순정의",
+        "느낌을 살리면서도 세련미를 더할 수 있는",
+        "블랙 무광으로 도색 작업을 따로 도와드렸습니다 🖤",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 53,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        42
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 54,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        43
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 55,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        44
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 56,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "작은 파츠 하나지만",
+        "이렇게 컬러 포인트를 잡아주니",
+        "",
+        "전체적인 박스터 GTS의 포스가",
+        "훨씬 강렬해지는 게 느껴지더라고요 😎",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 57,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        45
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 58,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        46
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 59,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "필름 시공 부위와 도색 부위가",
+        "이질감 없이 어우러지는 것을 보며",
+        "차주님께서도 무척 만족해하실",
+        "모습이 눈에 선했습니다.",
+        "",
+        "필름 시공 시 가장 신경 쓴 부분은",
+        "역시 안쪽 마감입니다 ✔",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 60,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        47
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 61,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "밖에서 봤을 때 필름의 경계선이 보이면",
+        "프리미엄 시공이라고 할 수 없겠죠.",
+        "",
+        "모든 판넬의 끝단은 도장면 안쪽으로",
+        "깊숙이 말아 넣어 마감했기 때문에,",
+        "",
+        "언뜻 봐서는 필름을 붙인 게 아니라",
+        "원래 무광 화이트 컬러로 출고된 차량처럼",
+        "보일 정도의 일체감을 구현했습니다 ✨",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 62,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        48
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 63,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        49
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 64,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        50
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 65,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        51
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 66,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "앞 범퍼의 복잡한 공기 흡입구 주변이나",
+        "헤드램프 워셔 노즐 구멍 하나까지도",
+        "정교한 커팅을 통해 완벽하게",
+        "마감 처리했습니다 ✂",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 67,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        52
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 68,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        53
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 69,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "마지막으로 처음에 떼어냈던",
+        "GTS 레터링까지 신품으로 원래 위치에",
+        "정확히 재부착해 주니",
+        "",
+        "비로소 박스터 GTS의 진정한",
+        "위용이 살아나기 시작했습니다 👍",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 70,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        54
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 71,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        55
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 72,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        56
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 73,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        57
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 74,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        58
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 75,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "모든 시공을 마치고 조명 아래에서",
+        "바라본 박스터는 그야말로",
+        "환상적이었습니다 ✨",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 76,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        59
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 77,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        60
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 78,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        61
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 79,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "유광일 때보다 훨씬",
+        "근육질의 바디 라인이 돋보이고,",
+        "",
+        "무광 특유의 은은하면서도",
+        "고급스러운 광택이 차량의 가치를",
+        "한 단계 더 높여주는 기분이었죠 😎",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 80,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        62
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 81,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        63
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 82,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "끈끈이 제거로 고생했던 기억이 싹",
+        "사라질 만큼 멋진 변신이었습니다.",
+        "",
+        "저희 루시드랩은 시간에 쫓겨",
+        "대충대충 여러 대를 작업하는 것이 아니라,",
+        "",
+        "오직 한 대의 차량에 집중하여 제가",
+        "만족할 때까지 검수를 거듭하는",
+        "",
+        "1인 시공의 철학을 지키고 있습니다 🤙",
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 7
+    },
+    {
+      "order": 83,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        64
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 84,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        65
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 85,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        "",
+        "소중한 내 차의 새로운 변화를 꿈꾸신다면,",
+        "",
+        "정직한 공정과 타협 없는 퀄리티로 보답하는",
+        "이곳에서 그 해답을 찾아보시길 바랍니다 ^^"
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ],
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    },
+    {
+      "order": 86,
+      "kind": "se-component se-talktalk se-l-custom",
+      "lines": [],
+      "images": [
+        66
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 87,
+      "kind": "se-component se-image se-l-default",
+      "lines": [],
+      "images": [
+        67
+      ],
+      "align": [],
+      "bold_count": 0
+    },
+    {
+      "order": 88,
+      "kind": "se-component se-text se-l-default",
+      "lines": [
+        ""
+      ],
+      "images": [],
+      "align": [
+        [
+          "se-text-paragraph",
+          "se-text-paragraph-align-center"
+        ]
+      ],
+      "bold_count": 0
+    }
+  ],
+  "images": [
+    {
+      "index": 1,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTg0/MDAxNzY3NjgwODc2ODY0.iVl3-fsVJJF5mESyoHRnxqOfd14UgotNEckQtP_KTacg.kTdbSulX-UIfpl9E4EDw1RCqx51Vdq5I1YyTK2YTJY0g.JPEG/KakaoTalk_20260105_142547372_01.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 2,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNDcg/MDAxNzY3NjgwODg5MjY4.0kjBHYPjkmXrvs0eED-vYA9sFRSHNPQPFZ01caalzhgg.gdhRFhbkykGpa8ljLbULOaEH5a1Xor3G3S3eP0NnWe4g.JPEG/KakaoTalk_20260105_142226425.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 3,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTc4/MDAxNzY3NjgwODg5NDYx.oWNk5xzFnhJkZz9phN9IqSgP5BhiyJqOm1f23f_sXBcg.AZBkSvmp0dtNg2Z5po7BhZSxys6PGfFHfkDf6Snu0MQg.JPEG/KakaoTalk_20260105_142226425_05.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 4,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjE0/MDAxNzY3NjgwODg5Mzcy.bBfUKXyJGp0dRvaGfYXjy5S8IpjsYNVHtFj1qo1obqAg.p5vUZH_ooIJ1lEpk2JqIDNLse3QsctDb6srdX_Wwhh8g.JPEG/KakaoTalk_20260105_142226425_04.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 5,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjAy/MDAxNzY3NjgwOTA2MDg2.Z45jbnUqtRCJ4k7wfhjAxNcx61vrWavlc1XStM7vVzIg.lx9k7aMs73xdm0pVHNl9ehZGUnkH0LNnRPs-uW4XzSYg.JPEG/KakaoTalk_20260105_142226425_09.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 6,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTIz/MDAxNzY3NjgwOTA2MTI0.qgHBNBJiaOVltuS3knt7ilC2-3Dv25fRcN_vQYANCGcg.O42w5VlBxcFgdoI1GB_px_ykN45rl5bkjP-3Fg1MeqQg.JPEG/KakaoTalk_20260105_142226425_07.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 7,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNTEg/MDAxNzY3NjgwOTA2MDYx.SNKAI0zm6cs4pf_zADWbIlmnLrW0tCcfLTJ7bvnCLQIg.oppr3Uc0I0Q-90lCcBkunjS8BdvJiTdm0l1quzhI9WUg.JPEG/KakaoTalk_20260105_142226425_08.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 8,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTA5/MDAxNzY3NjgwOTIwNDIy.-4Q7JR6O6L6bN9sILCnBOq6GhpQ3EXFdj_8z2eqUHbwg.8c7ChkYbrGm6c-ECc3wx7bX4yfGp0_o7jlRArQjuZzAg.JPEG/KakaoTalk_20260105_142226425_14.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 9,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTgz/MDAxNzY3NjgwOTIwNDUx.Fj0kPy5vQegvIFLHfm4BMRuk7Ec5wGrBEng__4TOMy0g.IckszDiQQk5DdHufBDRJQJm8oUErSvoVCYuCUJWZVWcg.JPEG/KakaoTalk_20260105_142226425_13.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 10,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjg2/MDAxNzY3NjgwOTM4MzU5.U4-3mJs2CkmyXx-QPe2VoeIi8vAE3y-iiGsHjp38pmcg.lpZKvDRnz213UGtX6B31rmZOc3cw2zF6M1BcifyBHHMg.JPEG/KakaoTalk_20260105_142226425_17.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 11,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTgg/MDAxNzY3NjgwOTM4MzU3.ZYfaico0Mh5_mlRKMqSr5x_QvS2urBTcxcnroNUek9wg.qQ1VHnppcfdxnZArOOseZQJu1FQbQZNrUnlLQKyQbo8g.JPEG/KakaoTalk_20260105_142226425_15.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 12,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjY3/MDAxNzY3NjgwOTM4NDAz.KjeA0vPM0STJ3kAtlVKxYSjmBn3Ha_2Rwda15m_Wo7wg.7kGmZ4Vtg8iU0Y7WGxRA-xy2iihv5eNh8hZMO5FeOrcg.JPEG/KakaoTalk_20260105_142226425_18.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 13,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTQy/MDAxNzY3NjgwOTU1NjYy.cszJDPbiWyqeZyzu2omZK2pjyNvb4q1gOXmQMz0YHzMg.m_pP4tilpXrYIQf36XERpUqKvy8w85hpr1ru64_zzOgg.JPEG/KakaoTalk_20260105_142226425_20.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 14,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTMw/MDAxNzY3NjgwOTU1NjYw.QUPa_fOh1BmcaFacCroS1TRP_cglVLFN5vay5i19S08g.vmLcASvdQwKSEq8RdkipNAo5oJNsd2v6wcJ7Mb9GkYQg.JPEG/KakaoTalk_20260105_142226425_22.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 15,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNjEg/MDAxNzY3NjgwOTU1Njg2.i5T15d1zeuAAmThnCT3lJTl8tyT5sj6c92loLioqyy8g.jFKfKs1v0JUTXGcE7qUwMq61fwsHCdFPQLz_gOdO2dgg.JPEG/KakaoTalk_20260105_142226425_21.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 16,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNTMg/MDAxNzY3NjgwOTY5NDI5.5XPS67AeLnf2LTqwUtXgXFh8ZDGFuoWoiOBYxq14YJIg.fUX6rmYzCzFSecHQheXlXp4NFGle08_Dv06GEXikIGMg.JPEG/KakaoTalk_20260105_142226425_25.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 17,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTM5/MDAxNzY3NjgwOTY5NDQ0.0CUYlBFP65TNTwQ0px5DWkSg2AL-LRsCKFI9QbPDclwg.ZM2RVHra2FunbrFuHaforaKqZi9j6QYHh1r6zhbn4T0g.JPEG/KakaoTalk_20260105_142226425_24.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 18,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMyAg/MDAxNzY3NjgwOTg4OTAz.IWEJtDZkKTimVxUQxj3WN2gc5HT5tkWSeBD7uq3qTSkg.mr0Y2oZy8Xxpf1v3gGSmRe7K8c2VxdR8r4kqPxsibncg.JPEG/KakaoTalk_20260105_142420439_01.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 19,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTE3/MDAxNzY3NjgwOTg4ODE4.AFI_bxXi8nICpIBcKJ1YUAvPiE5WjaHjDTwMceK4Musg.WDBfhipn6qqq-CHhx722ZfsTfLYmniCxfJj_VHF69v4g.JPEG/KakaoTalk_20260105_142420439_02.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 20,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjU5/MDAxNzY3NjgwOTg4ODU1.e5ALSp9exgsLSfvq97TvVIfidrmLBqzqYeR1tx3Chf8g.uIvHdUrLm-JUJG_IqJItZO5dNzjBjBS04SkJ5uW77pQg.JPEG/KakaoTalk_20260105_142420439_03.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 21,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTIz/MDAxNzY3NjgwOTg4ODYw.Vzh_0SiyQ3O2MyNnl-J-YcdIVusXVTEmxbz9pb8LF7Qg.t8Z7GfN5_L5vEIPXv-eTQBeysGFMbb3l3Q1sVKnHkIsg.JPEG/KakaoTalk_20260105_142420439.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 22,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTY4/MDAxNzY3NjgxMDA1MTAw.was3wzfuYwUltS_JWvR1PxJTtYWHJQvUdHn83De3s3Qg.pst6-WBWUBDha8MkJSA0PotjfodFeRSFIh03LDz9zBYg.JPEG/KakaoTalk_20260105_142420439_04.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 23,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTM2/MDAxNzY3NjgxMDA1MTQ2.4Ndve7J7ZuH5LE7wyEX2OPRgjN-v2n8F51a8sXAiZkMg.-ONU46Slp6w7x3W3c742_aLlA7er7mt7SA24HvM0JlMg.JPEG/KakaoTalk_20260105_142420439_05.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 24,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjQ5/MDAxNzY3NjgxMDA1MTQw.OjqKKicX7XOJRQNlASP0Xmoz5clhyeWfFxeQ1QPM7AMg.SreMFyKKwHqd1AUGb9Bn0lak7DN6vgslHkwCRYzamMMg.JPEG/KakaoTalk_20260105_142420439_03.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 25,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTIx/MDAxNzY3NjgxMDI3MTk0.WshZ8ztKCKX-OyPgUubzfpSB27iErEn6KZfFEoFvOqEg.8lstVs2WPiQsFrcZmJRVo1ZFM1DygGG5pRzGVwDNEFIg.JPEG/KakaoTalk_20260105_142420439_06.jpg?type=w466",
+      "width": 466,
+      "height": 350,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 26,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNzYg/MDAxNzY3NjgxMDI3MjEz.GVFea61VNB3_5_M_5rdHn6XPD2aWoF4DMVxDAC7xtRQg.0N6snkwc7y8KcfZnZrBSF9I7ZwDZ2zCl4YQRXxTtgRgg.JPEG/KakaoTalk_20260105_142420439_07.jpg?type=w466",
+      "width": 466,
+      "height": 350,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 27,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTI4/MDAxNzY3NjgxMDY4MTgx.a3TAGbAlkKOVNlU99jN1GvxMM_gHs1uPCMJ0YKUHnOYg.BnCwxAYg-_kZA1BKuXSpQCQ1KbQROCMFNGb2S8r5kqIg.JPEG/KakaoTalk_20260105_142420439_14.jpg?type=w466",
+      "width": 466,
+      "height": 350,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 28,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTMz/MDAxNzY3NjgxMDY3ODM2.SnDNdXrLjfaFivzwTjFt_cXhS3ger3iWGjmOfogInjUg.LpF2cnVmX8FslMrBi2-HwTIsBf7FAJN3B4AbDLjXbWEg.JPEG/KakaoTalk_20260105_142420439_15.jpg?type=w466",
+      "width": 466,
+      "height": 350,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 29,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTM2/MDAxNzY3NjgxMDY3ODMz.LFsyZSvxxScrEG8BgPvfkqEtB2JHvPwKciInVzbsS2Ug.x9pjn6byRtDYE1un0OXrdCyXnhtDFg34zo1FY7EtIawg.JPEG/KakaoTalk_20260105_142420439_16.jpg?type=w466",
+      "width": 466,
+      "height": 350,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 30,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjA5/MDAxNzY3NjgxMDY4MTM0.AxIO-djea6qfDWzgKTMwgsm2Ug2TUrTAUEnFTuaa6qAg.lAqBZvXr5TyzDDMYDDWfpUmzuaI2R3IIzyKuiIlyItYg.JPEG/KakaoTalk_20260105_142420439_17.jpg?type=w466",
+      "width": 466,
+      "height": 350,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 31,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjY2/MDAxNzY3NjgxMDI3MjE1.nO-KFsek5wT5Mnkkv9YfRGy8Aoqutotr4OgdMHnck5kg.D7NDT6JltzDErGwZHqM86rySE_dFlqqwloK_Pz9Ks2cg.JPEG/KakaoTalk_20260105_142420439_08.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 32,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjk4/MDAxNzY3NjgxMDQ4NjY5.TkUgvdcwYf9ThByJhNshreGhZCJyg2DJ6YtiOJykNM8g.J6ZxApo4YBVWtYxPtxR2oLLCz7p5zWoOBG5DB3U4v9gg.JPEG/KakaoTalk_20260105_142420439_13.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 33,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTMg/MDAxNzY3NjgxMDQ4NzAx.12PUMdxz55ejY_vnWCLhzwFcIZkt8KQOLqxvZePtbLMg.g-RQrCVOh3DtVI7NAYqpevNCMBXfXkxKUM2VTDz4brgg.JPEG/KakaoTalk_20260105_142420439_10.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 34,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTI1/MDAxNzY3NjgxMDQ4Njc3.fupZh-vToDoZ4x8P8vNt9Jb1X4b4xTqNyBHPzjQO0kog.WRHtsFptC6DMcWoj71_sKvSrpmvEUySJsQPbGObQ96Ag.JPEG/KakaoTalk_20260105_142420439_12.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 35,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTA5/MDAxNzY3NjgxMTE0MTM5.f9JXTYToPyn6s_6lMcxZ0FFGYodukM1mJpxS03plqWsg.cNKsDuElc21BdRF3egrXSZPUblGXZztK7sftqmDzT3Ag.JPEG/KakaoTalk_20260105_142500420_02.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 36,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTI1/MDAxNzY3NjgxMTE0MTU4.bTk7WAMcO72FgXlqBl6nH28XXMWDWosDSdUyXp1OuC0g.B9Jj1O-p9OMfLUNwMfaibYGj8GeiyUA2nLduOMtg1kIg.JPEG/KakaoTalk_20260105_142420439_22.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_01.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 37,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTA4/MDAxNzY3NjgxMTE0MDQx.mM_I1QMJvWc4eVwDzrXxF-Qd53ea0efPcgGZbohBcDQg.Qc-Rk6l6ctB-Zy3EBD-V80K8wMZt5cqnWc1ZV5qFYZsg.JPEG/KakaoTalk_20260105_142420439_26.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 38,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNTMg/MDAxNzY3NjgxMTE0MTgz.oOH-snxQibRKjLE4xYrDy0ascHCT-APb9_4eBIE9uyMg.Xo4vGF2pCpcdOy1WsIGiXm-fBswG-B6rhufb5CeG8aQg.JPEG/KakaoTalk_20260105_142420439_27.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 39,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjg0/MDAxNzY3NjgxMTU2MDAz.noY__sSMK5cKRgklbap9uk5jmWWwDSr6dYrDhjMwhA0g.NKdsjTfvNd6MEZGSW_ou7XutYbhTuqCWEzD2U1873Q4g.JPEG/KakaoTalk_20260105_142500420_16.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 40,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjM1/MDAxNzY3NjgxMTU2MDg1.jLDjbTUWklY1v7FcqKU-3lJGleQIeD1kQ7EoBMRv-uAg.gK-YPl2WTcJ5ZNdvZUHXVKRozKTHgL9ti7knLaw8Swog.JPEG/KakaoTalk_20260105_142500420_11.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 41,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNCAg/MDAxNzY3NjgxMTU2MTE4.PGFDjrFcGOJgNXjPvvrx7HiMkRGqqSt3V7libq76qeEg.DrW-m8Vaiv5IHB8Ie0NmLpLenveMMHxbGBcRlBpcXzEg.JPEG/KakaoTalk_20260105_142500420_15.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 42,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjE0/MDAxNzY3NjgxMTkzNTc5.c589KJTfdjaBU_VVuN6wSYcAKHW-NMxHXZ1DLTopmqog.6BIMWZq2sc61vgjh7anZ5FWSaZFbA_-Zo6bTGxAYQlAg.JPEG/KakaoTalk_20260105_142500420_05.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 43,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTUg/MDAxNzY3NjgxMTkzNTg3.7LsMRRDk8Hd7b55F0w04PQLe8IDPR9nh5-6qDmXqHD0g.OgfgCftUYTrQQnXJ56_Q5thcuMRYdheDAVTwqEegIq0g.JPEG/KakaoTalk_20260105_142500420_06.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 44,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTIx/MDAxNzY3NjgxMTkzNTEz.729obQBsIHmlmCsZkAkypuqDXUXat0zy5_H9gXjwCW4g.UZ3Q1fUIMMo81Nuq3ZdV4Sf_5Xi2a_gsPmW9qFFvlxYg.JPEG/KakaoTalk_20260105_142500420_07.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 45,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjEw/MDAxNzY3NjgxMjEyNTY1.qy-zDLMRSYX09FRmltJzfFa1UzhMXgLFl5ZmcrL5Ursg.idGH1wfkF3DZv7aqAql3Xr3RSGdtSqYC1XiHV3enfzgg.JPEG/KakaoTalk_20260105_142500420_18.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 46,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjY1/MDAxNzY3NjgxMjEyNTcw.ibTIea-mUSrw6Pkn2-ZleeafdkkH3qSwE7GOUZhTRIwg.mRlSKiOlSqZmTdATRLQ_EU0mW6c-C1qQ7V95lwA5wpcg.JPEG/KakaoTalk_20260105_142500420_19.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 47,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTIg/MDAxNzY3NjgxMjMxMTY0.HJZbueCoxaOcVMqf13ENwMdZGqzhUH-WtvbH9O3HtCAg.4be6j8g79GF66KNFrfLbk8hlD5CijxZg-W828aYDQ7kg.JPEG/KakaoTalk_20260105_142500420_24.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 48,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjgz/MDAxNzY3NjgxMjQ0OTk3.e7w6ipyvbKTdRR6Di9tTGr5EfhDIx7mlFFcbKZbbWqYg.6QdWZ3e--zQ64-2KqwAobrYg9SRSoNVrFlu6aa7RF58g.JPEG/KakaoTalk_20260105_142547372_02.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 49,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjgg/MDAxNzY3NjgxMjQ1MDky.Rgkm31NRr1m3-jIWoxvI71OgNLG7O2aeeUOdekpq1EYg.IVsR1fO4Li2OY9ustk-HB0SAd3QCXB959hdtko6dOMEg.JPEG/KakaoTalk_20260105_142547372_06.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 50,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTAw/MDAxNzY3NjgxMzg4NjUw.UVtrlp3r_7n2eFXwrhyXyelWQRbJBb3vpvbmZgWFZH8g.ajxtpMVSGwxu8RLCKdanklp76D93uZHYmWNAxFXcCfwg.JPEG/SE-2204b7b1-e4d2-4f15-a7dc-4e784edab608.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 51,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNzEg/MDAxNzY3NjgxMjQ0OTY5.EF2stpE-K1ll-pw5ZM16HOY3m6n-ElXyvf5roXN8I7gg.6KQf1aF8-llW08qm89HuCFZ1aYBfDKPcfmoMm7EhrHsg.JPEG/KakaoTalk_20260105_142547372_04.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 52,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTI2/MDAxNzY3NjgxMjc0NDIz.0QELSCdf0Vy9Nyfou9zqZUpvVbnM4vtGvSBlQo2jNHEg.mn0z7hYmMGdjNyWz1j-gGJK1HujpJWKUOws-Hjb_vdYg.JPEG/KakaoTalk_20260105_142500420_21.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 53,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMSAg/MDAxNzY3NjgxMjc0MzU0.g7COr2q-uHL9-zY4fRBKfi3n7HKOTixOc9TJQkswv_0g.ERWk7zMeR32UkXYynsFjXeiq1bFEUMKi64ykS9gmoZ8g.JPEG/KakaoTalk_20260105_142500420_20.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 54,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTU4/MDAxNzY3NjgxMzAwNjM2.e9deMnTscstgY7CFJOqjzRTwI0hHTaCwCjnSOh5gNRAg.dqdkKZJizNBqYwWn1VYC08hfx3glajuV1Fnp1Z-KAdEg.JPEG/KakaoTalk_20260105_142547372_29.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 55,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMiAg/MDAxNzY3NjgxMzAwNjAw.zvYBHdTJlbldjAKjlig5dtZAw6OsLV0tb4chdI3pmGIg.zYGhQrmfojRowPmg45f-UslgFYloCl0zKUTVjoWdMhAg.JPEG/KakaoTalk_20260105_142547372_21.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 56,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNzgg/MDAxNzY3NjgxMzAwNjkz.lSQqHnQXxBXz5fu1eZsKh8OdAgf7lrtuUDj1qa7REx0g.oieo1YHgNM2_3fgPS_PO6odNpTelABiYuptuMxwJOlAg.JPEG/KakaoTalk_20260105_142547372_24.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 57,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjc4/MDAxNzY3NjgxMzAwOTk1.Z44tObPHYdquXeu_GkP8L3C9FnOn1klWsYVhEl6M0swg.X3zw-rfP_-T8qk87x3RoSvVOvFCY595ucMq7mhAfhvYg.JPEG/KakaoTalk_20260105_142547372_26.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 58,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfODUg/MDAxNzY3NjgxMzAwODky.B-s8YWTkW4KHEDs92k5uwu163N4qyqHHoMXDQp_CZXsg.QgQDy3nQsyPFMgF8tjlh4mWRKxO5Kbo9ICBTkyFn_dUg.JPEG/KakaoTalk_20260105_142547372_27.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 59,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfOTYg/MDAxNzY3NjgxMzIyMjQz.xfFVhXSOiaBTT2KKjwRcjqHz54UmjTovlGgMX3w8XaMg.i6QxXT5AOZq7Lyxu6Nr0HgmNhhmqrKGiVzookoBsim0g.JPEG/KakaoTalk_20260105_142552035_02.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 60,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMzQg/MDAxNzY3NjgxMzIyMTg3.Iv-kQ9JX899cVzxkBFTa878K5VKSjCEBhB9VhfZi6Rog.GHHICi9uLq5SJ9b2BEkb1LGO0BZK54K6QsbqqBA3pgcg.JPEG/KakaoTalk_20260105_142552035_03.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 61,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTU5/MDAxNzY3NjgxMzIyMjYz.3CK34Xzsqb-rT2AHjLenoDXXTLbjcb_2bRyORngVG8Ug.-m5L4796hwWIbDO51NdOExObZ_8W33yaQ5eYTcyiNUEg.JPEG/KakaoTalk_20260105_142552035.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 62,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfNTIg/MDAxNzY3NjgxMzM0NDIx.ioV4wOf0j0FHgvvbSXP-HF8DW2svlegWlDVrh-UDuBAg.slPBn6k8o3nynZowE2gUSlXmSaIJ2QbYyWxgMCvA2xog.JPEG/KakaoTalk_20260105_142552035_05.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 63,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjE5/MDAxNzY3NjgxMzM0Mzg5.fYw5GSl7hdt4uOc7RI_iRBksoGcUELqinglD9DMxZg4g.tu7OXJTItobg9nXUfPCBfT24S2G6NWxqx5G75WEbutMg.JPEG/KakaoTalk_20260105_142552035_04.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 64,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjY5/MDAxNzY3NjgxMzY4MTAy.loGvnzE5fe2FLBLvzgt6G9a9gwg7bczqUzJ-BafOERwg.-edTnaQB1AuexM49P8tj1hPkFKm6vGuaHBg7poKWWL8g.JPEG/SE-da59abc3-94b6-4fe5-9a5e-1075d2e850db.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 65,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMTI1/MDAxNzY3NjgxMzQ2MDc0.svYuB1DiOGl752DXrhgxlgHnB5P1LtQT4SL1wmYqGlEg.wOf5u_pwzViJAV9mx0pEB0ZsE7s6Zam79649JC7_Kmkg.JPEG/KakaoTalk_20260105_142552035_09.jpg?type=w966",
+      "width": 966,
+      "height": 725,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 66,
+      "source_url": "https://postfiles.pstatic.net/MjAyNjAxMDZfMjMy/MDAxNzY3NjgwODUyNzIz.HtHounQhwrkelIr5fEMGig_b4lbXIiWm2Yxa3nadc4sg.y32Be6dONYhDNstCQfaXHm44e0IeCpVgL4ohrsQpy2gg.JPEG/%EB%A3%A8%EC%8B%9C%EB%93%9C%EB%9E%A9.jpg?type=w966",
+      "width": 966,
+      "height": 323,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    },
+    {
+      "index": 67,
+      "source_url": "https://blogfiles.pstatic.net/MjAyMzA4MjFfNjcg/MDAxNjkyNTk1MDQ3ODYx.xk0UcWMXsePnrhie1qUX5xDyEgM-oqWvG9aFEQ3ns0sg.lI1dnCPdSyQ9yzoAByWomodZOciLscFJcDTYecgto6Eg.JPEG.rywns1126/222.jpg?type=w1",
+      "width": 936,
+      "height": 313,
+      "contact_sheet": "sheet_02.jpg",
+      "full_individual_image_in_package": false
+    }
+  ],
+  "video_components": [],
+  "video_playback_review": false,
+  "text_read": true,
+  "sheets_read": [
+    "sheet_01.jpg",
+    "sheet_02.jpg"
+  ],
+  "status": "완료",
+  "reason": "본문 전체와 게시 이미지 전체 연락판을 실제 열람. 원본 후보 사진의 선택·탈락 이유는 알 수 없음."
+}

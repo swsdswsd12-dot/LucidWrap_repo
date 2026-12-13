@@ -1,0 +1,129 @@
+{
+  "case": 6,
+  "checked_date": "2026-12-06",
+  "artifact": "output/pdf/6_BYD씨라이언7_무광PPF_문단사진보완.pdf",
+  "sha256": "0f4f989859b23f0844d33662e2cc64372b287ad7a73cf4efb2eaae31789b3b97",
+  "total_pages": 17,
+  "reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "review_method": "tmp/pdfs/6/page-01.png~page-17.png 제공 렌더 17장을 모두 view_image로 실제 열어 시각 검토. PDF 자체 SHA256 별도 계산.",
+  "checks": {
+    "korean_glyphs": "pass",
+    "text_overflow_clipping_overlap": "pass",
+    "image_distortion_or_rotation": "pass",
+    "paragraph_and_image_rhythm": "pass",
+    "process_and_result_correspondence": "pass",
+    "comparison_pair_and_caption_same_page": "pass",
+    "page_numbering": "pass",
+    "visible_inquiry_link_text": "pass"
+  },
+  "comparison_page": 15,
+  "issues": [],
+  "result": "검토한 렌더 전체에서 수정이 필요한 시각적 결함을 발견하지 못함.",
+  "per_page": [
+    {
+      "page": 1,
+      "status": "pass",
+      "observation": "제목·대표 사진·차량 소개 정상."
+    },
+    {
+      "page": 2,
+      "status": "pass",
+      "observation": "완성 사진→선택 이야기→시공 전 사진→고객 사연의 흐름 정상."
+    },
+    {
+      "page": 3,
+      "status": "pass",
+      "observation": "시공 전 뒤사선과 측면 사이에 선택 이야기 분산."
+    },
+    {
+      "page": 4,
+      "status": "pass",
+      "observation": "표면 준비 두 사진 사이에 문장 배치. 한글 정상."
+    },
+    {
+      "page": 5,
+      "status": "pass",
+      "observation": "보닛 펼침과 면이 잡힌 상태 사이 문단 분산. 하단 2문단도 잘림 없이 읽힘."
+    },
+    {
+      "page": 6,
+      "status": "pass",
+      "observation": "펜더 전경과 세로 경계 작업 사진 사이·뒤 문단 정상. 세로 비율 유지."
+    },
+    {
+      "page": 7,
+      "status": "pass",
+      "observation": "측면 원단과 도어 작업 사진 사이 설명 분산."
+    },
+    {
+      "page": 8,
+      "status": "pass",
+      "observation": "뒤 펜더와 측면 진행 사진 사이 설명 분산. 가장자리 여유분 보임."
+    },
+    {
+      "page": 9,
+      "status": "pass",
+      "observation": "앞범퍼 준비와 필름 적용 사이 문장 배치."
+    },
+    {
+      "page": 10,
+      "status": "pass",
+      "observation": "BYD 글자 작업→트렁크 면 작업. 문단 사이 사진 및 한글 정상."
+    },
+    {
+      "page": 11,
+      "status": "pass",
+      "observation": "뒤범퍼→스포일러 진행. 사진과 문단 분리 정상."
+    },
+    {
+      "page": 12,
+      "status": "pass",
+      "observation": "미러→중앙 화면 작업. 사진 사이 설명 정상."
+    },
+    {
+      "page": 13,
+      "status": "pass",
+      "observation": "중앙 화면 작업→범퍼/펜더 완성 묶음. 두 가로 사진 비율 정상."
+    },
+    {
+      "page": 14,
+      "status": "pass",
+      "observation": "손잡이 근접→뒤사선 완성. 문단·사진 대응 정상."
+    },
+    {
+      "page": 15,
+      "status": "pass",
+      "observation": "완성 뒤사선 뒤, 원본19/133 비교쌍이 같은 페이지에 좌우 배치됨. 왼쪽 전/오른쪽 후 캡션도 같은 페이지."
+    },
+    {
+      "page": 16,
+      "status": "pass",
+      "observation": "글자 주변 완성→정후면 사이에 만족 이야기, 이후 감사 문단. 넘침 없음."
+    },
+    {
+      "page": 17,
+      "status": "pass",
+      "observation": "완성 정면과 문의 마무리. 문의 링크 문구 표시 정상."
+    }
+  ],
+  "metrics_note": "공통 빌드 측정은 제목/사진표시/링크 제외 사진 사이 연속 본문 최대 313→148자. 이전 하위 검토378→154자는 링크 등 포함 기준이 달라 직접 비교하지 않음.",
+  "limits": "17장 제공 렌더의 시각 검토 결과이며 모든 PDF 뷰어에서의 동일 출력이나 문의 링크 클릭 동작을 시험한 것은 아님. 파일 내용 직접 수정 없음."
+}

@@ -1,0 +1,57 @@
+{
+  "5": {
+    "before": {
+      "body_characters_without_spaces_title_photo_markers_link": 1339,
+      "photo_placements": 12,
+      "unique_photos": 12,
+      "max_text_run_between_photos_without_spaces": 357,
+      "text_runs": 7
+    },
+    "after": {
+      "body_characters_without_spaces_title_photo_markers_link": 1339,
+      "photo_placements": 16,
+      "unique_photos": 16,
+      "max_text_run_between_photos_without_spaces": 163,
+      "text_runs": 16
+    },
+    "prose_unchanged": true,
+    "all_prior_photo_placements_retained": true,
+    "added_original_indices": [
+      3,
+      9,
+      12,
+      24
+    ],
+    "measurement_note": "이 편집의 변화 측정용이며 향후 글의 사진 수·간격·분량 목표나 검색 노출 공식이 아니다."
+  },
+  "6": {
+    "before": {
+      "body_characters_without_spaces_title_photo_markers_link": 1985,
+      "photo_placements": 25,
+      "unique_photos": 24,
+      "max_text_run_between_photos_without_spaces": 313,
+      "text_runs": 13
+    },
+    "after": {
+      "body_characters_without_spaces_title_photo_markers_link": 1985,
+      "photo_placements": 34,
+      "unique_photos": 33,
+      "max_text_run_between_photos_without_spaces": 148,
+      "text_runs": 32
+    },
+    "prose_unchanged": true,
+    "all_prior_photo_placements_retained": true,
+    "added_original_indices": [
+      127,
+      18,
+      60,
+      82,
+      71,
+      119,
+      144,
+      138,
+      129
+    ],
+    "measurement_note": "이 편집의 변화 측정용이며 향후 글의 사진 수·간격·분량 목표나 검색 노출 공식이 아니다."
+  }
+}

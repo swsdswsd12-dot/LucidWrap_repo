@@ -1,4 +1,13 @@
-루시드랩 인수인계 — 2026-12-08
+루시드랩 인수인계
+
+[집·매장 PC에서 저장소로 이어 작업하기 — 2026-12-13 추가]
+먼저 루트 AGENTS.md와 backlog.txt를 읽고 컴퓨터이동_사용안내.md를 따릅니다.
+떠나기 전: “작업 상태와 다음 행동을 backlog.txt에 갱신해줘. commit/push는 내가 EXE로 할게.”
+다른 PC에서: “내가 EXE로 동기화했으니 AGENTS.md와 backlog.txt를 읽고 실제 파일 상태를 확인한 뒤 미완료 작업을 이어서 진행해줘.”
+Git 동기화는 사용자가 LucidWrapSync.exe로 합니다. AI 기록 갱신 → 사용자 EXE Push → 다른 PC 사용자 EXE Pull → AI 재개 순서입니다. AI는 Git 변경 명령이나 EXE를 실행하지 않습니다.
+채팅 기록은 공유되지 않으며 Git으로 전달된 최신 작업 기록을 기준으로 재개합니다.
+
+[기존 ChatGPT Plus 인수인계 — 2026-12-08]
 
 1. 목줄/START_HERE.md를 먼저 엽니다.
 2. ChatGPT Plus에 새 프로젝트를 만들고 목줄/PLUS_UPLOAD의 01,02,03 세 파일만 프로젝트 자료로 올립니다.
